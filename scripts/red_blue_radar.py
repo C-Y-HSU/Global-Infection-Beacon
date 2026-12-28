@@ -83,6 +83,8 @@ def main():
             "red_team": red_text,
             "blue_team": blue_text,
             "url": cand["url"],
+            "source_type": cand.get("source_type", "official"),
+            "lang": cand.get("lang", "auto"),
         })
 
     result = {
