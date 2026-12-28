@@ -7,8 +7,15 @@
   "sources": [
     {
       "region": "TW",
-      "name": "台灣 CDC RSS",
-      "url": "https://www.cdc.gov.tw/RSS/RssNews?FEEDID=12",
+      "name": "台灣 CDC 新聞稿 RSS",
+      "url": "https://www.cdc.gov.tw/RSS/RssXml/Hh094B49-DRwe2RR4eFfrQ?type=1",
+      "type": "rss",
+      "cadence": "daily"
+    },
+    {
+      "region": "TW",
+      "name": "台灣 CDC 致醫界通函 RSS",
+      "url": "https://www.cdc.gov.tw/RSS/RssXml/khD5i5xbqmYc8zCDhJimNg?type=1",
       "type": "rss",
       "cadence": "daily"
     },
@@ -89,9 +96,25 @@
       "cadence": "realtime"
     },
     {
+      "region": "SG",
+      "name": "Google News SG（Dengue/Measles/Mpox）",
+      "url": "https://news.google.com/rss/search?q=Singapore+(dengue+OR+measles+OR+mpox+OR+influenza+OR+outbreak)+-NBA+-basketball+-stock+when:7d&hl=en&gl=SG&ceid=SG:en",
+      "type": "news_rss",
+      "lang": "en",
+      "cadence": "realtime"
+    },
+    {
+      "region": "TH",
+      "name": "Google News TH（Outbreak/MERS/Mpox）",
+      "url": "https://news.google.com/rss/search?q=Thailand+(dengue+OR+mpox+OR+MERS+OR+outbreak+OR+cluster)+-NBA+-basketball+-stock+when:7d&hl=en&gl=TH&ceid=TH:en",
+      "type": "news_rss",
+      "lang": "en",
+      "cadence": "realtime"
+    },
+    {
       "region": "SEA",
-      "name": "Google News SEA（Outbreak/MERS/Dengue）",
-      "url": "https://news.google.com/rss/search?q=(MERS+OR+outbreak+OR+cluster+OR+dengue+OR+measles+OR+mpox)+(Singapore+OR+Thailand+OR+Vietnam+OR+Malaysia+OR+Taiwan)+-NBA+-basketball+-stock+when:3d&hl=en&gl=US&ceid=US:en",
+      "name": "Google News MY/VN/ID（Outbreak/Dengue）",
+      "url": "https://news.google.com/rss/search?q=(Malaysia+OR+Vietnam+OR+Indonesia)+(dengue+OR+measles+OR+outbreak+OR+cluster)+-NBA+-basketball+-stock+when:7d&hl=en&gl=US&ceid=US:en",
       "type": "news_rss",
       "lang": "en",
       "cadence": "realtime"
