@@ -11,14 +11,26 @@ RULES_BANNER = "同一個來源轉載一百次，只算一項證據。沒查到�
 MODEL_NAME = "gemini-3.5-flash-lite"
 
 
+def normalize_card_light(val: str) -> str:
+    v = (val or "").strip().lower()
+    if v in ("red", "yellow", "green"):
+        return v
+    return "yellow"
+
+
 def analyze_item(client: genai.Client, item: dict) -> dict:
-    prompt = f"""你是公共衛生情報分析系統，請對以下單一去重後的事件進行「紅藍對抗」評估，並嚴格只輸出 JSON 物件（不要加 markdown 標記）。
+    prompt = f"""你是公共衛生與感染管制情報分析系統，請對以下單一去重後的事件進行「紅藍對抗」評估與單卡燈號分級，並嚴格只輸出 JSON 物件（不要加 markdown 標記）。
 
 規則：
 1. 同一個來源轉載一百次，只算一項證據（目前獨立來源數：{item.get('independent_sources', 1)}）。
 2. 沒查到的消息，不等於沒發生。
 3. 官方零新增，也不等於零感染。
 4. 不可編造原文未提及的病例數或地點。
+
+單卡燈號分級（代表該則資訊的關注與處置急迫度）：
+- red：高危病原（如 MERS、伊波拉、麻疹、百日咳、新興呼吸道威脅）、明確群聚/機構感染、跨區擴散訊號，或重要致醫界通函。
+- yellow：季節性升溫、境外動態尚無本土擴散、擴大採檢/清消、或資訊待確認（單一媒體報導原則上最高 yellow，除非高危病原或致醫界通函）。
+- green：例行週報/背景統計無異常、已受控說明、或低急迫衛教/政策資訊。
 
 事件資料：
 - 類型：{"官方公告" if item.get("source_type") == "official" else "媒體新聞"}
@@ -29,6 +41,8 @@ def analyze_item(client: genai.Client, item: dict) -> dict:
 
 請輸出以下 JSON 格式（繁體中文）：
 {{
+  "card_light": "green|yellow|red",
+  "light_reason": "15-30字說明給此燈號的理由",
   "red_team": "官方可能低估的訊號（如漏診、通報延遲、檢測不足、不明原因群聚、跨區風險），50-100字。",
   "blue_team": "替代解釋或降噪說明（如季節性背景值、例行週報、舊聞、翻譯誤差、單一來源），50-100字。"
 }}
@@ -37,7 +51,9 @@ def analyze_item(client: genai.Client, item: dict) -> dict:
         try:
             resp = client.models.generate_content(model=MODEL_NAME, contents=prompt)
             text = (resp.text or "").strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
-            return json.loads(text)
+            parsed = json.loads(text)
+            parsed["card_light"] = normalize_card_light(parsed.get("card_light", "yellow"))
+            return parsed
         except Exception as e:
             if "429" in str(e) and attempt == 0:
                 print("觸發 429 限速，等待 60 秒後重試...")
@@ -47,11 +63,11 @@ def analyze_item(client: genai.Client, item: dict) -> dict:
 
 
 def summarize_taiwan_light(client: genai.Client, items: list[dict]) -> dict:
-    """用 1 次呼叫對台灣本島與國際外溢風險做紅/黃/橘/綠燈總評估"""
     compact = [
         {
             "type": x.get("source_type"),
             "region": x.get("region"),
+            "light": x.get("card_light", "yellow"),
             "title": x.get("title"),
             "red": x.get("red_team", "")[:80],
             "blue": x.get("blue_team", "")[:80],
@@ -117,10 +133,12 @@ def main():
         cid = cand["id"]
         prev_item = prev_map.get(cid)
         prev_failed = bool(prev_item and str(prev_item.get("red_team", "")).startswith("AI 分析失敗"))
+        missing_light = bool(prev_item and "card_light" not in prev_item)
 
         if (
             prev_item
             and not prev_failed
+            and not missing_light
             and prev_item.get("independent_sources") == cand.get("independent_sources")
         ):
             reused = dict(prev_item)
@@ -138,9 +156,13 @@ def main():
             rb = analyze_item(client, cand)
             red_text = rb.get("red_team", "")
             blue_text = rb.get("blue_team", "")
+            card_light = normalize_card_light(rb.get("card_light", "yellow"))
+            light_reason = rb.get("light_reason", "")
         except Exception as e:
             red_text = f"AI 分析失敗：{e}"
             blue_text = "請點擊來源連結人工複核。"
+            card_light = "yellow"
+            light_reason = "分析失敗，暫列待複核"
 
         output_items.append({
             "id": cid,
@@ -151,6 +173,8 @@ def main():
             "independent_sources": cand.get("independent_sources", 1),
             "cadence": cand.get("cadence", "irregular"),
             "is_new_evidence": True,
+            "card_light": card_light,
+            "light_reason": light_reason,
             "red_team": red_text,
             "blue_team": blue_text,
             "url": cand["url"],
