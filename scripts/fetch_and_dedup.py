@@ -10,7 +10,12 @@ import requests
 from bs4 import BeautifulSoup
 
 TST = timezone(timedelta(hours=8))
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; EpiRadarBot/1.0)"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (compatible; EpiRadarBot/1.0)",
+    "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8,ja;q=0.7,ko;q=0.6",
+}
+BLOCKED_EXTS = (".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".zip")
+OLD_YEAR_PATTERN = re.compile(r"\b(201\d|202[0-3])\b")
 
 
 def normalize_url(url: str) -> str:
@@ -32,6 +37,15 @@ def matches_keywords(text: str, keywords: list[str]) -> bool:
     return any(kw.lower() in low for kw in keywords)
 
 
+def is_noisy_link(url: str, title: str) -> bool:
+    path_low = urlparse(url).path.lower()
+    if path_low.endswith(BLOCKED_EXTS):
+        return True
+    if OLD_YEAR_PATTERN.search(f"{title} {path_low}"):
+        return True
+    return False
+
+
 def fetch_rss(source: dict, keywords: list[str]) -> list[dict]:
     items = []
     feed = feedparser.parse(source["url"])
@@ -39,7 +53,7 @@ def fetch_rss(source: dict, keywords: list[str]) -> list[dict]:
         title = clean_text(getattr(entry, "title", ""))
         summary = clean_text(BeautifulSoup(getattr(entry, "summary", ""), "html.parser").get_text())
         link = normalize_url(getattr(entry, "link", source["url"]))
-        if not title:
+        if not title or is_noisy_link(link, title):
             continue
         if matches_keywords(f"{title} {summary}", keywords):
             items.append({
@@ -72,7 +86,7 @@ def fetch_html_links(source: dict, keywords: list[str]) -> list[dict]:
         if not href.startswith("http"):
             continue
         norm_url = normalize_url(href)
-        if norm_url in seen_local:
+        if norm_url in seen_local or is_noisy_link(norm_url, title):
             continue
         if matches_keywords(title, keywords):
             seen_local.add(norm_url)
@@ -105,7 +119,6 @@ def main():
         except Exception as e:
             errors.append(f"{src['region']} {src['name']}: {e}")
 
-    # 去重與同源合併
     grouped = {}
     for item in raw_items:
         fp = make_fingerprint(item["region"], item["title"])
