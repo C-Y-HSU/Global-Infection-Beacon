@@ -31,7 +31,7 @@ def analyze_item(client: genai.Client, item: dict) -> dict:
 }}
 """
     resp = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5 Flash Lite",
         contents=prompt,
     )
     text = resp.text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
