@@ -57,7 +57,8 @@ def is_noisy_link(url: str, title: str) -> bool:
 def fetch_rss(source: dict, keywords: list[str], source_type: str = "official") -> list[dict]:
     items = []
     feed = feedparser.parse(source["url"])
-    limit = 10 if source_type == "news" else 25
+    # 新聞每個來源最多抓 4 筆，避免爆量觸發 429 或擠掉官方公告
+    limit = 4 if source_type == "news" else 20
     for entry in feed.entries[:limit]:
         raw_title = clean_text(getattr(entry, "title", ""))
         summary = clean_text(BeautifulSoup(getattr(entry, "summary", ""), "html.parser").get_text())
@@ -118,7 +119,7 @@ def fetch_html_links(source: dict, keywords: list[str]) -> list[dict]:
                 "url": norm_url,
                 "published": "",
             })
-        if len(items) >= 15:
+        if len(items) >= 5:
             break
     return items
 
@@ -205,19 +206,23 @@ def main():
         try:
             stype = src.get("type")
             if stype == "rss":
-                raw_items.extend(fetch_rss(src, keywords, source_type="official"))
+                got = fetch_rss(src, keywords, source_type="official")
             elif stype == "who_don":
-                raw_items.extend(fetch_who_don(src))
+                got = fetch_who_don(src)
             elif stype == "kdca_list":
-                raw_items.extend(fetch_kdca_list(src))
+                got = fetch_kdca_list(src)
             else:
-                raw_items.extend(fetch_html_links(src, keywords))
+                got = fetch_html_links(src, keywords)
+            print(f"[官方] {src['region']} {src['name']} -> {len(got)} 筆")
+            raw_items.extend(got)
         except Exception as e:
             errors.append(f"[官方] {src['region']} {src['name']}: {e}")
 
     for src in config.get("news_sources", []):
         try:
-            raw_items.extend(fetch_rss(src, keywords, source_type="news"))
+            got = fetch_rss(src, keywords, source_type="news")
+            print(f"[新聞] {src['region']} {src['name']} -> {len(got)} 筆")
+            raw_items.extend(got)
         except Exception as e:
             errors.append(f"[新聞] {src['region']} {src['name']}: {e}")
 
@@ -243,23 +248,32 @@ def main():
             if item["source_type"] == "official":
                 grouped[fp]["source_type"] = "official"
 
-    candidates = []
+    # 官方優先排在前面，避免新聞把官方擠出名單
+    official_list = []
+    news_list = []
     for g in grouped.values():
         g["independent_sources"] = len(g["sources"])
-        candidates.append(g)
+        if g["source_type"] == "official":
+            official_list.append(g)
+        else:
+            news_list.append(g)
+
+    candidates = (official_list + news_list)[:28]
 
     out = {
         "fetched_at": datetime.now(TST).strftime("%Y-%m-%d %H:%M TST"),
         "errors": errors,
+        "official_count": len(official_list),
+        "news_count": len(news_list),
         "count": len(candidates),
-        "candidates": candidates[:40],
+        "candidates": candidates,
     }
 
     Path("data").mkdir(exist_ok=True)
     Path("data/raw_candidates.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print(f"完成抓取：{len(candidates)} 筆去重候選（官方＋新聞），錯誤 {len(errors)} 筆")
+    print(f"完成抓取：官方 {len(official_list)} 筆、新聞 {len(news_list)} 筆，取前 {len(candidates)} 筆，錯誤 {len(errors)} 筆")
 
 
 if __name__ == "__main__":
