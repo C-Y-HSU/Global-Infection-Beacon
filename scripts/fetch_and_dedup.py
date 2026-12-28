@@ -27,9 +27,18 @@ def clean_text(text: str) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
 
 
+def strip_news_publisher(title: str) -> tuple[str, str]:
+    """把 Google News 標題尾巴的 ' - 媒體名' 拆開"""
+    parts = title.rsplit(" - ", 1)
+    if len(parts) == 2 and len(parts[1]) <= 30:
+        return parts[0].strip(), parts[1].strip()
+    return title.strip(), ""
+
+
 def make_fingerprint(region: str, title: str) -> str:
-    key = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", title.lower())
-    return hashlib.sha1(f"{region}:{key[:60]}".encode("utf-8")).hexdigest()[:12]
+    core, _ = strip_news_publisher(title)
+    key = re.sub(r"[^a-z0-9\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]+", "", core.lower())
+    return hashlib.sha1(f"{region}:{key[:50]}".encode("utf-8")).hexdigest()[:12]
 
 
 def matches_keywords(text: str, keywords: list[str]) -> bool:
@@ -46,25 +55,35 @@ def is_noisy_link(url: str, title: str) -> bool:
     return False
 
 
-def fetch_rss(source: dict, keywords: list[str]) -> list[dict]:
+def fetch_rss(source: dict, keywords: list[str], source_type: str = "official") -> list[dict]:
     items = []
     feed = feedparser.parse(source["url"])
-    for entry in feed.entries[:25]:
-        title = clean_text(getattr(entry, "title", ""))
+    limit = 10 if source_type == "news" else 25
+    for entry in feed.entries[:limit]:
+        raw_title = clean_text(getattr(entry, "title", ""))
         summary = clean_text(BeautifulSoup(getattr(entry, "summary", ""), "html.parser").get_text())
         link = normalize_url(getattr(entry, "link", source["url"]))
-        if not title or is_noisy_link(link, title):
+        if not raw_title or is_noisy_link(link, raw_title):
             continue
-        if matches_keywords(f"{title} {summary}", keywords):
-            items.append({
-                "region": source["region"],
-                "source_name": source["name"],
-                "cadence": source.get("cadence", "daily"),
-                "title": title,
-                "summary": summary[:400],
-                "url": link,
-                "published": clean_text(getattr(entry, "published", "")),
-            })
+
+        # 新聞已由 Google News 關鍵字篩選，不再重複擋掉外語標題
+        if source_type != "news" and not matches_keywords(f"{raw_title} {summary}", keywords):
+            continue
+
+        clean_title, publisher = strip_news_publisher(raw_title) if source_type == "news" else (raw_title, "")
+        source_label = f"{source['name']} ({publisher})" if publisher else source["name"]
+
+        items.append({
+            "region": source["region"],
+            "source_name": source_label,
+            "source_type": source_type,
+            "lang": source.get("lang", "auto"),
+            "cadence": source.get("cadence", "daily"),
+            "title": clean_title,
+            "summary": summary[:400],
+            "url": link,
+            "published": clean_text(getattr(entry, "published", "")),
+        })
     return items
 
 
@@ -93,6 +112,8 @@ def fetch_html_links(source: dict, keywords: list[str]) -> list[dict]:
             items.append({
                 "region": source["region"],
                 "source_name": source["name"],
+                "source_type": "official",
+                "lang": source.get("lang", "auto"),
                 "cadence": source.get("cadence", "irregular"),
                 "title": title[:200],
                 "summary": "",
@@ -113,11 +134,17 @@ def main():
     for src in config.get("sources", []):
         try:
             if src.get("type") == "rss":
-                raw_items.extend(fetch_rss(src, keywords))
+                raw_items.extend(fetch_rss(src, keywords, source_type="official"))
             else:
                 raw_items.extend(fetch_html_links(src, keywords))
         except Exception as e:
-            errors.append(f"{src['region']} {src['name']}: {e}")
+            errors.append(f"[官方] {src['region']} {src['name']}: {e}")
+
+    for src in config.get("news_sources", []):
+        try:
+            raw_items.extend(fetch_rss(src, keywords, source_type="news"))
+        except Exception as e:
+            errors.append(f"[新聞] {src['region']} {src['name']}: {e}")
 
     grouped = {}
     for item in raw_items:
@@ -129,6 +156,8 @@ def main():
                 "title": item["title"],
                 "summary": item["summary"],
                 "url": item["url"],
+                "source_type": item["source_type"],
+                "lang": item["lang"],
                 "cadence": item["cadence"],
                 "published": item["published"],
                 "sources": [item["source_name"]],
@@ -136,6 +165,8 @@ def main():
         else:
             if item["source_name"] not in grouped[fp]["sources"]:
                 grouped[fp]["sources"].append(item["source_name"])
+            if item["source_type"] == "official":
+                grouped[fp]["source_type"] = "official"
 
     candidates = []
     for g in grouped.values():
@@ -146,14 +177,14 @@ def main():
         "fetched_at": datetime.now(TST).strftime("%Y-%m-%d %H:%M TST"),
         "errors": errors,
         "count": len(candidates),
-        "candidates": candidates[:30],
+        "candidates": candidates[:40],
     }
 
     Path("data").mkdir(exist_ok=True)
     Path("data/raw_candidates.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print(f"完成抓取：{len(candidates)} 筆去重候選，錯誤 {len(errors)} 筆")
+    print(f"完成抓取：{len(candidates)} 筆去重候選（官方＋新聞），錯誤 {len(errors)} 筆")
 
 
 if __name__ == "__main__":
