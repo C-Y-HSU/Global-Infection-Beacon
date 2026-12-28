@@ -46,5 +46,89 @@
       "type": "html",
       "cadence": "irregular"
     }
+  ],
+  {
+  "keywords": [
+    "群聚", "流感", "RSV", "COVID", "諾羅", "登革熱", "麻疹", "不明肺炎",
+    "outbreak", "cluster", "influenza", "dengue", "measles", "pneumonia"
+  ],
+  "sources": [
+    {
+      "region": "TW",
+      "name": "台灣 CDC RSS",
+      "url": "https://www.cdc.gov.tw/RSS/RssNews?FEEDID=12",
+      "type": "rss",
+      "cadence": "daily"
+    },
+    {
+      "region": "GLOBAL",
+      "name": "WHO DONs",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news",
+      "type": "html",
+      "cadence": "irregular"
+    },
+    {
+      "region": "JP",
+      "name": "JIHS 感染症情報",
+      "url": "https://id-info.jihs.go.jp/en/index.html",
+      "type": "html",
+      "cadence": "weekly"
+    },
+    {
+      "region": "KR",
+      "name": "KDCA",
+      "url": "https://www.kdca.go.kr/eng/index.do",
+      "type": "html",
+      "cadence": "weekly"
+    },
+    {
+      "region": "SG",
+      "name": "SG Weekly Bulletin",
+      "url": "https://www.cda.gov.sg/resources/weekly-infectious-diseases-bulletin-2026/",
+      "type": "html",
+      "cadence": "weekly"
+    },
+    {
+      "region": "TH",
+      "name": "Thailand DDC",
+      "url": "https://ddc.moph.go.th/en/",
+      "type": "html",
+      "cadence": "irregular"
+    }
+  ],
+  "news_sources": [
+    {
+      "region": "TW",
+      "name": "Google News TW（群聚/長照/疫情）",
+      "url": "https://news.google.com/rss/search?q=(群聚+OR+長照+OR+不明肺炎+OR+流感+OR+諾羅+OR+麻疹)+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "type": "news_rss",
+      "lang": "zh-TW",
+      "cadence": "realtime"
+    },
+    {
+      "region": "JP",
+      "name": "Google News JP（感染症/集団感染）",
+      "url": "https://news.google.com/rss/search?q=(集団感染+OR+クラスター+OR+原因不明の肺炎+OR+麻しん+OR+インフルエンザ)+when:2d&hl=ja&gl=JP&ceid=JP:ja",
+      "type": "news_rss",
+      "lang": "ja",
+      "cadence": "realtime"
+    },
+    {
+      "region": "KR",
+      "name": "Google News KR（집단감염/폐렴/인플루엔자）",
+      "url": "https://news.google.com/rss/search?q=(집단감염+OR+원인불명+폐렴+OR+홍역+OR+인플루엔자)+when:2d&hl=ko&gl=KR&ceid=KR:ko",
+      "type": "news_rss",
+      "lang": "ko",
+      "cadence": "realtime"
+    },
+    {
+      "region": "SEA",
+      "name": "Google News SEA（EN outbreak/dengue/pneumonia）",
+      "url": "https://news.google.com/rss/search?q=(Singapore+OR+Thailand+OR+Vietnam+OR+Malaysia)+(outbreak+OR+cluster+OR+dengue+OR+measles+OR+%22unknown+pneumonia%22)+when:2d&hl=en&gl=US&ceid=US:en",
+      "type": "news_rss",
+      "lang": "en",
+      "cadence": "realtime"
+    }
   ]
+}
 }
