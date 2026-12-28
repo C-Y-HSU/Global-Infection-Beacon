@@ -1,0 +1,57 @@
+{
+  "keywords": [
+    "群聚", "流感", "RSV", "COVID", "諾羅", "登革熱", "麻疹", "不明肺炎",
+    "outbreak", "cluster", "influenza", "dengue", "measles", "pneumonia"
+  ],
+  "sources": [
+    {
+      "region": "TW",
+      "name": "台灣 CDC RSS",
+      "url": "https://www.cdc.gov.tw/RSS/RssNews?FEEDID=12",
+      "type": "rss",
+      "cadence": "daily"
+    },
+    {
+      "region": "GLOBAL",
+      "name": "WHO DONs",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news",
+      "type": "html",
+      "cadence": "irregular"
+    },
+    {
+      "region": "JP",
+      "name": "JIHS 感染症情報",
+      "url": "https://id-info.jihs.go.jp/en/index.html",
+      "type": "html",
+      "cadence": "weekly"
+    },
+    {
+      "region": "KR",
+      "name": "KDCA",
+      "url": "https://www.kdca.go.kr/eng/index.do",
+      "type": "html",
+      "cadence": "weekly"
+    },
+    {
+      "region": "SG",
+      "name": "SG Weekly Bulletin",
+      "url": "https://www.cda.gov.sg/resources/weekly-infectious-diseases-bulletin-2026/",
+      "type": "html",
+      "cadence": "weekly"
+    },
+    {
+      "region": "TH",
+      "name": "Thailand DDC",
+      "url": "https://ddc.moph.go.th/en/",
+      "type": "html",
+      "cadence": "irregular"
+    },
+    {
+      "region": "MY",
+      "name": "Malaysia MOH",
+      "url": "https://www.moh.gov.my/en/component/content/category/perkhidmatan/hubungi-kami/info-kesihatan/penyakit-berjangkit",
+      "type": "html",
+      "cadence": "irregular"
+    }
+  ]
+}
