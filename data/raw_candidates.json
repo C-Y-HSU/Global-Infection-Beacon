@@ -1,258 +1,33 @@
 {
-  "fetched_at": "2026-12-28 13:08 TST",
+  "fetched_at": "2026-12-28 13:38 TST",
   "errors": [],
-  "count": 39,
+  "count": 24,
   "candidates": [
     {
-      "id": "b73cbadf2e26",
-      "region": "GLOBAL",
-      "title": "Disease Outbreak News",
-      "summary": "",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news",
-      "source_type": "official",
-      "lang": "auto",
-      "cadence": "irregular",
-      "published": "",
-      "sources": [
-        "WHO DONs"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "5ac9776137a6",
-      "region": "GLOBAL",
-      "title": "COVID-19 dashboard",
-      "summary": "",
-      "url": "https://data.who.int/dashboards/covid19/cases",
-      "source_type": "official",
-      "lang": "auto",
-      "cadence": "irregular",
-      "published": "",
-      "sources": [
-        "WHO DONs"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "8eeda91a8885",
-      "region": "GLOBAL",
-      "title": "Therapeutics for people with COVID-19",
-      "summary": "",
-      "url": "https://www.who.int/therapeutics",
-      "source_type": "official",
-      "lang": "auto",
-      "cadence": "irregular",
-      "published": "",
-      "sources": [
-        "WHO DONs"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "742d8e40b597",
-      "region": "KR",
-      "title": "Trends in infectious disease outbreaks and surveillance system",
-      "summary": "",
-      "url": "https://www.kdca.go.kr/eng/4353/subview.do",
-      "source_type": "official",
-      "lang": "auto",
-      "cadence": "weekly",
-      "published": "",
-      "sources": [
-        "KDCA"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "91ca7345ef54",
-      "region": "KR",
-      "title": "Korea Influenza Weekly Report",
-      "summary": "",
-      "url": "https://www.kdca.go.kr/eng/4293/subview.do",
-      "source_type": "official",
-      "lang": "auto",
-      "cadence": "weekly",
-      "published": "",
-      "sources": [
-        "KDCA"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "3603bb321eee",
-      "region": "TW",
-      "title": "防疫不鬆懈 66年次明年起可公費接種流感、新冠疫苗",
-      "summary": "防疫不鬆懈 66年次明年起可公費接種流感、新冠疫苗 馬祖日報",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EQ0x1NEtNVlVJTVhBSVZ6WHozNDVnT2Y0aWZKS0JQc0ZKOHBZTThKcWxFZnVuYkNwT1NlT2VDRVRuU2ltaHV6Tng3aFJQcG5LWFFacHFxcW80ZEpYRFE",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 16:01:01 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (馬祖日報)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "514a415ef537",
-      "region": "TW",
-      "title": "NBA》Reaves流感飆40分 帶領湖人逆轉終止灰熊3連勝",
-      "summary": "NBA》Reaves流感飆40分 帶領湖人逆轉終止灰熊3連勝 TSNA體育新聞團隊",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3RUY2U2V1SUtCMVZmWkNSWTd2N21WVkdLOFBSdzFmekRMMURDcjBkWmZqYTJHVW50X05QcXpZNnBuMkRCRXc",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 05:00:49 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (TSNA體育新聞團隊)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "fd977c4ac36b",
-      "region": "TW",
-      "title": "TWiV 1387：流感學堂開課了｜This Week in Virology",
-      "summary": "TWiV 1387：流感學堂開課了｜This Week in Virology BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qOUdyazVVZ3VYLUp3ckFMejNRV0JpazNwY3NQQWhQZUZna2lzRWtBNFp1STdFQng3aExCTmJLRHZoWkdZcTNpUzNZQ0kxZC1WeElHNk1uNU9LdU1sSnBlQjNtVQ",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 18:03:46 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (BigGo 財經)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "07935a4b2715",
-      "region": "TW",
-      "title": "加拿大三省解除禽流感管制 全國五年近1900萬隻禽鳥死亡或遭撲殺",
-      "summary": "加拿大三省解除禽流感管制 全國五年近1900萬隻禽鳥死亡或遭撲殺 singtao.ca",
-      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQOWxzOTRvWWFmNlZ4VTVHRjY1Z0N5TnpUVUJXNDRraXI2bWF2bGRWZkdickZmeVNyek94Mm92ZklUV24tMWd0U0x4d3Boa0RTZTZwRzFZX21PTlpHMG1TZHE5RTd1eTBWLTBBRkFUd1NCWWNvT2NtMWFiZzhSTEx5MS1kSm82V19zcUdjRl96VlV1XzhpRnh5OHBlNmxpeUNsajVaLVMzR1daSlp3bzBSVXNpOGpWcm1UakRwT1R2QmlWNV9NTG4tVjFCVkh0RGZ4Vm1TeUp0SENKWFRJdHVrVVhQZDhoOWlHeDZadlAyVVpuU1F4Y1ZVemN5MVRUZFNxQ1FER0VFZVR6UUJRS0hIRE5RQXI4bWtHTXd6Qm5zWFphT202SWJGcnFnVlR5TXdLQ3dCX3dEb21UMGNkMzBXckpSVUtDeVBkcE9jaWlId0NQbmFhbWRoRWlxdnJxM2l5anZmdENmYlFQVkZBb21qY0hKdUYtRHdYNW1Wd00tbGZrRFhNZ1k3czduOHQ0MThCUTlNY2N6LWdFbk03b3ZXTkJSbWVZUlhtbzktMTVPOWNQUdIBigFBVV95cUxNeVQ4ME5mMmJzcVM2MVhFdGo3c0ZTcnZoVjMwS01NNWxUZ0NUWWtyTFhQWm1kWXhiRnhzeVI1c0RhVTVwN2luZlFvSDl1NlZLMDJZUWxzalZVQnN3a0xZSnpwcFZlaXFhTGtpMGo4NjdJQVBlYWpVQ2hFNlBndDFpLXV6WDljVWJRWHc",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 01:15:57 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (singtao.ca)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "065fdb9690ce",
-      "region": "TW",
-      "title": "厚植長照人力資源 基隆注入照護新力量",
-      "summary": "厚植長照人力資源 基隆注入照護新力量 基隆市政府",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56ZkducjQ2ZVE3aXFwSndXaFNhaUtGRXZodzdaV1JtUlo5Yll5Xy1LVE9fVk85cjJVcEpKZFgxcXZJbkRzNTNObnVEa3Z3cDkxLVFHblF2a29PaW4xRDViVTZzVjI",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Sat, 26 Dec 2026 21:09:10 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (基隆市政府)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "916929da1dbc",
-      "region": "TW",
-      "title": "-公費疫苗擴大接種對象 長者可施打加強型流感",
-      "summary": "-公費疫苗擴大接種對象 長者可施打加強型流感 金門日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zQWhVSkxRMEZaSjl4Nm9jcTV6bWY4akU4cjRlOTBFbHZtYm50UFZ1YkJGSXdxVDNiNXFDVmJoRGdpN0hPVHBYSUx0dExyZ0kwM2dybm9tRjVEdw",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 16:02:55 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (金門日報)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "a9194c321681",
-      "region": "TW",
-      "title": "暴露後感染率超90% 麻疹高發如何避免中招",
-      "summary": "暴露後感染率超90% 麻疹高發如何避免中招 紫荊網",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZmdYRlppQ2I3TnNPWGtBb2xPSHJwUk5ZejlaYmN1ZWpRXzhXQy1DMFlTVG5BTV9oRG1lYzBIX3Q3YVRxZF9idlRrRmNwNjNfQXRic2NJdmIyeXYzOHlmTzJhdTBUT1JWbXZUYTdtTjR2UDBqeFJwbUVtQUNndmlyUDctWXVSdV9yb2YwYWpYRno",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 03:58:54 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (紫荊網)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "0eec27fe6a5f",
-      "region": "TW",
-      "title": "寒流、流感夾擊！血庫告急台北A型血剩4.3天 本周又遇元旦連假考驗",
-      "summary": "寒流、流感夾擊！血庫告急台北A型血剩4.3天 本周又遇元旦連假考驗 UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Na19lbjVjcWpKb3RRejVNdG45XzVpUUR6Nk9wYWNVVTRRd1ZWd3lYaXZaaXYtS1lMNEFYcnhVMHl3WkFDWWZKa25zLWQwVEpk0gFWQVVfeXFMT2k5dE1ERkdtVDJvOTZIdnZLN01FRGdWcW5XTDBVcS1rLS1BMjZwX19mUThHcVRhX3lZN1ZsODgycGdHVFJKSENIWjNDX1o4WF91Q1FndVE",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 11:33:36 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (UDN)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "3a0646ba1cf1",
-      "region": "TW",
-      "title": "長假後復工復課慎防流感及腸胃炎 衛生局籲外遊返澳須留意健康狀況",
-      "summary": "長假後復工復課慎防流感及腸胃炎 衛生局籲外遊返澳須留意健康狀況 澳門力報",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fV2hOYTBfcTlGWHAwQjJnckVFY08yeFJWcUJpU0pIYTRGaUY2ZlNGSldTRDVtOU1nVUl5N2p6LXNOQmZjV0JVbURlV2VlcFVwUGZB",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 23:04:33 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (澳門力報)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "5fba920ab882",
-      "region": "TW",
-      "title": "最多省2000元！2027年65歲以上免費打加強型流感疫苗 近9成長者沒聽過",
-      "summary": "最多省2000元！2027年65歲以上免費打加強型流感疫苗 近9成長者沒聽過 Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNZ1pSTzNGTTZ4aFZXeHl5aEpfc3BTNjRDQkdsMm1aWkFQU2RHY3ZMSTJ5bzlJVEhKcE5VNE1uVldXSlNrRzV2TnFlU0tTb3h2Um1BM2ZjRUt2REdqVlFud3YtRWowMUFFOWNMT0ZXOTQ0V2QzRFVPc1lqejhtSU5SVE9QeGp0SEVDVlBTVmxnMVRJUkw5N3lKeVJoS1k3RC03UDRvYlpvaTd6SFlMclM1cXhpQXBwdmI4MEY3ZUR5OGwyNmk5UG9ZUlJwM2tJVlJvR3NHMmg3S0VNQmpHT1JZU0Z6cUJEdjR2bTVjbVFPOFNqNTNvYkJBRGNRTkxIRkx0alBqVHpCNl92dEhoNUdTYjFzOEsteEY5cVRnamVWMjA1emtWS2NZUGoyZFVtUGlIa0g4Z0JNcHIzOUx5bVhRTmpQS2VPOFdKQ3BCemV3NEtSLV9JQUFvMkpuaEJJU3piMEwwWXA3cFZyM1A3LXFTT0pVbFRxd05hXzFXc3RpcFJfcTExOURERWo1ckFQaTRi",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 00:01:52 GMT",
-      "sources": [
-        "Google News TW（群聚/長照/疫情） (Yahoo新聞)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "7f5bbbfe3718",
+      "id": "97c5f7a54cd8",
       "region": "JP",
-      "title": "大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表（スポニチアネックス）",
-      "summary": "大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表（スポニチアネックス） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pZ2ZwVTZtd2pvcF9SZWN2Tk9BM1JyNDlnaWpZQ0hfaXdrd1k3ZzFaNEF0cUtsQ2VOQ2RoOUhmelRDc0w1WHVMWi03MURSV0lubjJTemJPZW1scFhaeEJuUmRna1hmRld2ZFNJVkZEWEFUYzNTLXJFOG9nSXpxR0E",
+      "title": "大竹まこと、インフルエンザでイベント出演キャンセル（テレビ朝日系（ANN））",
+      "summary": "大竹まこと、インフルエンザでイベント出演キャンセル（テレビ朝日系（ANN）） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIbDFaVmE5dy1pYnlHUGprSmZDdk1MSm0xRGJZVmNJS21UeTRwOGp5UGVaVFdlNDdTYmNHeDFiaURqOWxpVlBjcnJhSE93RzFjMXQtUUx5QlVQTHROT3FtWGs3U2x6WUw0ejFiQ0xCZXZza1VtX0NHZGNjbDZiZkk",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 03:48:52 GMT",
+      "published": "Mon, 28 Dec 2026 05:09:15 GMT",
       "sources": [
         "Google News JP（感染症/集団感染） (Yahoo!ニュース)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "a167d94ec38f",
+      "id": "b55ab66ae7e9",
       "region": "JP",
-      "title": "インフルエンザ患者が急増「流行注意報を発表」 長崎地区は警報レベル (4) | 【長崎】21市町いまコレ！",
-      "summary": "インフルエンザ患者が急増「流行注意報を発表」 長崎地区は警報レベル (4) | 【長崎】21市町いまコレ！ NCC長崎文化放送",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yN00za0haQXpRNmZfUTZVOThMYkR2QzdsNFdqMFBOWkRSbUgzX3M5ZTRJa3BWUXM0TTJEQ0twOHZJMm9JTkRUUmdmTWZlVTQ3SkNYOVEzaWR1YWlmQTljUmFNb19XNkJx",
+      "title": "インフルエンザ患者が急増「流行注意報を発表」 長崎地区は警報レベル (1) | 【長崎】21市町いまコレ！",
+      "summary": "インフルエンザ患者が急増「流行注意報を発表」 長崎地区は警報レベル (1) | 【長崎】21市町いまコレ！ NCC長崎文化放送",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OOGlmQ0cwY01qY0FyTVA3Uk5MU0Vjek9QZ2dWVkJPQzgxdGRkVkx4dWNFckF4bW02cS03U3pKYy1VTk44Q1VrX3FZVzNaYzA4aGQwcHVIVUR6Ri04eFBKanBneWN2VjAw",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 23:28:17 GMT",
+      "published": "Sun, 27 Dec 2026 17:21:33 GMT",
       "sources": [
         "Google News JP（感染症/集団感染） (NCC長崎文化放送)"
       ],
@@ -274,17 +49,17 @@
       "independent_sources": 1
     },
     {
-      "id": "ec817d20390c",
+      "id": "358a57ac1796",
       "region": "JP",
-      "title": "乃木坂46・鈴木佑捺、インフルエンザで療養 6期生全国ツアー休演へ【報告全文】",
-      "summary": "乃木坂46・鈴木佑捺、インフルエンザで療養 6期生全国ツアー休演へ【報告全文】 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aTG12bGt5RWFPMU93cnFMaHlsVy12MXlFNlViWU12bUJGWDRLZUlBSjh5aW95b2wzU1N1eC1hTnFpQjV5VlhlUTlUeWRnLTJZNHYxMk5pSGdlVTQ",
+      "title": "マリア・ザンボン氏：インフルエンザワクチンの備蓄は10年で2度方針転換、T細胞ワクチンはなお数年先",
+      "summary": "マリア・ザンボン氏：インフルエンザワクチンの備蓄は10年で2度方針転換、T細胞ワクチンはなお数年先 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdHRSU3B3OWdOSUVmbnFtbGZpNWtRQU1PZkdqdlNiYTl2Q2RJNlRTQUFScWhTdmM1QkliVExiMC00WldteUpMUDhrUHpKdjFTNGVRUHA1NnkwUQ",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 19:46:00 GMT",
+      "published": "Sun, 27 Dec 2026 19:08:00 GMT",
       "sources": [
-        "Google News JP（感染症/集団感染） (山陽新聞)"
+        "Google News JP（感染症/集団感染） (BigGo ファイナンス)"
       ],
       "independent_sources": 1
     },
@@ -319,17 +94,32 @@
       "independent_sources": 1
     },
     {
-      "id": "358a57ac1796",
+      "id": "e64b2db8de8d",
       "region": "JP",
-      "title": "マリア・ザンボン氏：インフルエンザワクチンの備蓄は10年で2度方針転換、T細胞ワクチンはなお数年先",
-      "summary": "マリア・ザンボン氏：インフルエンザワクチンの備蓄は10年で2度方針転換、T細胞ワクチンはなお数年先 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdHRSU3B3OWdOSUVmbnFtbGZpNWtRQU1PZkdqdlNiYTl2Q2RJNlRTQUFScWhTdmM1QkliVExiMC00WldteUpMUDhrUHpKdjFTNGVRUHA1NnkwUQ",
+      "title": "林部智史、コンサートツアー初日公演中止 インフルエンザA型罹患のため",
+      "summary": "林部智史、コンサートツアー初日公演中止 インフルエンザA型罹患のため 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNUVRVbGFWZkNDQ2lQZGt1b3pzWmRTQjhmTkZDd2U2Rk9laVNiWDU1SHlhZ0NpS3U4LVQxYTFwX2M5V2h4R25LaEdOTUpYai1ReFNxSURRYnNVbUpjcVV4cWcyTGs0aHF4bkRZaTNseGtaeVVEOVNxYmdyVTcwbGNPQ1ZsbXhiUU8yNDNXUzlVbG5Qc1VFMXVHcExpRkxfZTQ1YTVRSWx4Z2RpelpzQ2JGZ2pvVE5lZDgwd1FzY1BBb1VBS24waWdoN1lRNERob1VROEpXcDAyTmV3NnhJeWtyZ2pkOXRCVnNUOW9sdHNlZmozV0djSlpuRFZuMGF0MUFpWTE3cGhMWm5iS0RHTVdSR3NRcDBsOTFaRG82VmVHb0thZEZGenNha1Z5Qy10VnV6RktQN0h4cEhmOVFGNDNreGs0WllRQnU2TlphNU1GMU56MGEyV1AxU3NNZElELW9pNy0wNA",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 19:08:00 GMT",
+      "published": "Sun, 27 Dec 2026 16:42:31 GMT",
       "sources": [
-        "Google News JP（感染症/集団感染） (BigGo ファイナンス)"
+        "Google News JP（感染症/集団感染） (山陽新聞)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "5c7119c924c6",
+      "region": "JP",
+      "title": "【記事全文】大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表",
+      "summary": "【記事全文】大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表 スポニチ Sponichi Annex",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS3FzMjRWbkt2ZTZWYnl5TmkteHpjeDVsX1FPeUJqZnA2dEgwRUVfdHZBREoxbnBERnE3V1BFbzhVZG4xLUJFcHlyZEItVUt4VUNZSE1EeDRxRERPcFZ5bENDYUZLSDBJN3I4bW1MTjg3VFdsVGQzSjZrWmpLQjU1bG9OWjgwemk4ZFJiOW91a1ZhYmtFSmFMUFNVWQ",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 03:47:00 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (スポニチ Sponichi Annex)"
       ],
       "independent_sources": 1
     },
@@ -349,32 +139,17 @@
       "independent_sources": 1
     },
     {
-      "id": "739d0614c3ba",
+      "id": "7f5bbbfe3718",
       "region": "JP",
-      "title": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース",
-      "summary": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE9Dc09YRW9uQU5tSFM4VlFpS2NTTmowZlZOalZVaGYycWRRM1dhd1BCU2lIaHZ5Qnotdll2VTN6VVYtZmhoZU9FLWtGbFhxakJteUtjN1FfUmFGQlVkUUNCOVMxWFZ0ZUJQc01zTk5vei0wck1aMXV6WlpRMVJUY3BRN1A3UHRHWDJIZllZcjNUMmJXNW9MQXhyUDlXUDhiSmJMVVJrVkdXQjdQWWNWaVppZmY4S19DQmpxclg4OA",
+      "title": "大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表（スポニチアネックス）",
+      "summary": "大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表（スポニチアネックス） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pZ2ZwVTZtd2pvcF9SZWN2Tk9BM1JyNDlnaWpZQ0hfaXdrd1k3ZzFaNEF0cUtsQ2VOQ2RoOUhmelRDc0w1WHVMWi03MURSV0lubjJTemJPZW1scFhaeEJuUmRna1hmRld2ZFNJVkZEWEFUYzNTLXJFOG9nSXpxR0E",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 20:00:00 GMT",
+      "published": "Mon, 28 Dec 2026 03:48:52 GMT",
       "sources": [
-        "Google News JP（感染症/集団感染） (合同会社ロケットボーイズ)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "f540eefff436",
-      "region": "JP",
-      "title": "テーマパークでインフルエンザ予防!?人気アニメ「はたらく細胞」とのコラボイベントがラグーナテンボスで開催！",
-      "summary": "テーマパークでインフルエンザ予防!?人気アニメ「はたらく細胞」とのコラボイベントがラグーナテンボスで開催！ ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VdnVCUTBJRlN6UkFvYndRSDZ2RjhmNi1Geng3RWtnUkVpdE9TQkZUd21vdUs0NVA3cFFnZE95SzhkOHlGenVwaEhCTThWTjREUlhiOdIBWkFVX3lxTE9MMnBMWElYVERXVlFVNWxhR3cyRUhjdVRyOFV1dzNlbnNEQllPakdmV3lScFRlQ3ZhU0N0ZkFIVzZXZEMzX0hLc29hVE8wMFN6SWNacnc5d0p6QQ",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 17:17:15 GMT",
-      "sources": [
-        "Google News JP（感染症/集団感染） (ウォーカープラス)"
+        "Google News JP（感染症/集団感染） (Yahoo!ニュース)"
       ],
       "independent_sources": 1
     },
@@ -514,10 +289,10 @@
       "independent_sources": 1
     },
     {
-      "id": "2c1790b1802f",
+      "id": "724f1dfd14ce",
       "region": "SEA",
-      "title": "Singapore factory output up 10.8% in November; growth in precision engineering and electronics",
-      "summary": "Singapore factory output up 10.8% in November; growth in precision engineering and electronics The Straits Times",
+      "title": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics",
+      "summary": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics The Straits Times",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0VkeXJ6ZUNUVnZCX2s3YmhMalE4OE8zWVV1T3VXNUhIS2pnYkJJbklzdTJXYmJnY1FaMnlDekQ2TmQ1bUhRZjRPRWt4VkIyN2tDV3lfdDlzUDQ3YUtzaUpJaTBZRThjNllIVTFNS1UwUlJ6S3djVHF6eC1aLU5GaXpSNFV6T2RjSlZvTHl2NFR2UW1INUgxb3JkYm00TG5VejUyeGgzSUVkby03RG5jeVk1ZFlzTGNhQTA2N2dkc0ROaU40ejcySEstNnRXaTlCaG1KOQ",
       "source_type": "news",
       "lang": "en",
