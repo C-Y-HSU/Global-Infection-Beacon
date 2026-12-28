@@ -2,8 +2,8 @@ import json
 from pathlib import Path
 import streamlit as st
 
-st.set_page_config(page_title="疫情紅藍雷達", layout="wide")
-st.title("疫情紅藍雷達（MVP）")
+st.set_page_config(page_title="疫情雷達", layout="wide")
+st.title("疫情雷達")
 
 data_path = Path("data/radar_latest.json")
 if not data_path.exists():
@@ -11,6 +11,29 @@ if not data_path.exists():
     st.stop()
 
 data = json.loads(data_path.read_text(encoding="utf-8"))
+
+light_meta = {
+    "green": ("🟢 綠燈", "完整追蹤與充分檢測支持疫情受控", st.success),
+    "yellow": ("🟡 黃燈", "感染源不明、檢測分母缺失、追蹤未完成或待驗證異常訊號", st.warning),
+    "orange": ("🟠 橘燈", "確認跨境輸入、非動物暴露次級群聚或可信證據支持病例異常增加", st.warning),
+    "red": ("🔴 紅燈", "可信的持續性社區傳播、多代人傳人或跨國本土傳播證據", st.error),
+}
+
+overall = data.get("overall_assessment", {})
+color_key = overall.get("color", "yellow")
+light_label, light_def, banner_fn = light_meta.get(color_key, light_meta["yellow"])
+
+with st.container(border=True):
+    st.subheader(f"台灣本島總評估：{light_label}")
+    st.caption(f"燈號定義：{light_def}")
+    banner_fn(overall.get("headline", "尚無總評估摘要"))
+    c1, c2 = st.columns(2)
+    with c1:
+        st.markdown("**🌍 國際疫情外溢／危害簡評**")
+        st.write(overall.get("spillover_risk", "—"))
+    with c2:
+        st.markdown("**🏥 住宿型長照機構感管提醒**")
+        st.write(overall.get("facility_action", "—"))
 
 st.info(data.get("rules_banner", ""))
 st.caption(f"最後更新：{data.get('updated_at', '未知')}")
