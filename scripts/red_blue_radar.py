@@ -9,6 +9,7 @@ from google import genai
 TST = timezone(timedelta(hours=8))
 RULES_BANNER = "同一個來源轉載一百次，只算一項證據。沒查到的消息，不等於沒發生。官方零新增，也不等於零感染。"
 MODEL_NAME = "gemini-3.5-flash-lite"
+HISTORY_RETENTION_DAYS = 30
 
 
 def normalize_card_light(val: str) -> str:
@@ -16,6 +17,22 @@ def normalize_card_light(val: str) -> str:
     if v in ("red", "yellow", "green"):
         return v
     return "yellow"
+
+
+def prune_history(history_map: dict, now_dt: datetime, days: int = HISTORY_RETENTION_DAYS) -> dict:
+    """只保留最近 N 天內有出現過的紀錄"""
+    cutoff = now_dt - timedelta(days=days)
+    kept = {}
+    for cid, entry in history_map.items():
+        last_str = str(entry.get("last_seen", "")).replace(" TST", "").strip()
+        try:
+            last_dt = datetime.strptime(last_str, "%Y-%m-%d %H:%M").replace(tzinfo=TST)
+            if last_dt >= cutoff:
+                kept[cid] = entry
+        except Exception:
+            # 格式無法解析的舊資料先保留，避免誤刪
+            kept[cid] = entry
+    return kept
 
 
 def analyze_item(client: genai.Client, item: dict) -> dict:
@@ -119,7 +136,8 @@ def main():
         raise FileNotFoundError("找不到 data/raw_candidates.json")
 
     raw_data = json.loads(raw_path.read_text(encoding="utf-8"))
-    now_str = datetime.now(TST).strftime("%Y-%m-%d %H:%M TST")
+    now_dt = datetime.now(TST)
+    now_str = now_dt.strftime("%Y-%m-%d %H:%M TST")
 
     latest_path = Path("data/radar_latest.json")
     prev_map = {}
@@ -143,101 +161,4 @@ def main():
         hist_entry = history_map.get(cid)
 
         prev_failed = bool(prev_item and str(prev_item.get("red_team", "")).startswith("AI 分析失敗"))
-        missing_light = bool(prev_item and "card_light" not in prev_item)
-
-        if hist_entry is None:
-            seen_status = "new"
-            first_seen = now_str
-            seen_count = 1
-        else:
-            first_seen = hist_entry.get("first_seen", now_str)
-            seen_count = int(hist_entry.get("seen_count", 1)) + 1
-            title_changed = hist_entry.get("title") != cand.get("title")
-            sources_grew = cand.get("independent_sources", 1) > int(hist_entry.get("max_sources", 1))
-            seen_status = "updated" if (title_changed or sources_grew) else "seen"
-
-        if (
-            prev_item
-            and not prev_failed
-            and not missing_light
-            and prev_item.get("independent_sources") == cand.get("independent_sources")
-        ):
-            reused = dict(prev_item)
-            reused["is_new_evidence"] = seen_status in ("new", "updated")
-            reused["seen_status"] = seen_status
-            reused["first_seen"] = first_seen
-            reused["last_seen"] = now_str
-            reused["seen_count"] = seen_count
-            reused["source_type"] = cand.get("source_type", reused.get("source_type", "official"))
-            reused["lang"] = cand.get("lang", reused.get("lang", "auto"))
-            output_items.append(reused)
-        else:
-            if api_calls > 0:
-                time.sleep(5)
-            api_calls += 1
-
-            try:
-                rb = analyze_item(client, cand)
-                red_text = rb.get("red_team", "")
-                blue_text = rb.get("blue_team", "")
-                card_light = normalize_card_light(rb.get("card_light", "yellow"))
-                light_reason = rb.get("light_reason", "")
-            except Exception as e:
-                red_text = f"AI 分析失敗：{e}"
-                blue_text = "請點擊來源連結人工複核。"
-                card_light = "yellow"
-                light_reason = "分析失敗，暫列待複核"
-
-            output_items.append({
-                "id": cid,
-                "region": cand["region"],
-                "title": cand["title"],
-                "source_type": cand.get("source_type", "official"),
-                "lang": cand.get("lang", "auto"),
-                "independent_sources": cand.get("independent_sources", 1),
-                "cadence": cand.get("cadence", "irregular"),
-                "is_new_evidence": seen_status in ("new", "updated"),
-                "seen_status": seen_status,
-                "first_seen": first_seen,
-                "last_seen": now_str,
-                "seen_count": seen_count,
-                "card_light": card_light,
-                "light_reason": light_reason,
-                "red_team": red_text,
-                "blue_team": blue_text,
-                "url": cand["url"],
-            })
-
-        history_map[cid] = {
-            "first_seen": first_seen,
-            "last_seen": now_str,
-            "seen_count": seen_count,
-            "title": cand.get("title", ""),
-            "url": cand.get("url", ""),
-            "max_sources": max(
-                int((hist_entry or {}).get("max_sources", 1)),
-                int(cand.get("independent_sources", 1)),
-            ),
-        }
-
-    if api_calls > 0:
-        time.sleep(5)
-    overall = summarize_taiwan_light(client, output_items)
-
-    result = {
-        "updated_at": now_str,
-        "rules_banner": RULES_BANNER,
-        "overall_assessment": overall,
-        "fetch_errors": raw_data.get("errors", []),
-        "items": output_items,
-    }
-    latest_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    history_path.write_text(
-        json.dumps({"updated_at": now_str, "entries": history_map}, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
-    print(f"完成紅藍對抗：共 {len(output_items)} 筆（本次呼叫 AI {api_calls + 1} 次，燈號：{overall.get('color')}）")
-
-
-if __name__ == "__main__":
-    main()
+        missing_light
