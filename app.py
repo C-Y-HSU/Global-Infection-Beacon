@@ -14,6 +14,11 @@ data = json.loads(data_path.read_text(encoding="utf-8"))
 
 st.info(data.get("rules_banner", ""))
 st.caption(f"最後更新：{data.get('updated_at', '未知')}")
+fetch_errors = data.get("fetch_errors", [])
+if fetch_errors:
+    with st.expander(f"抓取提醒（{len(fetch_errors)} 筆）"):
+        for err in fetch_errors:
+            st.write(err)
 
 regions = sorted({item.get("region", "OTHER") for item in data.get("items", [])})
 selected_region = st.sidebar.multiselect("地區篩選", regions, default=regions)
