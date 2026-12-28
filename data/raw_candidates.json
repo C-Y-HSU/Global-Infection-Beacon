@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-28 15:58 TST",
+  "fetched_at": "2026-12-28 16:12 TST",
   "errors": [],
   "official_count": 1,
-  "news_count": 5,
-  "count": 6,
+  "news_count": 12,
+  "count": 13,
   "candidates": [
     {
       "id": "17ca0af10b7e",
@@ -21,77 +21,182 @@
       "independent_sources": 1
     },
     {
-      "id": "cd790571b83c",
-      "region": "TW",
-      "title": "天冷了，為何還有登革熱病例？",
-      "summary": "天冷了，為何還有登革熱病例？ 聯合報數位版",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CY0dfeGUyZHBlVGtsYUM1NlByYTByLW1ZSGJEdUk1RTZkWkJ5MVFGN1oxNTM4S3M3OWNucmdUWGdCMXQ5N2dJdVRZM28zbmNYd3ZkanI2QUZQQWc",
+      "id": "e2fcee1de17a",
+      "region": "GLOBAL",
+      "title": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
+      "summary": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiLXRMaGh5OFVFWlRkR3BzVjZkZzI1OS1tOV9ReXlyVmZKNjJ5NkM3aTdoVU4xaW1vWFZUV2RfaU00T1FoVm9XbHl2Ty16TklRWlRPazl3V242aGNtNjZjVHJzZnktVkV0OGNqaG5kZl9WZDA5WkJNYk9n",
       "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Sat, 26 Dec 2026 11:26:43 GMT",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "Sun, 20 Dec 2026 08:00:00 GMT",
       "sources": [
-        "Google News TW（疫情/群聚） (聯合報數位版)"
+        "WHO DONs（透過 RSS 備援）"
       ],
       "independent_sources": 1
     },
     {
-      "id": "d68eaa661b8f",
-      "region": "TW",
-      "title": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU",
-      "summary": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85XzVaUXoxUjlGX2ZkMzc5c3pnc0taMEhjRXk2M1g2akV4SW1jX2ZmdFUzQUtxVFF2Y0dsWi1FQ1REV0hCTF9TRjgwc1Ruc0U",
+      "id": "14ed76fd131b",
+      "region": "GLOBAL",
+      "title": "Nipah virus infection - India - World Health Organization (WHO)",
+      "summary": "Nipah virus infection - India World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaNENlSUhMdGs1MlFRWkx3V29hZllMbk9keEQwTEtwX05MbVpFd1Z1bWhObmNGaHlLLUxJakp2VGNvNUdjZFNfVDBoUkNEanBGVkd3QjJrSEJBZXgwZExjWnZTS2poT3VRUzdxc2QwSnhXSjNveWNLUWxR",
       "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 05:17:00 GMT",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "Sat, 19 Dec 2026 08:00:00 GMT",
       "sources": [
-        "Google News TW（疫情/群聚） (TVBS新聞)"
+        "WHO DONs（透過 RSS 備援）"
       ],
       "independent_sources": 1
     },
     {
-      "id": "a6484a29ea69",
-      "region": "TW",
-      "title": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3",
-      "summary": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3 今傳媒 JNEWS",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSXzVqZ0Z2Tzh6UURoejlqUFNNaDVRaFJibFVLcFR2RUNiUVdnQTBCODE0bjR0Q1V4UUpLOEdqNk1WVk12NUVEamNCX2stVFRkZ0HSAVJBVV95cUxQUl81amdGdk84elFEaHo5alBTTWg1UWhSYmxVS3BUdkVDYlFXZ0EwQjgxNG40dENVeFFKSzhHajZNVlZNdjVFRGpjQl9rLVRUZGdB",
+      "id": "2d90269add32",
+      "region": "GLOBAL",
+      "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo - World Health Organization (WHO)",
+      "summary": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qaXlkTnBqZF9wTzlKem1weHVkN0RJUzZhQjcxa1ZFekRIdW8yNTJDeHFpc19yZWl1MkhHMlhoazNmSU9zSWJQUFpXUTU3cHZIbFp5cFU4ejNvSmo5NVFGWXl3VFJWN1lYS3k1NjA0aTFCVEZNWTRHSl9R",
       "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 10:49:05 GMT",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
       "sources": [
-        "Google News TW（疫情/群聚） (今傳媒 JNEWS)"
+        "WHO DONs（透過 RSS 備援）"
       ],
       "independent_sources": 1
     },
     {
-      "id": "c3d27e611190",
-      "region": "TW",
-      "title": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區",
-      "summary": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區 Taiwan News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNzVLcTZRd3hBQWlSODVNYk5lTkxTZTNQLXFtTjBVejc1NVg3XzJkMVFReHdSVlAzaGtxZURnVFFYOTdwYVA2Zy1rUHdWZF9ldmw5VFFLQkw",
+      "id": "a123e7bdfcb3",
+      "region": "GLOBAL",
+      "title": "Yellow fever - WHO African Region - World Health Organization (WHO)",
+      "summary": "Yellow fever - WHO African Region World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VVzh4aTJfbmpWYl9VYjhiUTFoTTdKN3VteWFZY3VLZkZuNE1uNURHWEc2bkVDUWxsTXI0b0hUeHppTUJabkZ5UmJ5MzZCRDM3RWZia25hWGQwM2ZCalJrczlSV1pERHl4T0h5ZzI0Zm95S2R4SEpZSnRB",
       "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 02:31:00 GMT",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
       "sources": [
-        "Google News TW（疫情/群聚） (Taiwan News)"
+        "WHO DONs（透過 RSS 備援）"
       ],
       "independent_sources": 1
     },
     {
-      "id": "5364c7a0d320",
-      "region": "TW",
-      "title": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權",
-      "summary": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbGRidHI5LUllaldmcGh1Z0ZQOTdxcEV5cjg0UkZ6bmFYQjBKQVJaS3NESUxGTmg5M2hZTzBCR0dWRlF4Q0NMVlhtV2E5cmNUNms4V3ZGZlRLelFlOHlwYg",
+      "id": "75c05ebb0904",
+      "region": "GLOBAL",
+      "title": "Item - World Health Organization (WHO)",
+      "summary": "Item World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MbVJET3pnWnRhSko0N0FNdEZnUUdkbUd4NzhSUEV6SUlXVnVLTy1Jc2d2X0VEWlczeHpVV0VENHFxVlozbDJ0SFNpZGg5cmx1ZUtZWlJsbFd1YWxHSUxjQUhCTUs1UHRTbFE",
       "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 05:05:09 GMT",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "Tue, 16 Mar 2021 06:28:46 GMT",
       "sources": [
-        "Google News TW（疫情/群聚） (民視新聞網)"
+        "WHO DONs（透過 RSS 備援）"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "fc770a612951",
+      "region": "GLOBAL",
+      "title": "Mpox clade Ia, Germany - World Health Organization (WHO)",
+      "summary": "Mpox clade Ia, Germany World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55NDY2cTJraGxQYkNBUmQ5MVBGVUxOX3FySVpmbElnMnJQeUY1enA3NWllcFlCdk1JQlR3Qnc0azUyeE1EOGN0VjhKTUNRdHpsZmVuMFQyYU4wYkZmdmNteFFPa1A4S3BwYkVMbkRUMUY4YVpTaUhZemtR",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "sources": [
+        "WHO DONs（透過 RSS 備援）"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "3518d6e4892e",
+      "region": "JP",
+      "title": "ノロウイルスの流行シーズン到来、予防法やかかった時の対処法は",
+      "summary": "ノロウイルスの流行シーズン到来、予防法やかかった時の対処法は CNN.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ySzhNbjg0OEZjNF9zTFdyamRYckd6QktWcW9HMFZNRUVPSzR1bFQ2OTdCV3ZCc2NBYUthR0lTZXFkNEQ4M1ZoaENJYUNfRDNRVmFwTw",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 02:30:00 GMT",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (CNN.co.jp)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "526ba60ceb4b",
+      "region": "JP",
+      "title": "ノロウイルスで３０代～９０代の２２人が食中毒 宮城・柴田町",
+      "summary": "ノロウイルスで３０代～９０代の２２人が食中毒 宮城・柴田町 khb東日本放送",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Lb3QtMUlKbHRlLXhDR0wySTc4bHI1YWoxeE1vX1daU0g3b1ltb25tdjd6aW5TLU9XSlZOZDB4bGJBa0RSVTFfS25BcTN1X2c",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 07:19:00 GMT",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (khb東日本放送)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "962795c80f7e",
+      "region": "JP",
+      "title": "ノロウイルス 冬は特に注意を - 安心ラジオ",
+      "summary": "ノロウイルス 冬は特に注意を - 安心ラジオ NHK",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBRkg2WEpub2t5emttVDdvVk45WHNmSWhBVzNoYkM0S2xJQXd3YjJxYmxGQ2s2MHRVZHZSeG94N0NPZmJxLW0zM2pxaTZJWFloaHRZQkpMS2szN0dGeUpqNXVOckpNRUtJSEdqLWZBcEFWRGNZazY0Vw",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 20:47:59 GMT",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (NHK)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "bb76214369bd",
+      "region": "JP",
+      "title": "同じ飲食店で食事した女性３人が食中毒、ノロウイルスを検出…店は生かきや蒸しかきなどを提供（読売新聞オンライン）",
+      "summary": "同じ飲食店で食事した女性３人が食中毒、ノロウイルスを検出…店は生かきや蒸しかきなどを提供（読売新聞オンライン） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DcWhKSjBFRXJTTXlQUWVGQ0loQTRYMVJFWlVmRVAwYW9sRkZDOWVxVDZrRHRNWVpLc2FldlVYM2MyZXE4ak9CQkM3RURDQ1pDcmdmRlFlbXc4Y0JKbXd3VFpRVThjZmE0cGR3TWh4TUZnVlFVSFhibVFEY1F5YVE",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sat, 26 Dec 2026 03:25:06 GMT",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (Yahoo!ニュース)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "a7d70ac7b50e",
+      "region": "JP",
+      "title": "【集団食中毒】柴田町の民間事業所でノロウイルス 22人重症者なし快方へ",
+      "summary": "【集団食中毒】柴田町の民間事業所でノロウイルス 22人重症者なし快方へ TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lbW16Nzk1TlNVT2gzbWpBZFdjeFRKYXowSmFNbEhESE9tMmktWFo5V3I3WEJ4b1EzZWU2Y3lQdjgyakJIenlrcERNS0VvcGhLWnFYdWpTWHBoczF6UVU0Y2FsNWpZUDQ",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 06:09:00 GMT",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (TBS NEWS DIG)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "f58bcb61c6b4",
+      "region": "JP",
+      "title": "児童ら２５６人下痢や嘔吐、大阪 ノロウイルス検出、入院者なし",
+      "summary": "児童ら２５６人下痢や嘔吐、大阪 ノロウイルス検出、入院者なし 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTVVwODVtY0VLUGw1T1FSY3A0Q1RhLUZzbEk2NEFWYzVDZnQ5UU54b0otd0dfVEoxVnpiblVDYW1kVTlaQUxWSk5WWWZkazRScXpUeHpyaHg1ZjI0Y1ZoRzhlZnhhOGpHb3pBdG5YNk9Cc2lOaWxlSURPNzBrTGFLWjZaSUtFOGlwWVE",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 02:54:39 GMT",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (山陽新聞)"
       ],
       "independent_sources": 1
     }
