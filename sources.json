@@ -1,7 +1,8 @@
 {
   "keywords": [
-    "群聚", "流感", "RSV", "COVID", "諾羅", "登革熱", "麻疹", "不明肺炎",
-    "outbreak", "cluster", "influenza", "dengue", "measles", "pneumonia"
+    "群聚", "疫情", "傳染病", "流感", "RSV", "COVID", "新冠", "諾羅", "登革熱",
+    "麻疹", "百日咳", "結核", "猴痘", "M痘", "MERS", "不明肺炎", "院感", "感染管制",
+    "outbreak", "cluster", "influenza", "dengue", "measles", "pneumonia", "mers", "mpox"
   ],
   "sources": [
     {
@@ -57,8 +58,8 @@
   "news_sources": [
     {
       "region": "TW",
-      "name": "Google News TW（群聚/長照/疫情）",
-      "url": "https://news.google.com/rss/search?q=(群聚+OR+長照+OR+不明肺炎+OR+流感+OR+諾羅+OR+麻疹)+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "name": "Google News TW（疫情/群聚）",
+      "url": "https://news.google.com/rss/search?q=(疫情+OR+群聚+OR+不明肺炎+OR+諾羅+OR+麻疹+OR+登革熱+OR+百日咳+OR+M痘)+-NBA+-湖人+-薪資+-調薪+-標章+when:2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "type": "news_rss",
       "lang": "zh-TW",
       "cadence": "realtime"
@@ -66,23 +67,23 @@
     {
       "region": "JP",
       "name": "Google News JP（感染症/集団感染）",
-      "url": "https://news.google.com/rss/search?q=(集団感染+OR+クラスター+OR+原因不明の肺炎+OR+麻しん+OR+インフルエンザ)+when:2d&hl=ja&gl=JP&ceid=JP:ja",
+      "url": "https://news.google.com/rss/search?q=(集団感染+OR+クラスター+OR+原因不明の肺炎+OR+麻しん+OR+感染症法)+-NBA+-野球+-五輪+when:2d&hl=ja&gl=JP&ceid=JP:ja",
       "type": "news_rss",
       "lang": "ja",
       "cadence": "realtime"
     },
     {
       "region": "KR",
-      "name": "Google News KR（집단감염/폐렴/인플루엔자）",
-      "url": "https://news.google.com/rss/search?q=(집단감염+OR+원인불명+폐렴+OR+홍역+OR+인플루엔자)+when:2d&hl=ko&gl=KR&ceid=KR:ko",
+      "name": "Google News KR（집단감염/감염병）",
+      "url": "https://news.google.com/rss/search?q=(집단감염+OR+원인불명+폐렴+OR+홍역+OR+법정감염병)+-NBA+-야구+when:2d&hl=ko&gl=KR&ceid=KR:ko",
       "type": "news_rss",
       "lang": "ko",
       "cadence": "realtime"
     },
     {
       "region": "SEA",
-      "name": "Google News SEA（EN outbreak/dengue/pneumonia）",
-      "url": "https://news.google.com/rss/search?q=(Singapore+OR+Thailand+OR+Vietnam+OR+Malaysia)+(outbreak+OR+cluster+OR+dengue+OR+measles+OR+%22unknown+pneumonia%22)+when:2d&hl=en&gl=US&ceid=US:en",
+      "name": "Google News SEA（Outbreak/MERS/Dengue）",
+      "url": "https://news.google.com/rss/search?q=(MERS+OR+outbreak+OR+cluster+OR+dengue+OR+measles+OR+mpox)+(Singapore+OR+Thailand+OR+Vietnam+OR+Malaysia+OR+Taiwan)+-NBA+-basketball+when:2d&hl=en&gl=US&ceid=US:en",
       "type": "news_rss",
       "lang": "en",
       "cadence": "realtime"
