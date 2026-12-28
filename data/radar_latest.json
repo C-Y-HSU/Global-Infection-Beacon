@@ -1,5 +1,91 @@
 {
-  "updated_at": "",
+  "updated_at": "2026-12-28 15:59 TST",
   "rules_banner": "同一個來源轉載一百次，只算一項證據。沒查到的消息，不等於沒發生。官方零新增，也不等於零感染。",
-  "items": []
+  "overall_assessment": {
+    "color": "green",
+    "headline": "台灣本土登革熱維持加零且持續進行擴大監測，整體疫情受控無社區傳播。",
+    "spillover_risk": "低。歐洲新冠升溫與剛果伊波拉疫情屬遠端境外事件，雖具國際流動風險，但國內邊境監測與常規防範足以應對，對本土直接威脅有限。",
+    "facility_action": "冬季為呼吸道好發季，請機構持續落實訪客健康監測與手部衛生，並加強環境通風。"
+  },
+  "fetch_errors": [],
+  "items": [
+    {
+      "id": "17ca0af10b7e",
+      "region": "JP",
+      "title": "Infectious AgentsSurveillance Report IASR",
+      "source_type": "official",
+      "lang": "auto",
+      "independent_sources": 1,
+      "cadence": "weekly",
+      "is_new_evidence": true,
+      "red_team": "日本感染症情報中心（IASR）發布例行報告，由於屬於被動監測系統，可能存在就醫行為改變、通報延遲或無症狀感染者未被納入統計的情況，隱含未被即時察覺的潛在社區傳播風險。",
+      "blue_team": "此事件僅為日本官方例行發布的感染症週報與監視報告，屬於標準的公共衛生資訊透明化措施，無異常病例激增或突發疫情警示，不應過度解讀為當前有重大疫情爆發。",
+      "url": "https://id-info.jihs.go.jp/en/surveillance/iasr/index.html"
+    },
+    {
+      "id": "cd790571b83c",
+      "region": "TW",
+      "title": "天冷了，為何還有登革熱病例？",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "independent_sources": 1,
+      "cadence": "realtime",
+      "is_new_evidence": true,
+      "red_team": "儘管氣溫下降，台灣仍持續出現登革熱病例，顯示病毒在非傳統流行季節仍具傳播活性，可能存在隱性社區傳播鏈、病媒蚊垂直傳染或民眾警覺性降低導致的漏診風險，疫情控制難度高於預期。",
+      "blue_team": "此事件為媒體針對冬季仍有病例現象的科普報導或專題分析，基於單一媒體來源且未提供具體激增的病例數字，可能僅屬常態性零星病例或殘存疫情的尾聲，不代表出現大規模群聚爆發。",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CY0dfeGUyZHBlVGtsYUM1NlByYTByLW1ZSGJEdUk1RTZkWkJ5MVFGN1oxNTM4S3M3OWNucmdUWGdCMXQ5N2dJdVRZM28zbmNYd3ZkanI2QUZQQWc"
+    },
+    {
+      "id": "d68eaa661b8f",
+      "region": "TW",
+      "title": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "independent_sources": 1,
+      "cadence": "realtime",
+      "is_new_evidence": true,
+      "red_team": "歐洲跨年前新冠疫情升溫並出現重症與死亡個案，雖發生於境外，但隨著國際交流頻繁與假期返鄉潮，可能增加境外移入風險。若國內邊境監測與醫療體系警覺不足，恐造成潛在病毒株潛入與本土隱形傳播鏈。",
+      "blue_team": "此事件為境外媒體報導之國際疫情，屬單一新聞來源且未涉及台灣本土確診數據。冬季為呼吸道疾病好發季節，新冠疫情波動可能符合季節性背景值，尚無證據顯示對國內構成立即威脅，不需過度恐慌。",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85XzVaUXoxUjlGX2ZkMzc5c3pnc0taMEhjRXk2M1g2akV4SW1jX2ZmdFUzQUtxVFF2Y0dsWi1FQ1REV0hCTF9TRjgwc1Ruc0U"
+    },
+    {
+      "id": "a6484a29ea69",
+      "region": "TW",
+      "title": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "independent_sources": 1,
+      "cadence": "realtime",
+      "is_new_evidence": true,
+      "red_team": "雖然官方公佈本日本土登革熱新增為零，但苓雅區仍持續延長開設三個採檢站至明年1月3日，顯示社區中仍存在潛在傳播風險或高燒篩檢需求，不排除有隱性感染源或通報空窗期，防疫警戒不宜過早鬆懈。",
+      "blue_team": "本事件為單一媒體報導之例行疫情更新，高雄市本土病例維持「＋0」屬正面訊號。苓雅區採檢站延長開設屬於標準的防疫收尾與擴大監測預防措施，不代表當前有新發群聚，應視為常規的低風險持續監測作為。",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSXzVqZ0Z2Tzh6UURoejlqUFNNaDVRaFJibFVLcFR2RUNiUVdnQTBCODE0bjR0Q1V4UUpLOEdqNk1WVk12NUVEamNCX2stVFRkZ0HSAVJBVV95cUxQUl81amdGdk84elFEaHo5alBTTWg1UWhSYmxVS3BUdkVDYlFXZ0EwQjgxNG40dENVeFFKSzhHajZNVlZNdjVFRGpjQl9rLVRUZGdB"
+    },
+    {
+      "id": "c3d27e611190",
+      "region": "TW",
+      "title": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "independent_sources": 1,
+      "cadence": "realtime",
+      "is_new_evidence": true,
+      "red_team": "剛果民主共和國伊波拉疫情波及8省且累計高達逾1.4萬例、逾7000死，顯示疫情規模龐大。當地醫療資源恐嚴重匱乏，加上戰亂或基礎設施不足，實際感染與死亡人數極可能遠超官方統計，且具備國際跨區傳播風險。",
+      "blue_team": "此報導屬於境外（非洲剛果）之歷史累積疫情或綜合數據更新，對台灣本地公衛直接威脅有限。需確認該數據是否為特定歷史疫情（如2018-2020年Kivu大流行）之總結，排除近期突發擴散之可能。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNzVLcTZRd3hBQWlSODVNYk5lTkxTZTNQLXFtTjBVejc1NVg3XzJkMVFReHdSVlAzaGtxZURnVFFYOTdwYVA2Zy1rUHdWZF9ldmw5VFFLQkw"
+    },
+    {
+      "id": "5364c7a0d320",
+      "region": "TW",
+      "title": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "independent_sources": 1,
+      "cadence": "realtime",
+      "is_new_evidence": true,
+      "red_team": "台灣雖非伊波拉疫區，但國際航班頻繁，若剛果疫情持續失控且涵蓋範圍擴大，境外移入風險隨之升溫。機場檢疫若對來自高風險區的旅客詢問或追蹤不足，可能成為防範漏洞，需嚴防病原體突破邊境防線。",
+      "blue_team": "本事件為國際疫情與藥廠授權之一般新聞報導，並非台灣本土或境外移入確診個案。事件地點發生於剛果，與台灣目前公衛威脅無直接關聯，且屬於單一媒體轉載的國際舊聞或藥業動態，不需過度恐慌。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbGRidHI5LUllaldmcGh1Z0ZQOTdxcEV5cjg0UkZ6bmFYQjBKQVJaS3NESUxGTmg5M2hZTzBCR0dWRlF4Q0NMVlhtV2E5cmNUNms4V3ZGZlRLelFlOHlwYg"
+    }
+  ]
 }

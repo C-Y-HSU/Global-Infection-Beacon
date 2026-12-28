@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-28 15:23 TST",
+  "fetched_at": "2026-12-28 15:58 TST",
   "errors": [],
   "official_count": 1,
-  "news_count": 12,
-  "count": 13,
+  "news_count": 5,
+  "count": 6,
   "candidates": [
     {
       "id": "17ca0af10b7e",
@@ -92,111 +92,6 @@
       "published": "Mon, 28 Dec 2026 05:05:09 GMT",
       "sources": [
         "Google News TW（疫情/群聚） (民視新聞網)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "7cd6c96c52bd",
-      "region": "TW",
-      "title": "高雄本土登革熱今＋0 王宏榮副秘書長率跨局處視察國民市場指示三大防疫重點民宅頂樓大量雜物今日動用吊車清除攤商健康監測2週並啟動2次採檢",
-      "summary": "高雄本土登革熱今＋0 王宏榮副秘書長率跨局處視察國民市場指示三大防疫重點民宅頂樓大量雜物今日動用吊車清除攤商健康監測2週並啟動2次採檢 高雄市政府衛生局",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZTFNUnZfWTBoNEVRd3hNRks4OGU1VFVjTXFnbkx4cS1lWFVtSTBlV1NLYW9kTWc3cW82Ujl5STJkMlBFdFJWZmc4S0h3QndqcHBlZ01KUjRsX19PVFhrWkxqR2FKTUQ5SE9fRl9RMVdCNXdBdnV1d0Rkblk4OHNuMW9Fb2UxYUhYaWVuaFRQTUFad2JseWxWa3FwSVA2QUJRd1pCag",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "Sat, 26 Dec 2026 10:05:32 GMT",
-      "sources": [
-        "Google News TW（疫情/群聚） (高雄市政府衛生局)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "9a3ebb695236",
-      "region": "JP",
-      "title": "政府／戦略産業クラスターインフラ整備費に３６４９億円／地域未来戦略実現フレーム",
-      "summary": "政府／戦略産業クラスターインフラ整備費に３６４９億円／地域未来戦略実現フレーム 日刊建設工業新聞",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBuODFsazU2dXhKYVdUWTZFRkttZHl3S3FKVHpoV2hEU3JmRndYX0drM05WaldqNGl0OUhWT005eXJaQUU3alNz",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 07:01:42 GMT",
-      "sources": [
-        "Google News JP（感染症/集団感染） (日刊建設工業新聞)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "8342c256fc31",
-      "region": "JP",
-      "title": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
-      "summary": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rQThNVWlKckdiVDBJdVc0NEZSUDdpRHNPWllCenhVMW9DcHh2OVdQb1hlTTNtTjBqN1pnTy1EWVBRNF9uT2ZrcnppeUdvMGtIVnFoVi1oNEdvbzlySm1ZWUNnenBBOE44ZXc",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 04:31:46 GMT",
-      "sources": [
-        "Google News JP（感染症/集団感染） (ITmedia)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "739d0614c3ba",
-      "region": "JP",
-      "title": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース",
-      "summary": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE9Dc09YRW9uQU5tSFM4VlFpS2NTTmowZlZOalZVaGYycWRRM1dhd1BCU2lIaHZ5Qnotdll2VTN6VVYtZmhoZU9FLWtGbFhxakJteUtjN1FfUmFGQlVkUUNCOVMxWFZ0ZUJQc01zTk5vei0wck1aMXV6WlpRMVJUY3BRN1A3UHRHWDJIZllZcjNUMmJXNW9MQXhyUDlXUDhiSmJMVVJrVkdXQjdQWWNWaVppZmY4S19DQmpxclg4OA",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 20:00:00 GMT",
-      "sources": [
-        "Google News JP（感染症/集団感染） (合同会社ロケットボーイズ)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "f5d0c45cd7ba",
-      "region": "JP",
-      "title": "野付風蓮の国立公園化へ 産業クラスター創造研究会が会員勉強会【根室市】",
-      "summary": "野付風蓮の国立公園化へ 産業クラスター創造研究会が会員勉強会【根室市】 釧路新聞電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JYTNseFNnc3o5WUIzU1BubzlhQ2JBa3ZrbzZDOXM4VFNrWFc2SFd0cmVLUHZkZi1vUzRtZXBlMjFKRktSRlVDbDVKdmpvcUY1N3lv",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "Sat, 26 Dec 2026 19:02:21 GMT",
-      "sources": [
-        "Google News JP（感染症/集団感染） (釧路新聞電子版)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "b755197ee8fe",
-      "region": "JP",
-      "title": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む（画像）",
-      "summary": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む（画像） ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5idlhZbkd2NUZUYm1ZY2h4eUoxVUxVZTVjYU5Hb0I4aVpNWFRaUlpXUnlRM2dfRDEtb2lQbk9hdlF3Q012MUhMQ0F4azZkLTl2NWFZbE9FNnU2cW5ENjFmVFVxUlotalFJb1RoMzB2MWxMNUk5R09HeG56blNaUQ",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 04:46:39 GMT",
-      "sources": [
-        "Google News JP（感染症/集団感染） (ITmedia)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "b258b0034331",
-      "region": "JP",
-      "title": "インパネ全体、メータークラスターなど、これでもかというほどオーバルだらけ",
-      "summary": "インパネ全体、メータークラスターなど、これでもかというほどオーバルだらけ MonoMax web",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tU1NTalZ6aDJyNldMUFVwcEljczdvYnNoMElpZ3FGY0dFdjJqaHdEOTEtU19rRUp4STNkMXJ4eU1UTVZzWjNQTTRic2dNU09ZVmlPZDBONlIteWVEVFRtWnVpNDluUQ",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 22:45:28 GMT",
-      "sources": [
-        "Google News JP（感染症/集団感染） (MonoMax web)"
       ],
       "independent_sources": 1
     }
