@@ -1,17 +1,86 @@
 {
-  "updated_at": "2026-12-28 08:00 TST",
+  "updated_at": "2026-12-28 11:25 TST",
   "rules_banner": "同一個來源轉載一百次，只算一項證據。沒查到的消息，不等於沒發生。官方零新增，也不等於零感染。",
+  "fetch_errors": [
+    "MY Malaysia MOH: 403 Client Error: Forbidden for url: https://www.moh.gov.my/en/component/content/category/perkhidmatan/hubungi-kami/info-kesihatan/penyakit-berjangkit"
+  ],
   "items": [
     {
-      "id": "demo-001",
-      "region": "JP",
-      "title": "範例：呼吸道群聚監測提醒",
+      "id": "b73cbadf2e26",
+      "region": "GLOBAL",
+      "title": "Disease Outbreak News",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "AI 分析失敗：404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "blue_team": "請點擊來源連結人工複核。",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news"
+    },
+    {
+      "id": "5ac9776137a6",
+      "region": "GLOBAL",
+      "title": "COVID-19 dashboard",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "AI 分析失敗：404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "blue_team": "請點擊來源連結人工複核。",
+      "url": "https://data.who.int/dashboards/covid19/cases"
+    },
+    {
+      "id": "8eeda91a8885",
+      "region": "GLOBAL",
+      "title": "Therapeutics for people with COVID-19",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "AI 分析失敗：404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "blue_team": "請點擊來源連結人工複核。",
+      "url": "https://www.who.int/therapeutics"
+    },
+    {
+      "id": "b24efc12e6a9",
+      "region": "KR",
+      "title": "Trends in infectious disease outbreaks and surveillance system",
       "independent_sources": 1,
       "cadence": "weekly",
       "is_new_evidence": true,
-      "red_team": "可能存在輕症未採檢或通報延遲，需留意機構探視與跨區移動。",
-      "blue_team": "目前仍屬冬季常見呼吸道背景值，且同篇報導被多家媒體轉載。",
-      "url": "https://id-info.jihs.go.jp/en/index.html"
+      "red_team": "AI 分析失敗：404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "blue_team": "請點擊來源連結人工複核。",
+      "url": "https://www.kdca.go.kr/eng/4353/subview.do"
+    },
+    {
+      "id": "91ca7345ef54",
+      "region": "KR",
+      "title": "Korea Influenza Weekly Report",
+      "independent_sources": 1,
+      "cadence": "weekly",
+      "is_new_evidence": true,
+      "red_team": "AI 分析失敗：404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "blue_team": "請點擊來源連結人工複核。",
+      "url": "https://www.kdca.go.kr/eng/4293/subview.do"
+    },
+    {
+      "id": "7d8a708fede1",
+      "region": "TH",
+      "title": "Health Advice for Travellers on Influenza",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "AI 分析失敗：404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "blue_team": "請點擊來源連結人工複核。",
+      "url": "https://ddc.moph.go.th/uploads/files_en/filedata/Health Advice for Travellers on Influenza.pdf"
+    },
+    {
+      "id": "5f6f82932cfd",
+      "region": "TH",
+      "title": "The 6th ASEAN Dengue Day 2016 14?15 June 2016 at Shangri-La Hotel Bangkok, Thailand. Theme Community Empowerment A Sustainable Success to Fight Dengue.",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "AI 分析失敗：404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}",
+      "blue_team": "請點擊來源連結人工複核。",
+      "url": "https://ddc.moph.go.th/uploads/files_en/filedata/Tentative Schedule_ADD 2016.pdf"
     }
   ]
 }

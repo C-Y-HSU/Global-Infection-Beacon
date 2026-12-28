@@ -1,0 +1,100 @@
+{
+  "fetched_at": "2026-12-28 11:25 TST",
+  "errors": [
+    "MY Malaysia MOH: 403 Client Error: Forbidden for url: https://www.moh.gov.my/en/component/content/category/perkhidmatan/hubungi-kami/info-kesihatan/penyakit-berjangkit"
+  ],
+  "count": 7,
+  "candidates": [
+    {
+      "id": "b73cbadf2e26",
+      "region": "GLOBAL",
+      "title": "Disease Outbreak News",
+      "summary": "",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news",
+      "cadence": "irregular",
+      "published": "",
+      "sources": [
+        "WHO DONs"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "5ac9776137a6",
+      "region": "GLOBAL",
+      "title": "COVID-19 dashboard",
+      "summary": "",
+      "url": "https://data.who.int/dashboards/covid19/cases",
+      "cadence": "irregular",
+      "published": "",
+      "sources": [
+        "WHO DONs"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "8eeda91a8885",
+      "region": "GLOBAL",
+      "title": "Therapeutics for people with COVID-19",
+      "summary": "",
+      "url": "https://www.who.int/therapeutics",
+      "cadence": "irregular",
+      "published": "",
+      "sources": [
+        "WHO DONs"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "b24efc12e6a9",
+      "region": "KR",
+      "title": "Trends in infectious disease outbreaks and surveillance system",
+      "summary": "",
+      "url": "https://www.kdca.go.kr/eng/4353/subview.do",
+      "cadence": "weekly",
+      "published": "",
+      "sources": [
+        "KDCA"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "91ca7345ef54",
+      "region": "KR",
+      "title": "Korea Influenza Weekly Report",
+      "summary": "",
+      "url": "https://www.kdca.go.kr/eng/4293/subview.do",
+      "cadence": "weekly",
+      "published": "",
+      "sources": [
+        "KDCA"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "7d8a708fede1",
+      "region": "TH",
+      "title": "Health Advice for Travellers on Influenza",
+      "summary": "",
+      "url": "https://ddc.moph.go.th/uploads/files_en/filedata/Health Advice for Travellers on Influenza.pdf",
+      "cadence": "irregular",
+      "published": "",
+      "sources": [
+        "Thailand DDC"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "5f6f82932cfd",
+      "region": "TH",
+      "title": "The 6th ASEAN Dengue Day 2016 14?15 June 2016 at Shangri-La Hotel Bangkok, Thailand. Theme Community Empowerment A Sustainable Success to Fight Dengue.",
+      "summary": "",
+      "url": "https://ddc.moph.go.th/uploads/files_en/filedata/Tentative Schedule_ADD 2016.pdf",
+      "cadence": "irregular",
+      "published": "",
+      "sources": [
+        "Thailand DDC"
+      ],
+      "independent_sources": 1
+    }
+  ]
+}
