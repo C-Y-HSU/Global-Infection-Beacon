@@ -1,5 +1,6 @@
 import json
 import os
+import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -7,6 +8,7 @@ from google import genai
 
 TST = timezone(timedelta(hours=8))
 RULES_BANNER = "同一個來源轉載一百次，只算一項證據。沒查到的消息，不等於沒發生。官方零新增，也不等於零感染。"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 
 def analyze_item(client: genai.Client, item: dict) -> dict:
@@ -19,6 +21,7 @@ def analyze_item(client: genai.Client, item: dict) -> dict:
 4. 不可編造原文未提及的病例數或地點。
 
 事件資料：
+- 類型：{"官方公告" if item.get("source_type") == "official" else "媒體新聞"}
 - 地區：{item.get('region')}
 - 來源：{", ".join(item.get('sources', []))}
 - 標題：{item.get('title')}
@@ -30,12 +33,22 @@ def analyze_item(client: genai.Client, item: dict) -> dict:
   "blue_team": "替代解釋或降噪說明（如季節性背景值、例行週報、舊聞、翻譯誤差、單一來源），50-100字。"
 }}
 """
-    resp = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-    )
-    text = resp.text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
-    return json.loads(text)
+    last_err = None
+    for attempt in range(2):
+        try:
+            resp = client.models.generate_content(
+                model=MODEL_NAME,
+                contents=prompt,
+            )
+            text = (resp.text or "").strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
+            return json.loads(text)
+        except Exception as e:
+            last_err = e
+            if "429" in str(e) and attempt == 0:
+                print("觸發 429 限速，等待 60 秒後重試...")
+                time.sleep(60)
+                continue
+            raise last_err
 
 
 def main():
@@ -56,14 +69,29 @@ def main():
 
     client = genai.Client(api_key=api_key)
     output_items = []
+    api_calls = 0
 
     for cand in raw_data.get("candidates", []):
         cid = cand["id"]
-        if cid in prev_map and prev_map[cid].get("independent_sources") == cand.get("independent_sources"):
-            reused = dict(prev_map[cid])
+        prev_item = prev_map.get(cid)
+        prev_failed = bool(prev_item and str(prev_item.get("red_team", "")).startswith("AI 分析失敗"))
+
+        if (
+            prev_item
+            and not prev_failed
+            and prev_item.get("independent_sources") == cand.get("independent_sources")
+        ):
+            reused = dict(prev_item)
             reused["is_new_evidence"] = False
+            reused["source_type"] = cand.get("source_type", reused.get("source_type", "official"))
+            reused["lang"] = cand.get("lang", reused.get("lang", "auto"))
             output_items.append(reused)
             continue
+
+        # 每次呼叫前先間隔 5 秒，避免超過 Free Tier 15 RPM
+        if api_calls > 0:
+            time.sleep(5)
+        api_calls += 1
 
         try:
             rb = analyze_item(client, cand)
@@ -77,14 +105,14 @@ def main():
             "id": cid,
             "region": cand["region"],
             "title": cand["title"],
+            "source_type": cand.get("source_type", "official"),
+            "lang": cand.get("lang", "auto"),
             "independent_sources": cand.get("independent_sources", 1),
             "cadence": cand.get("cadence", "irregular"),
             "is_new_evidence": True,
             "red_team": red_text,
             "blue_team": blue_text,
             "url": cand["url"],
-            "source_type": cand.get("source_type", "official"),
-            "lang": cand.get("lang", "auto"),
         })
 
     result = {
@@ -94,7 +122,7 @@ def main():
         "items": output_items,
     }
     latest_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"完成紅藍對抗：共 {len(output_items)} 筆")
+    print(f"完成紅藍對抗：共 {len(output_items)} 筆（本次呼叫 AI {api_calls} 次）")
 
 
 if __name__ == "__main__":
