@@ -119,11 +119,19 @@ def main():
         raise FileNotFoundError("找不到 data/raw_candidates.json")
 
     raw_data = json.loads(raw_path.read_text(encoding="utf-8"))
+    now_str = datetime.now(TST).strftime("%Y-%m-%d %H:%M TST")
+
     latest_path = Path("data/radar_latest.json")
     prev_map = {}
     if latest_path.exists():
         prev = json.loads(latest_path.read_text(encoding="utf-8"))
         prev_map = {x["id"]: x for x in prev.get("items", []) if "id" in x}
+
+    history_path = Path("data/seen_history.json")
+    history_map = {}
+    if history_path.exists():
+        hist_data = json.loads(history_path.read_text(encoding="utf-8"))
+        history_map = hist_data.get("entries", {})
 
     client = genai.Client(api_key=api_key)
     output_items = []
@@ -132,8 +140,21 @@ def main():
     for cand in raw_data.get("candidates", []):
         cid = cand["id"]
         prev_item = prev_map.get(cid)
+        hist_entry = history_map.get(cid)
+
         prev_failed = bool(prev_item and str(prev_item.get("red_team", "")).startswith("AI 分析失敗"))
         missing_light = bool(prev_item and "card_light" not in prev_item)
+
+        if hist_entry is None:
+            seen_status = "new"
+            first_seen = now_str
+            seen_count = 1
+        else:
+            first_seen = hist_entry.get("first_seen", now_str)
+            seen_count = int(hist_entry.get("seen_count", 1)) + 1
+            title_changed = hist_entry.get("title") != cand.get("title")
+            sources_grew = cand.get("independent_sources", 1) > int(hist_entry.get("max_sources", 1))
+            seen_status = "updated" if (title_changed or sources_grew) else "seen"
 
         if (
             prev_item
@@ -142,56 +163,79 @@ def main():
             and prev_item.get("independent_sources") == cand.get("independent_sources")
         ):
             reused = dict(prev_item)
-            reused["is_new_evidence"] = False
+            reused["is_new_evidence"] = seen_status in ("new", "updated")
+            reused["seen_status"] = seen_status
+            reused["first_seen"] = first_seen
+            reused["last_seen"] = now_str
+            reused["seen_count"] = seen_count
             reused["source_type"] = cand.get("source_type", reused.get("source_type", "official"))
             reused["lang"] = cand.get("lang", reused.get("lang", "auto"))
             output_items.append(reused)
-            continue
+        else:
+            if api_calls > 0:
+                time.sleep(5)
+            api_calls += 1
 
-        if api_calls > 0:
-            time.sleep(5)
-        api_calls += 1
+            try:
+                rb = analyze_item(client, cand)
+                red_text = rb.get("red_team", "")
+                blue_text = rb.get("blue_team", "")
+                card_light = normalize_card_light(rb.get("card_light", "yellow"))
+                light_reason = rb.get("light_reason", "")
+            except Exception as e:
+                red_text = f"AI 分析失敗：{e}"
+                blue_text = "請點擊來源連結人工複核。"
+                card_light = "yellow"
+                light_reason = "分析失敗，暫列待複核"
 
-        try:
-            rb = analyze_item(client, cand)
-            red_text = rb.get("red_team", "")
-            blue_text = rb.get("blue_team", "")
-            card_light = normalize_card_light(rb.get("card_light", "yellow"))
-            light_reason = rb.get("light_reason", "")
-        except Exception as e:
-            red_text = f"AI 分析失敗：{e}"
-            blue_text = "請點擊來源連結人工複核。"
-            card_light = "yellow"
-            light_reason = "分析失敗，暫列待複核"
+            output_items.append({
+                "id": cid,
+                "region": cand["region"],
+                "title": cand["title"],
+                "source_type": cand.get("source_type", "official"),
+                "lang": cand.get("lang", "auto"),
+                "independent_sources": cand.get("independent_sources", 1),
+                "cadence": cand.get("cadence", "irregular"),
+                "is_new_evidence": seen_status in ("new", "updated"),
+                "seen_status": seen_status,
+                "first_seen": first_seen,
+                "last_seen": now_str,
+                "seen_count": seen_count,
+                "card_light": card_light,
+                "light_reason": light_reason,
+                "red_team": red_text,
+                "blue_team": blue_text,
+                "url": cand["url"],
+            })
 
-        output_items.append({
-            "id": cid,
-            "region": cand["region"],
-            "title": cand["title"],
-            "source_type": cand.get("source_type", "official"),
-            "lang": cand.get("lang", "auto"),
-            "independent_sources": cand.get("independent_sources", 1),
-            "cadence": cand.get("cadence", "irregular"),
-            "is_new_evidence": True,
-            "card_light": card_light,
-            "light_reason": light_reason,
-            "red_team": red_text,
-            "blue_team": blue_text,
-            "url": cand["url"],
-        })
+        history_map[cid] = {
+            "first_seen": first_seen,
+            "last_seen": now_str,
+            "seen_count": seen_count,
+            "title": cand.get("title", ""),
+            "url": cand.get("url", ""),
+            "max_sources": max(
+                int((hist_entry or {}).get("max_sources", 1)),
+                int(cand.get("independent_sources", 1)),
+            ),
+        }
 
     if api_calls > 0:
         time.sleep(5)
     overall = summarize_taiwan_light(client, output_items)
 
     result = {
-        "updated_at": datetime.now(TST).strftime("%Y-%m-%d %H:%M TST"),
+        "updated_at": now_str,
         "rules_banner": RULES_BANNER,
         "overall_assessment": overall,
         "fetch_errors": raw_data.get("errors", []),
         "items": output_items,
     }
     latest_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    history_path.write_text(
+        json.dumps({"updated_at": now_str, "entries": history_map}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
     print(f"完成紅藍對抗：共 {len(output_items)} 筆（本次呼叫 AI {api_calls + 1} 次，燈號：{overall.get('color')}）")
 
 
