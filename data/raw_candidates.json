@@ -1,10 +1,6 @@
 {
-  "fetched_at": "2026-12-28 23:29 TST",
-  "errors": [
-    "[官方] KR KDCA 傳染病統計: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4292/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7f15f1bf4fd0>, 'Connection to www.kdca.go.kr timed out. (connect timeout=30)'))",
-    "[官方] KR KDCA 流感週報: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4293/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7f15f221be90>, 'Connection to www.kdca.go.kr timed out. (connect timeout=30)'))",
-    "[官方] TH Thailand DDC: HTTPSConnectionPool(host='ddc.moph.go.th', port=443): Max retries exceeded with url: /en/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ddc.moph.go.th', port=443) at 0x7f15f1bf7c90>, 'Connection to ddc.moph.go.th timed out. (connect timeout=30)'))"
-  ],
+  "fetched_at": "2026-12-29 06:14 TST",
+  "errors": [],
   "official_count": 15,
   "news_count": 12,
   "count": 27,
@@ -280,6 +276,21 @@
       "independent_sources": 1
     },
     {
+      "id": "fc770a612951",
+      "region": "GLOBAL",
+      "title": "Mpox clade Ia, Germany - World Health Organization (WHO)",
+      "summary": "Mpox clade Ia, Germany World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55NDY2cTJraGxQYkNBUmQ5MVBGVUxOX3FySVpmbElnMnJQeUY1enA3NWllcFlCdk1JQlR3Qnc0azUyeE1EOGN0VjhKTUNRdHpsZmVuMFQyYU4wYkZmdmNteFFPa1A4S3BwYkVMbkRUMUY4YVpTaUhZemtR",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "2026-12-18 16:00 TST",
+      "sources": [
+        "WHO DONs（透過 RSS 備援）"
+      ],
+      "independent_sources": 1
+    },
+    {
       "id": "a123e7bdfcb3",
       "region": "GLOBAL",
       "title": "Yellow fever - WHO African Region - World Health Organization (WHO)",
@@ -310,21 +321,6 @@
       "independent_sources": 1
     },
     {
-      "id": "fc770a612951",
-      "region": "GLOBAL",
-      "title": "Mpox clade Ia, Germany - World Health Organization (WHO)",
-      "summary": "Mpox clade Ia, Germany World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55NDY2cTJraGxQYkNBUmQ5MVBGVUxOX3FySVpmbElnMnJQeUY1enA3NWllcFlCdk1JQlR3Qnc0azUyeE1EOGN0VjhKTUNRdHpsZmVuMFQyYU4wYkZmdmNteFFPa1A4S3BwYkVMbkRUMUY4YVpTaUhZemtR",
-      "source_type": "news",
-      "lang": "en",
-      "cadence": "daily",
-      "published": "2026-12-18 16:00 TST",
-      "sources": [
-        "WHO DONs（透過 RSS 備援）"
-      ],
-      "independent_sources": 1
-    },
-    {
       "id": "4211b06547a0",
       "region": "TW",
       "title": "中國有感染源不明的MERS疫情，媒體報導過度渲染為「不明病毒疫情」",
@@ -336,36 +332,6 @@
       "published": "2026-12-28 18:21 TST",
       "sources": [
         "Google News TW（疫情/群聚） (台灣事實查核中心)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "d68eaa661b8f",
-      "region": "TW",
-      "title": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU",
-      "summary": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85XzVaUXoxUjlGX2ZkMzc5c3pnc0taMEhjRXk2M1g2akV4SW1jX2ZmdFUzQUtxVFF2Y0dsWi1FQ1REV0hCTF9TRjgwc1Ruc0U",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-28 13:17 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (TVBS新聞)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "c3d27e611190",
-      "region": "TW",
-      "title": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區",
-      "summary": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區 Taiwan News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNzVLcTZRd3hBQWlSODVNYk5lTkxTZTNQLXFtTjBVejc1NVg3XzJkMVFReHdSVlAzaGtxZURnVFFYOTdwYVA2Zy1rUHdWZF9ldmw5VFFLQkw",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-28 10:31 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (Taiwan News)"
       ],
       "independent_sources": 1
     },
@@ -385,32 +351,62 @@
       "independent_sources": 1
     },
     {
-      "id": "e618e34960b3",
+      "id": "d68eaa661b8f",
       "region": "TW",
-      "title": "獨家》高雄中央公園噴登革熱藥未公告！毛孩拉血送急診 市府允檢討改進",
-      "summary": "獨家》高雄中央公園噴登革熱藥未公告！毛孩拉血送急診 市府允檢討改進 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PYlVnVWxnN3RaaFgzeGc5NDctaWtJcFdhOGxSZmJDbFZxNkVPVVpMSzJGVFBOX19MX2FPTXhNX25LZEJPZVp6R05ZdHpXYmtxSGNmMFhydnFNVzNNbWVpQmNvOEU3U0VuT1ZRLWJR",
+      "title": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU",
+      "summary": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85XzVaUXoxUjlGX2ZkMzc5c3pnc0taMEhjRXk2M1g2akV4SW1jX2ZmdFUzQUtxVFF2Y0dsWi1FQ1REV0hCTF9TRjgwc1Ruc0U",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-28 15:51 TST",
+      "published": "2026-12-28 13:17 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (中時新聞網)"
+        "Google News TW（疫情/群聚） (TVBS新聞)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "5364c7a0d320",
+      "id": "fec7b18df092",
       "region": "TW",
-      "title": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權",
-      "summary": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbGRidHI5LUllaldmcGh1Z0ZQOTdxcEV5cjg0UkZ6bmFYQjBKQVJaS3NESUxGTmg5M2hZTzBCR0dWRlF4Q0NMVlhtV2E5cmNUNms4V3ZGZlRLelFlOHlwYg",
+      "title": "民主剛果伊波拉疫情逾7000死 致死率超過50%",
+      "summary": "民主剛果伊波拉疫情逾7000死 致死率超過50% 聚財網",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56NmpjeWZUWWtkV2NSNGVja3ktd3ZDUzVfZDdsbEY0R0hZWV9Zdy11NmI1QzVwLUVKMzBDX2xIaDVVRnZhc292RUpMckg",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-28 13:05 TST",
+      "published": "2026-12-29 01:03 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (民視新聞網)"
+        "Google News TW（疫情/群聚） (聚財網)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "c3d27e611190",
+      "region": "TW",
+      "title": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區",
+      "summary": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區 Taiwan News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNzVLcTZRd3hBQWlSODVNYk5lTkxTZTNQLXFtTjBVejc1NVg3XzJkMVFReHdSVlAzaGtxZURnVFFYOTdwYVA2Zy1rUHdWZF9ldmw5VFFLQkw",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-28 10:31 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (Taiwan News)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "2853424698de",
+      "region": "TW",
+      "title": "美國麻疹反彈背后的隱性經濟成本- 股市爆料同學會",
+      "summary": "美國麻疹反彈背后的隱性經濟成本- 股市爆料同學會 CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XOTBTVGhteTgyVzhPcUJpUzgyekNKbnVKSkVDQmtZekIxSnFNdmhONm1IS3kwQXI5T1Q5YUVLS1llcjljcEdCMmt0MnhpMFowMm4xMFpvdi0",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-28 20:29 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (CMoney)"
       ],
       "independent_sources": 1
     }

@@ -1,17 +1,13 @@
 {
-  "updated_at": "2026-12-28 23:29 TST",
+  "updated_at": "2026-12-29 06:14 TST",
   "rules_banner": "同一個來源轉載一百次，只算一項證據。沒查到的消息，不等於沒發生。官方零新增，也不等於零感染。",
   "overall_assessment": {
-    "color": "red",
-    "headline": "台灣本島近期確診本土茲卡病毒與登革熱群聚感染，且面臨多項國際高致命性傳染病境外移入威脅，社區與醫療體系持續承受傳播風險。",
-    "spillover_risk": "高。中國新疆MERS、印度立百病毒及非洲剛果伊波拉等境外疫情嚴峻且致死率高，隨國際商旅往來恐增加境外移入風險，若國內醫療院所與基層未能落實TOCC問診與防護，極易造成本土次級感染與醫療體系衝擊。",
-    "facility_action": "請落實訪客健康監測與TOCC登錄，嚴格執行環境清消與病媒蚊孳生源清除，並提高住民疑似呼吸道或發燒症狀之警覺。"
+    "color": "yellow",
+    "headline": "總燈號評估暫時無法產生（503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}），預設為待驗證黃燈。",
+    "spillover_risk": "請依最新 WHO DONs 與 TW CDC 公告人工判定。",
+    "facility_action": "維持住民症狀日誌、發燒/呼吸道群聚警戒與探視分流。"
   },
-  "fetch_errors": [
-    "[官方] KR KDCA 傳染病統計: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4292/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7f15f1bf4fd0>, 'Connection to www.kdca.go.kr timed out. (connect timeout=30)'))",
-    "[官方] KR KDCA 流感週報: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4293/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7f15f221be90>, 'Connection to www.kdca.go.kr timed out. (connect timeout=30)'))",
-    "[官方] TH Thailand DDC: HTTPSConnectionPool(host='ddc.moph.go.th', port=443): Max retries exceeded with url: /en/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ddc.moph.go.th', port=443) at 0x7f15f1bf7c90>, 'Connection to ddc.moph.go.th timed out. (connect timeout=30)'))"
-  ],
+  "fetch_errors": [],
   "items": [
     {
       "id": "3dd751bdd039",
@@ -29,8 +25,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/1pxlPXX46TSU8NA8f4AAhg",
       "published": "2026-12-23 11:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -49,8 +45,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/iNP2oZgSNfXlHuoR857jmg",
       "published": "2026-12-22 14:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -69,8 +65,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/2ajfHFM2xZjRws-dg1OEpA",
       "published": "2026-12-22 14:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -89,8 +85,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/c6Uur9_5S5ZfyzswypcMmA",
       "published": "2026-12-21 15:30 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -109,8 +105,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/0aoXWw0V8DihGy5YzTwF0w",
       "published": "2026-12-19 11:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -124,8 +120,8 @@
       "cadence": "daily",
       "is_new_evidence": true,
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1,
       "card_light": "red",
       "light_reason": "國內出現首例本土茲卡病毒感染症確定病例，具跨區擴散與病媒傳播風險，符合高關注威脅。",
@@ -149,8 +145,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/qrSSmuiqCb73d_qxysSfBw",
       "published": "2026-12-15 14:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -169,8 +165,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/-AAOV6kxs96Fja1VJtq_Tg",
       "published": "2026-12-18 15:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -189,8 +185,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/vNeFJtEDxISUrJQdVB528g",
       "published": "2026-12-11 11:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -209,8 +205,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/aWY-K0oqLwVAmKt5BxtNDg",
       "published": "2026-12-10 14:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -229,8 +225,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/Us36ybBpnN9v2IE4-c4PXA",
       "published": "2026-11-25 14:30 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -249,8 +245,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/3iF5fOupdEfApSJpC18Msg",
       "published": "2026-11-24 14:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -269,8 +265,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/C9hSE6TzHkGgE6WdjmoUaQ",
       "published": "2026-11-11 10:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -289,8 +285,8 @@
       "url": "https://www.cdc.gov.tw/Bulletin/Detail/egRYQ6riquLMkRfhvcQ71A",
       "published": "2026-09-10 14:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -304,8 +300,8 @@
       "cadence": "weekly",
       "is_new_evidence": true,
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1,
       "card_light": "green",
       "light_reason": "此為日本感染症情報中心例行週報，屬於常規疫情監測與背景統計資料，無異常警訊。",
@@ -329,8 +325,8 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiLXRMaGh5OFVFWlRkR3BzVjZkZzI1OS1tOV9ReXlyVmZKNjJ5NkM3aTdoVU4xaW1vWFZUV2RfaU00T1FoVm9XbHl2Ty16TklRWlRPazl3V242aGNtNjZjVHJzZnktVkV0OGNqaG5kZl9WZDA5WkJNYk9n",
       "published": "2026-12-20 16:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -349,8 +345,8 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaNENlSUhMdGs1MlFRWkx3V29hZllMbk9keEQwTEtwX05MbVpFd1Z1bWhObmNGaHlLLUxJakp2VGNvNUdjZFNfVDBoUkNEanBGVkd3QjJrSEJBZXgwZExjWnZTS2poT3VRUzdxc2QwSnhXSjNveWNLUWxR",
       "published": "2026-12-19 16:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -369,48 +365,8 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qaXlkTnBqZF9wTzlKem1weHVkN0RJUzZhQjcxa1ZFekRIdW8yNTJDeHFpc19yZWl1MkhHMlhoazNmSU9zSWJQUFpXUTU3cHZIbFp5cFU4ejNvSmo5NVFGWXl3VFJWN1lYS3k1NjA0aTFCVEZNWTRHSl9R",
       "published": "2026-12-18 16:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
-      "seen_count": 1
-    },
-    {
-      "id": "a123e7bdfcb3",
-      "region": "GLOBAL",
-      "title": "Yellow fever - WHO African Region - World Health Organization (WHO)",
-      "source_type": "news",
-      "lang": "en",
-      "independent_sources": 1,
-      "cadence": "daily",
-      "is_new_evidence": true,
-      "card_light": "red",
-      "light_reason": "WHO DONs 發布黃熱病疫情，屬於高危病原與國際關注的跨區擴散威脅。",
-      "red_team": "非洲地區黃熱病監測可能存在顯著的通報延遲與檢測能量不足，實際感染人數可能高於官方公佈數據，且具備向非 endemic 區擴散之國際傳播風險。",
-      "blue_team": "此資訊來自 WHO DONs 例行疾病暴發新聞，屬常規疫情通報而非突發新型威脅，非洲地區本為黃熱病流行區，具備季節性背景值，不代表全球立即性大流行。",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VVzh4aTJfbmpWYl9VYjhiUTFoTTdKN3VteWFZY3VLZkZuNE1uNURHWEc2bkVDUWxsTXI0b0hUeHppTUJabkZ5UmJ5MzZCRDM3RWZia25hWGQwM2ZCalJrczlSV1pERHl4T0h5ZzI0Zm95S2R4SEpZSnRB",
-      "published": "2026-12-18 16:00 TST",
-      "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
-      "seen_count": 1
-    },
-    {
-      "id": "75c05ebb0904",
-      "region": "GLOBAL",
-      "title": "Item - World Health Organization (WHO)",
-      "source_type": "news",
-      "lang": "en",
-      "independent_sources": 1,
-      "cadence": "daily",
-      "is_new_evidence": true,
-      "card_light": "green",
-      "light_reason": "資訊內容過於籠統且缺乏具體疫情數據，僅為WHO一般性摘要項目，無急迫威脅。",
-      "red_team": "儘管摘要未提供具體細節，但WHO DONs發布的資訊通常涉及全球重要疫情。官方可能存在通報延遲或資訊尚未完全公開的風險，需持續追蹤後續是否有高風險病原體警示。",
-      "blue_team": "該項目為單一RSS來源的通用標題與摘要，缺乏實質事件內容，極可能僅為系統自動抓取的例行性目錄更新或格式錯誤，不具備流行病學警訊意義。",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MbVJET3pnWnRhSko0N0FNdEZnUUdkbUd4NzhSUEV6SUlXVnVLTy1Jc2d2X0VEWlczeHpVV0VENHFxVlozbDJ0SFNpZGg5cmx1ZUtZWlJsbFd1YWxHSUxjQUhCTUs1UHRTbFE",
-      "published": "2021-03-16 14:28 TST",
-      "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -429,8 +385,48 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55NDY2cTJraGxQYkNBUmQ5MVBGVUxOX3FySVpmbElnMnJQeUY1enA3NWllcFlCdk1JQlR3Qnc0azUyeE1EOGN0VjhKTUNRdHpsZmVuMFQyYU4wYkZmdmNteFFPa1A4S3BwYkVMbkRUMUY4YVpTaUhZemtR",
       "published": "2026-12-18 16:00 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
+      "seen_count": 1
+    },
+    {
+      "id": "a123e7bdfcb3",
+      "region": "GLOBAL",
+      "title": "Yellow fever - WHO African Region - World Health Organization (WHO)",
+      "source_type": "news",
+      "lang": "en",
+      "independent_sources": 1,
+      "cadence": "daily",
+      "is_new_evidence": true,
+      "card_light": "red",
+      "light_reason": "WHO DONs 發布黃熱病疫情，屬於高危病原與國際關注的跨區擴散威脅。",
+      "red_team": "非洲地區黃熱病監測可能存在顯著的通報延遲與檢測能量不足，實際感染人數可能高於官方公佈數據，且具備向非 endemic 區擴散之國際傳播風險。",
+      "blue_team": "此資訊來自 WHO DONs 例行疾病暴發新聞，屬常規疫情通報而非突發新型威脅，非洲地區本為黃熱病流行區，具備季節性背景值，不代表全球立即性大流行。",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VVzh4aTJfbmpWYl9VYjhiUTFoTTdKN3VteWFZY3VLZkZuNE1uNURHWEc2bkVDUWxsTXI0b0hUeHppTUJabkZ5UmJ5MzZCRDM3RWZia25hWGQwM2ZCalJrczlSV1pERHl4T0h5ZzI0Zm95S2R4SEpZSnRB",
+      "published": "2026-12-18 16:00 TST",
+      "seen_status": "new",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
+      "seen_count": 1
+    },
+    {
+      "id": "75c05ebb0904",
+      "region": "GLOBAL",
+      "title": "Item - World Health Organization (WHO)",
+      "source_type": "news",
+      "lang": "en",
+      "independent_sources": 1,
+      "cadence": "daily",
+      "is_new_evidence": true,
+      "card_light": "green",
+      "light_reason": "資訊內容過於籠統且缺乏具體疫情數據，僅為WHO一般性摘要項目，無急迫威脅。",
+      "red_team": "儘管摘要未提供具體細節，但WHO DONs發布的資訊通常涉及全球重要疫情。官方可能存在通報延遲或資訊尚未完全公開的風險，需持續追蹤後續是否有高風險病原體警示。",
+      "blue_team": "該項目為單一RSS來源的通用標題與摘要，缺乏實質事件內容，極可能僅為系統自動抓取的例行性目錄更新或格式錯誤，不具備流行病學警訊意義。",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MbVJET3pnWnRhSko0N0FNdEZnUUdkbUd4NzhSUEV6SUlXVnVLTy1Jc2d2X0VEWlczeHpVV0VENHFxVlozbDJ0SFNpZGg5cmx1ZUtZWlJsbFd1YWxHSUxjQUhCTUs1UHRTbFE",
+      "published": "2021-03-16 14:28 TST",
+      "seen_status": "new",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
@@ -449,9 +445,29 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGRWN3E1WF9SbEJKRkV5aDBwNFZjZk1SMFVER01QUDVkWWhNb25RV3JDTTluX3RQWXA2TDJlNUdPQVZMTTZOMjFRMDVqTTZhMHdSd0FKaTFhQzJqM1Y1Y3V6TXVDcUE0Xy01ZEVHZEx2OXJFVGswb3dOWVFSZHU5TE03N00yOEhGdFVIYWFhbTlEOXhpRF9ubHY5TEJVN2s",
       "published": "2026-12-28 18:21 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
+    },
+    {
+      "id": "a6484a29ea69",
+      "region": "TW",
+      "title": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3",
+      "published": "2026-12-27 18:49 TST",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "independent_sources": 1,
+      "cadence": "realtime",
+      "is_new_evidence": true,
+      "seen_status": "new",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
+      "seen_count": 1,
+      "card_light": "yellow",
+      "light_reason": "本土雖+0但設站延長至1/3，顯示環境風險尚未完全解除，需持續警戒。",
+      "red_team": "雖然官方公佈今日本土個案為零，但苓雅區採檢站持續延長開設，隱含社區中可能仍存在潛在感染源或無症狀感染者未被發掘，若篩檢能量不足或民眾警覺性降低，恐致疫情悶燒擴散。",
+      "blue_team": "高雄本土登革熱新增為零，顯示現階段疫情受控。苓雅區三處採檢站延長開設至1/3，屬於針對高風險區的例行擴大監測與預防性清零措施，屬標準防疫作為，不代表有新一波爆發。",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSXzVqZ0Z2Tzh6UURoejlqUFNNaDVRaFJibFVLcFR2RUNiUVdnQTBCODE0bjR0Q1V4UUpLOEdqNk1WVk12NUVEamNCX2stVFRkZ0HSAVJBVV95cUxQUl81amdGdk84elFEaHo5alBTTWg1UWhSYmxVS3BUdkVDYlFXZ0EwQjgxNG40dENVeFFKSzhHajZNVlZNdjVFRGpjQl9rLVRUZGdB"
     },
     {
       "id": "d68eaa661b8f",
@@ -464,14 +480,34 @@
       "cadence": "realtime",
       "is_new_evidence": true,
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1,
       "card_light": "yellow",
       "light_reason": "境外疫情升溫但屬單一媒體報導，國內尚無本土擴散跡象，資訊待進一步確認。",
       "red_team": "官方可能低估跨國旅遊帶來的境外移入風險，冬季免疫力衰退與社交頻繁可能加速變異株傳播，若監測不及恐釀成國內新一波疫情。",
       "blue_team": "此為單一媒體報導之歐洲疫情動態，屬冬季呼吸道病毒常見之季節性升溫，國內目前無直接威脅，且未見官方醫療應變通函，無須過度恐慌。",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85XzVaUXoxUjlGX2ZkMzc5c3pnc0taMEhjRXk2M1g2akV4SW1jX2ZmdFUzQUtxVFF2Y0dsWi1FQ1REV0hCTF9TRjgwc1Ruc0U"
+    },
+    {
+      "id": "fec7b18df092",
+      "region": "TW",
+      "title": "民主剛果伊波拉疫情逾7000死 致死率超過50%",
+      "published": "2026-12-29 01:03 TST",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "independent_sources": 1,
+      "cadence": "realtime",
+      "is_new_evidence": true,
+      "seen_status": "new",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
+      "seen_count": 1,
+      "card_light": "yellow",
+      "light_reason": "境外高危病原遠端疫情，台灣本土尚無擴散風險，列為關注的國際疫情動態。",
+      "red_team": "民主剛果伊波拉疫情規模龐大且致死率高，若邊境檢疫或國際航班監測出現漏洞，可能隨無症狀或潛伏期旅客境外移入，對國內醫療體系構成嚴重威脅。",
+      "blue_team": "此為遠端國家的歷史累積疫情或國際新聞轉載，國內目前無直接接觸史與確診病例，屬境外遠端動態，短期內對台灣本土無直接擴散風險，具降噪空間。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56NmpjeWZUWWtkV2NSNGVja3ktd3ZDUzVfZDdsbEY0R0hZWV9Zdy11NmI1QzVwLUVKMzBDX2xIaDVVRnZhc292RUpMckg"
     },
     {
       "id": "c3d27e611190",
@@ -489,69 +525,29 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNzVLcTZRd3hBQWlSODVNYk5lTkxTZTNQLXFtTjBVejc1NVg3XzJkMVFReHdSVlAzaGtxZURnVFFYOTdwYVA2Zy1rUHdWZF9ldmw5VFFLQkw",
       "published": "2026-12-28 10:31 TST",
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1
     },
     {
-      "id": "a6484a29ea69",
+      "id": "2853424698de",
       "region": "TW",
-      "title": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3",
-      "published": "2026-12-27 18:49 TST",
+      "title": "美國麻疹反彈背后的隱性經濟成本- 股市爆料同學會",
+      "published": "2026-12-28 20:29 TST",
       "source_type": "news",
       "lang": "zh-TW",
       "independent_sources": 1,
       "cadence": "realtime",
       "is_new_evidence": true,
       "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
-      "seen_count": 1,
-      "card_light": "yellow",
-      "light_reason": "分析失敗，暫列待複核",
-      "red_team": "AI 分析失敗：503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-      "blue_team": "請點擊來源連結人工複核。",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSXzVqZ0Z2Tzh6UURoejlqUFNNaDVRaFJibFVLcFR2RUNiUVdnQTBCODE0bjR0Q1V4UUpLOEdqNk1WVk12NUVEamNCX2stVFRkZ0HSAVJBVV95cUxQUl81amdGdk84elFEaHo5alBTTWg1UWhSYmxVS3BUdkVDYlFXZ0EwQjgxNG40dENVeFFKSzhHajZNVlZNdjVFRGpjQl9rLVRUZGdB"
-    },
-    {
-      "id": "e618e34960b3",
-      "region": "TW",
-      "title": "獨家》高雄中央公園噴登革熱藥未公告！毛孩拉血送急診 市府允檢討改進",
-      "published": "2026-12-28 15:51 TST",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "independent_sources": 1,
-      "cadence": "realtime",
-      "is_new_evidence": true,
-      "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
+      "first_seen": "2026-12-29 06:14 TST",
+      "last_seen": "2026-12-29 06:14 TST",
       "seen_count": 1,
       "card_light": "green",
-      "light_reason": "屬地方噴藥未公告引發寵物健康事件，非傳染病疫情擴散，無高危病原或跨區威脅。",
-      "red_team": "化學防治藥物未落實事先公告，可能導致民眾與寵物無防備暴露於藥劑中，引發急性中毒或健康危害，突顯基層防疫溝通與執行流程有漏洞，需防範類似事件再次發生。",
-      "blue_team": "此事件為地方衛生局執行登革熱化學防治時的行政疏失與溝通瑕疵，屬於偶發之單一環境衛生事件，並非疫情爆發或病原體變異，市府已允諾檢討改進，對整體疫情傳播風險評估為低。",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PYlVnVWxnN3RaaFgzeGc5NDctaWtJcFdhOGxSZmJDbFZxNkVPVVpMSzJGVFBOX19MX2FPTXhNX25LZEJPZVp6R05ZdHpXYmtxSGNmMFhydnFNVzNNbWVpQmNvOEU3U0VuT1ZRLWJR"
-    },
-    {
-      "id": "5364c7a0d320",
-      "region": "TW",
-      "title": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權",
-      "published": "2026-12-28 13:05 TST",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "independent_sources": 1,
-      "cadence": "realtime",
-      "is_new_evidence": true,
-      "seen_status": "new",
-      "first_seen": "2026-12-28 23:29 TST",
-      "last_seen": "2026-12-28 23:29 TST",
-      "seen_count": 1,
-      "card_light": "red",
-      "light_reason": "屬高危病原伊波拉疫情且規模龐大，具跨國傳播與全球衛生安全威脅。",
-      "red_team": "官方數據可能因戰亂或醫療崩潰而嚴重低估，實際感染與死亡人數恐更高，且具備國際人口流動帶來的境外移入與跨區擴散隱憂。",
-      "blue_team": "此為遠距境外事件，且伴隨藥廠獲抗體新藥授權之正面進展，國內目前無直接本土暴露風險，屬國際疫情動態追蹤。",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbGRidHI5LUllaldmcGh1Z0ZQOTdxcEV5cjg0UkZ6bmFYQjBKQVJaS3NESUxGTmg5M2hZTzBCR0dWRlF4Q0NMVlhtV2E5cmNUNms4V3ZGZlRLelFlOHlwYg"
+      "light_reason": "境外財經社群轉載之評論性文章，無國內實質疫情威脅，屬低急迫性資訊。",
+      "red_team": "美國麻疹反彈若透過國際商旅或航班引入，可能對國內未完整接種疫苗之脆弱族群造成潛在境外移入與次發傳播風險，且散播至特定社區或校園。",
+      "blue_team": "此事件源自台股社群平台對美國麻疹疫情的財經與經濟成本討論，屬於外電翻譯或評論性質，國內目前並無相關本土確診或群聚暴發跡象，可排除即時威脅。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XOTBTVGhteTgyVzhPcUJpUzgyekNKbnVKSkVDQmtZekIxSnFNdmhONm1IS3kwQXI5T1Q5YUVLS1llcjljcEdCMmt0MnhpMFowMm4xMFpvdi0"
     }
   ]
 }
