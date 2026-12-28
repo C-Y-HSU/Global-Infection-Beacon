@@ -45,13 +45,6 @@
       "url": "https://ddc.moph.go.th/en/",
       "type": "html",
       "cadence": "irregular"
-    },
-    {
-      "region": "MY",
-      "name": "Malaysia MOH",
-      "url": "https://www.moh.gov.my/en/component/content/category/perkhidmatan/hubungi-kami/info-kesihatan/penyakit-berjangkit",
-      "type": "html",
-      "cadence": "irregular"
     }
   ]
 }
