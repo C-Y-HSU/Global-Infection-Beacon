@@ -48,6 +48,7 @@ items_all = data.get("items", [])
 regions = sorted({item.get("region", "OTHER") for item in items_all})
 source_types = ["official", "news"]
 card_lights = ["red", "yellow", "green"]
+seen_options = ["new", "updated", "seen"]
 
 selected_region = st.sidebar.multiselect("地區篩選", regions, default=regions)
 source_filter = st.sidebar.multiselect(
@@ -62,6 +63,16 @@ light_filter = st.sidebar.multiselect(
     default=card_lights,
     format_func=lambda x: {"red": "🔴 紅燈", "yellow": "🟡 黃燈", "green": "🟢 綠燈"}.get(x, x),
 )
+seen_filter = st.sidebar.multiselect(
+    "看過狀態",
+    seen_options,
+    default=seen_options,
+    format_func=lambda x: {
+        "new": "🆕 首見未看",
+        "updated": "🔄 已看過有更新",
+        "seen": "👁️ 已看過無更新",
+    }.get(x, x),
+)
 only_new = st.sidebar.checkbox("只看有新證據", value=False)
 
 items = [
@@ -69,10 +80,13 @@ items = [
     if x.get("region") in selected_region
     and x.get("source_type", "official") in source_filter
     and x.get("card_light", "yellow") in light_filter
+    and x.get("seen_status", "seen" if not x.get("is_new_evidence") else "new") in seen_filter
     and (not only_new or x.get("is_new_evidence"))
 ]
 
-st.caption(f"顯示 {len(items)} / {len(items_all)} 筆")
+new_cnt = sum(1 for x in items_all if x.get("seen_status") == "new")
+upd_cnt = sum(1 for x in items_all if x.get("seen_status") == "updated")
+st.caption(f"顯示 {len(items)} / {len(items_all)} 筆（🆕 首見 {new_cnt}｜🔄 更新 {upd_cnt}）")
 
 if not items:
     st.write("目前沒有符合條件的項目。")
@@ -82,23 +96,31 @@ card_badge = {
     "yellow": "🟡 黃燈",
     "green": "🟢 綠燈",
 }
+seen_badge = {
+    "new": "🆕 首見未看",
+    "updated": "🔄 已看過有更新",
+    "seen": "👁️ 已看過",
+}
 
 for item in items:
     source_type = item.get("source_type", "official")
     badge = "🏛️ 官方" if source_type == "official" else "📰 新聞"
     c_light = item.get("card_light", "yellow")
     c_label = card_badge.get(c_light, "🟡 黃燈")
+    s_status = item.get("seen_status", "seen" if not item.get("is_new_evidence") else "new")
+    s_label = seen_badge.get(s_status, "👁️ 已看過")
     c_reason = item.get("light_reason", "")
     lang = item.get("lang", "auto")
 
     with st.container(border=True):
-        st.subheader(f"{c_label}｜{badge} [{item.get('region')}] {item.get('title')}")
+        st.subheader(f"{c_label}｜{s_label}｜{badge} [{item.get('region')}] {item.get('title')}")
         reason_part = f"｜判定：{c_reason}" if c_reason else ""
+        first_seen = item.get("first_seen", "未知")
+        seen_count = item.get("seen_count", 1)
         st.caption(
-            f"類型：{source_type}｜語系：{lang}｜"
+            f"首次出現：{first_seen}（累計 {seen_count} 次）｜類型：{source_type}｜語系：{lang}｜"
             f"獨立來源數：{item.get('independent_sources', 1)}｜"
-            f"更新頻率：{item.get('cadence', 'unknown')}｜"
-            f"新證據：{'是' if item.get('is_new_evidence') else '否'}{reason_part}"
+            f"更新頻率：{item.get('cadence', 'unknown')}{reason_part}"
         )
         col1, col2 = st.columns(2)
         with col1:
