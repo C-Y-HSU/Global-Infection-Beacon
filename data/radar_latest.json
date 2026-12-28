@@ -1,5 +1,86 @@
 {
-  "updated_at": "",
+  "updated_at": "2026-12-28 12:39 TST",
   "rules_banner": "同一個來源轉載一百次，只算一項證據。沒查到的消息，不等於沒發生。官方零新增，也不等於零感染。",
-  "items": []
+  "fetch_errors": [
+    "MY Malaysia MOH: 403 Client Error: Forbidden for url: https://www.moh.gov.my/en/component/content/category/perkhidmatan/hubungi-kami/info-kesihatan/penyakit-berjangkit"
+  ],
+  "items": [
+    {
+      "id": "b73cbadf2e26",
+      "region": "GLOBAL",
+      "title": "Disease Outbreak News",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "儘管WHO DONs摘要未提供具體細節，但官方通報常受限於地方檢測量能不足、通報系統延遲或無症狀感染者未就醫等因素，實際疫情規模可能高於官方帳面數據，存在潛在的跨區傳播與隱性社區擴散風險。",
+      "blue_team": "該事件僅列出標題而無實質內文與數據，極可能為WHO例行性疫情週報的系統自動更新、舊案重提或例行性疾病資訊公告，尚無具體流行病學證據顯示有突發性異常爆發，需等待進一步的官方詳細報告以排除雜訊。",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news"
+    },
+    {
+      "id": "5ac9776137a6",
+      "region": "GLOBAL",
+      "title": "COVID-19 dashboard",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "世界衛生組織持續監測全球COVID-19疫情，因多國已取消常規篩檢與強制通報，官方儀表板數據可能嚴重低估真實感染率。隱形傳播鏈與變異株威脅仍存，基層醫療通報延遲或停擺將導致早期預警失靈，存在跨區擴散與醫療體系負荷再起之潛在風險。",
+      "blue_team": "本事件僅為WHO例行更新之COVID-19資訊儀表板（DONs），屬於常規疫情監測與資訊揭露，並未指涉特定突發新疫情、異常群聚或高風險變異株爆發。獨立來源數僅一，缺乏地方疫情細節，應視為背景追蹤資料，無須過度恐慌。",
+      "url": "https://data.who.int/dashboards/covid19/cases"
+    },
+    {
+      "id": "8eeda91a8885",
+      "region": "GLOBAL",
+      "title": "Therapeutics for people with COVID-19",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "世界衛生組織發布COVID-19治療指引更新，可能隱含全球醫療資源分配不均、新變異株導致現行治療方案失效，或基層醫療機構通報延遲與檢測量能下降，導致重症風險遭低估的潛在危機。",
+      "blue_team": "此事件為WHO定期發布的官方治療指引與文獻更新（DONs），屬於常規的醫療指引維護，不代表當地出現突發疫情爆發或病例激增，應排除流行病學上的警訊。",
+      "url": "https://www.who.int/therapeutics"
+    },
+    {
+      "id": "b24efc12e6a9",
+      "region": "KR",
+      "title": "Trends in infectious disease outbreaks and surveillance system",
+      "independent_sources": 1,
+      "cadence": "weekly",
+      "is_new_evidence": true,
+      "red_team": "南韓KDCA發布傳染病趨勢與監測系統報告，隱含潛在疫情擴散風險。官方常規監測可能存在通報延遲或輕症未就醫情形，若未同步公布細項數據，恐掩蓋特定新興變異株或社區群聚的早期警訊。",
+      "blue_team": "本事件來自KDCA官方例行發布的疫情趨勢與監測系統報告，屬於常規衛教與資訊公開。標題未提及異常病例激增，較大機率為例行性週報或季節性疫情總結，不應過度解讀為突發性衛生危機。",
+      "url": "https://www.kdca.go.kr/eng/4353/subview.do"
+    },
+    {
+      "id": "91ca7345ef54",
+      "region": "KR",
+      "title": "Korea Influenza Weekly Report",
+      "independent_sources": 1,
+      "cadence": "weekly",
+      "is_new_evidence": true,
+      "red_team": "南韓KDCA發布流感週報，官方雖依例行程序監測，但實際社區感染可能因輕症未就醫或檢測量能不足而被低估。隨著季節轉換，高風險族群的跨區傳播與潛在群聚風險仍不容忽視。",
+      "blue_team": "本事件僅為南韓疾病管理廳（KDCA）例行發布的流感疫情週報，屬於常態性監測數據。單一官方來源顯示目前為季節性流感背景值波動，尚無異常暴增或新變異株威脅的跡象。",
+      "url": "https://www.kdca.go.kr/eng/4293/subview.do"
+    },
+    {
+      "id": "7d8a708fede1",
+      "region": "TH",
+      "title": "Health Advice for Travellers on Influenza",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "泰國疾管署發布流感旅遊警示，可能暗示當地流感疫情處於活躍期或面臨特定變異株威脅。官方數據常受限於輕症不報、診所未通報或檢測量能不足，實際社區感染人數可能高於表面數字，跨境旅客仍具潛在傳播風險。",
+      "blue_team": "此事件源自泰國官方發布的例行性旅遊健康建議，屬於標準衛教資訊或常規季節性疫情通報。單一官方來源並未提及異常病例激增，較大機率為常態性衛教宣導，非突發性重大疫情爆發，不宜過度解讀。",
+      "url": "https://ddc.moph.go.th/uploads/files_en/filedata/Health Advice for Travellers on Influenza.pdf"
+    },
+    {
+      "id": "5f6f82932cfd",
+      "region": "TH",
+      "title": "The 6th ASEAN Dengue Day 2016 14?15 June 2016 at Shangri-La Hotel Bangkok, Thailand. Theme Community Empowerment A Sustainable Success to Fight Dengue.",
+      "independent_sources": 1,
+      "cadence": "irregular",
+      "is_new_evidence": true,
+      "red_team": "雖然官方發布2016年東協登革熱日宣導活動，但未公布最新實際病例數。大型國際會議聚集可能隱含跨國傳播風險，且登革熱常因輕症未就醫而有通報低估或社區隱匿傳染的潛在威脅。",
+      "blue_team": "此事件為泰國疾病管制局（Thailand DDC）針對「第6屆東協登革熱日」所發布的例行性國際會議與衛教宣導資訊，屬於政策倡議與社群賦權的公衛活動，並非突發疫情警報，不具備疾病爆發的實質證據。",
+      "url": "https://ddc.moph.go.th/uploads/files_en/filedata/Tentative Schedule_ADD 2016.pdf"
+    }
+  ]
 }
