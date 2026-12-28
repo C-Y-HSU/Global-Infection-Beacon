@@ -111,6 +111,7 @@ for item in items:
     s_label = seen_badge.get(s_status, "👁️ 已看過")
     c_reason = item.get("light_reason", "")
     lang = item.get("lang", "auto")
+    published = item.get("published") or "未標示"
 
     with st.container(border=True):
         st.subheader(f"{c_label}｜{s_label}｜{badge} [{item.get('region')}] {item.get('title')}")
@@ -118,8 +119,8 @@ for item in items:
         first_seen = item.get("first_seen", "未知")
         seen_count = item.get("seen_count", 1)
         st.caption(
-            f"首次出現：{first_seen}（累計 {seen_count} 次）｜類型：{source_type}｜語系：{lang}｜"
-            f"獨立來源數：{item.get('independent_sources', 1)}｜"
+            f"來源時間：{published}｜首次出現：{first_seen}（累計 {seen_count} 次）｜"
+            f"類型：{source_type}｜語系：{lang}｜獨立來源數：{item.get('independent_sources', 1)}｜"
             f"更新頻率：{item.get('cadence', 'unknown')}{reason_part}"
         )
         col1, col2 = st.columns(2)
