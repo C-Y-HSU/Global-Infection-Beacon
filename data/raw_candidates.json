@@ -1,247 +1,202 @@
 {
-  "fetched_at": "2026-12-28 13:55 TST",
+  "fetched_at": "2026-12-28 15:14 TST",
   "errors": [],
-  "official_count": 0,
-  "news_count": 16,
-  "count": 16,
+  "official_count": 1,
+  "news_count": 12,
+  "count": 13,
   "candidates": [
     {
-      "id": "c26de8033866",
+      "id": "17ca0af10b7e",
+      "region": "JP",
+      "title": "Infectious AgentsSurveillance Report IASR",
+      "summary": "",
+      "url": "https://id-info.jihs.go.jp/en/surveillance/iasr/index.html",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "weekly",
+      "published": "",
+      "sources": [
+        "JIHS 感染症情報"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "cd790571b83c",
       "region": "TW",
-      "title": "台南推原民文化標章 強化北區永康長照",
-      "summary": "台南推原民文化標章 強化北區永康長照 原住民族文化事業基金會",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fU2c1V3c2TXZ1LVBDcTZ4WWpvbEdNZnBjNlo5RHVVNFBhTGozaGV2NjItMzJBZVBPMGVVYURzRDNaeDc2cHc",
+      "title": "天冷了，為何還有登革熱病例？",
+      "summary": "天冷了，為何還有登革熱病例？ 聯合報數位版",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CY0dfeGUyZHBlVGtsYUM1NlByYTByLW1ZSGJEdUk1RTZkWkJ5MVFGN1oxNTM4S3M3OWNucmdUWGdCMXQ5N2dJdVRZM28zbmNYd3ZkanI2QUZQQWc",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 04:30:00 GMT",
+      "published": "Sat, 26 Dec 2026 11:26:43 GMT",
       "sources": [
-        "Google News TW（群聚/長照/疫情） (原住民族文化事業基金會)"
+        "Google News TW（疫情/群聚） (聯合報數位版)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "41c4fecb4f3e",
+      "id": "d68eaa661b8f",
       "region": "TW",
-      "title": "幼教明年調薪、長照何時輪到？照服員薪資引熱議，家庭最怕的是找不到人",
-      "summary": "幼教明年調薪、長照何時輪到？照服員薪資引熱議，家庭最怕的是找不到人 migrant.tw",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uNHE5VHVCdzAtY1Q1eVdYUmdZTmpENTZmWFdkM1RNaC1zUGtYN0oyLTI0ZW9TTkdVMFdfdU9lOVI2Zzk4Y0pr",
+      "title": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU",
+      "summary": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85XzVaUXoxUjlGX2ZkMzc5c3pnc0taMEhjRXk2M1g2akV4SW1jX2ZmdFUzQUtxVFF2Y0dsWi1FQ1REV0hCTF9TRjgwc1Ruc0U",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 05:22:13 GMT",
+      "published": "Mon, 28 Dec 2026 05:17:00 GMT",
       "sources": [
-        "Google News TW（群聚/長照/疫情） (migrant.tw)"
+        "Google News TW（疫情/群聚） (TVBS新聞)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "514a415ef537",
+      "id": "a6484a29ea69",
       "region": "TW",
-      "title": "NBA》Reaves流感飆40分 帶領湖人逆轉終止灰熊3連勝",
-      "summary": "NBA》Reaves流感飆40分 帶領湖人逆轉終止灰熊3連勝 Yahoo運動",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNHF0b2YwNjRySW5yN2RLdnVqdEtIcEJhQWdzQk5lYVplNW9hbUJUOGIteXA1MmFXSXBiQU5WRkRhMG1UOVNGSk9pOWo0ZjRQX3loMy11NmVUejU0QXVkRnRVdEExX0xuZVlGTzQwdDNCRU1Iek8tMGNyOVhldF9GeGxqRFNXWjlLSWEtUktrSDJRZ0FVS1dZaTBVMVhDUkRtMmdmZnVEazBvbjlCaDZNSWJlaHBnTEhvbGUybkJ6R2pRa25tUkpNZE5KOC0xY2wtX2ZUZ1ZsSlRYWmlqVDNaZTJNaUg4ZG40M2xLYjBOR3VKMXNVeVM4SndIRzJORUhRczlLOFFOaERySms4ZUo2c2JvcW4tN0E4T0Z3UEF6bmhLcl9aWGtzOEFSSnVoS3M",
+      "title": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3",
+      "summary": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3 今傳媒 JNEWS",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSXzVqZ0Z2Tzh6UURoejlqUFNNaDVRaFJibFVLcFR2RUNiUVdnQTBCODE0bjR0Q1V4UUpLOEdqNk1WVk12NUVEamNCX2stVFRkZ0HSAVJBVV95cUxQUl81amdGdk84elFEaHo5alBTTWg1UWhSYmxVS3BUdkVDYlFXZ0EwQjgxNG40dENVeFFKSzhHajZNVlZNdjVFRGpjQl9rLVRUZGdB",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 05:29:24 GMT",
+      "published": "Sun, 27 Dec 2026 10:49:05 GMT",
       "sources": [
-        "Google News TW（群聚/長照/疫情） (Yahoo運動)"
+        "Google News TW（疫情/群聚） (今傳媒 JNEWS)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "3603bb321eee",
+      "id": "c3d27e611190",
       "region": "TW",
-      "title": "防疫不鬆懈 66年次明年起可公費接種流感、新冠疫苗",
-      "summary": "防疫不鬆懈 66年次明年起可公費接種流感、新冠疫苗 馬祖日報",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EQ0x1NEtNVlVJTVhBSVZ6WHozNDVnT2Y0aWZKS0JQc0ZKOHBZTThKcWxFZnVuYkNwT1NlT2VDRVRuU2ltaHV6Tng3aFJQcG5LWFFacHFxcW80ZEpYRFE",
+      "title": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區",
+      "summary": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區 Taiwan News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNzVLcTZRd3hBQWlSODVNYk5lTkxTZTNQLXFtTjBVejc1NVg3XzJkMVFReHdSVlAzaGtxZURnVFFYOTdwYVA2Zy1rUHdWZF9ldmw5VFFLQkw",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 16:01:01 GMT",
+      "published": "Mon, 28 Dec 2026 02:31:00 GMT",
       "sources": [
-        "Google News TW（群聚/長照/疫情） (馬祖日報)"
+        "Google News TW（疫情/群聚） (Taiwan News)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "97c5f7a54cd8",
+      "id": "5364c7a0d320",
+      "region": "TW",
+      "title": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權",
+      "summary": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權 民視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbGRidHI5LUllaldmcGh1Z0ZQOTdxcEV5cjg0UkZ6bmFYQjBKQVJaS3NESUxGTmg5M2hZTzBCR0dWRlF4Q0NMVlhtV2E5cmNUNms4V3ZGZlRLelFlOHlwYg",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 05:05:09 GMT",
+      "sources": [
+        "Google News TW（疫情/群聚） (民視新聞網)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "7cd6c96c52bd",
+      "region": "TW",
+      "title": "高雄本土登革熱今＋0 王宏榮副秘書長率跨局處視察國民市場指示三大防疫重點民宅頂樓大量雜物今日動用吊車清除攤商健康監測2週並啟動2次採檢",
+      "summary": "高雄本土登革熱今＋0 王宏榮副秘書長率跨局處視察國民市場指示三大防疫重點民宅頂樓大量雜物今日動用吊車清除攤商健康監測2週並啟動2次採檢 高雄市政府衛生局",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZTFNUnZfWTBoNEVRd3hNRks4OGU1VFVjTXFnbkx4cS1lWFVtSTBlV1NLYW9kTWc3cW82Ujl5STJkMlBFdFJWZmc4S0h3QndqcHBlZ01KUjRsX19PVFhrWkxqR2FKTUQ5SE9fRl9RMVdCNXdBdnV1d0Rkblk4OHNuMW9Fb2UxYUhYaWVuaFRQTUFad2JseWxWa3FwSVA2QUJRd1pCag",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Sat, 26 Dec 2026 10:05:32 GMT",
+      "sources": [
+        "Google News TW（疫情/群聚） (高雄市政府衛生局)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "9a3ebb695236",
       "region": "JP",
-      "title": "大竹まこと、インフルエンザでイベント出演キャンセル（テレビ朝日系（ANN））",
-      "summary": "大竹まこと、インフルエンザでイベント出演キャンセル（テレビ朝日系（ANN）） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIbDFaVmE5dy1pYnlHUGprSmZDdk1MSm0xRGJZVmNJS21UeTRwOGp5UGVaVFdlNDdTYmNHeDFiaURqOWxpVlBjcnJhSE93RzFjMXQtUUx5QlVQTHROT3FtWGs3U2x6WUw0ejFiQ0xCZXZza1VtX0NHZGNjbDZiZkk",
+      "title": "政府／戦略産業クラスターインフラ整備費に３６４９億円／地域未来戦略実現フレーム",
+      "summary": "政府／戦略産業クラスターインフラ整備費に３６４９億円／地域未来戦略実現フレーム 日刊建設工業新聞",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBuODFsazU2dXhKYVdUWTZFRkttZHl3S3FKVHpoV2hEU3JmRndYX0drM05WaldqNGl0OUhWT005eXJaQUU3alNz",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 05:09:15 GMT",
+      "published": "Mon, 28 Dec 2026 07:01:42 GMT",
       "sources": [
-        "Google News JP（感染症/集団感染） (Yahoo!ニュース)"
+        "Google News JP（感染症/集団感染） (日刊建設工業新聞)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "6b4dc3b91763",
+      "id": "8342c256fc31",
       "region": "JP",
-      "title": "都城市の鳥インフルエンザ 移動制限区域を解除 宮崎",
-      "summary": "都城市の鳥インフルエンザ 移動制限区域を解除 宮崎 NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTDNGejduLXBZd0V4akkwalItNDRyNkVvRXZ3bWM4cTFKRjd2ajI5T3FlaVI4WHVNSWRubHR5ZlpsQUJuTmEzc19veHFyQjVQdm5Zc1pYZkx1Y2RyUWo4",
+      "title": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
+      "summary": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rQThNVWlKckdiVDBJdVc0NEZSUDdpRHNPWllCenhVMW9DcHh2OVdQb1hlTTNtTjBqN1pnTy1EWVBRNF9uT2ZrcnppeUdvMGtIVnFoVi1oNEdvbzlySm1ZWUNnenBBOE44ZXc",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 03:41:09 GMT",
+      "published": "Mon, 28 Dec 2026 04:31:46 GMT",
       "sources": [
-        "Google News JP（感染症/集団感染） (NHKニュース)"
+        "Google News JP（感染症/集団感染） (ITmedia)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "358a57ac1796",
+      "id": "739d0614c3ba",
       "region": "JP",
-      "title": "マリア・ザンボン氏：インフルエンザワクチンの備蓄は10年で2度方針転換、T細胞ワクチンはなお数年先",
-      "summary": "マリア・ザンボン氏：インフルエンザワクチンの備蓄は10年で2度方針転換、T細胞ワクチンはなお数年先 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdHRSU3B3OWdOSUVmbnFtbGZpNWtRQU1PZkdqdlNiYTl2Q2RJNlRTQUFScWhTdmM1QkliVExiMC00WldteUpMUDhrUHpKdjFTNGVRUHA1NnkwUQ",
+      "title": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース",
+      "summary": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE9Dc09YRW9uQU5tSFM4VlFpS2NTTmowZlZOalZVaGYycWRRM1dhd1BCU2lIaHZ5Qnotdll2VTN6VVYtZmhoZU9FLWtGbFhxakJteUtjN1FfUmFGQlVkUUNCOVMxWFZ0ZUJQc01zTk5vei0wck1aMXV6WlpRMVJUY3BRN1A3UHRHWDJIZllZcjNUMmJXNW9MQXhyUDlXUDhiSmJMVVJrVkdXQjdQWWNWaVppZmY4S19DQmpxclg4OA",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 19:08:00 GMT",
+      "published": "Sun, 27 Dec 2026 20:00:00 GMT",
       "sources": [
-        "Google News JP（感染症/集団感染） (BigGo ファイナンス)"
+        "Google News JP（感染症/集団感染） (合同会社ロケットボーイズ)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "15eedb8c637b",
+      "id": "f5d0c45cd7ba",
       "region": "JP",
-      "title": "インフルエンザ、流行の「次の波」に要警戒！医師への調査から考える「多峰性インフルエンザ流行」への備え（マガジンサミット）",
-      "summary": "インフルエンザ、流行の「次の波」に要警戒！医師への調査から考える「多峰性インフルエンザ流行」への備え（マガジンサミット） ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkJCdS1TR0FoV210NUIwbVczblNuRjNILWxmc2JqR1hLYV9ZT0xkelU3TkF5ejdnX1V6VlVXWFBHbUZ4V3NQd244NkdEX1Z6VThnWWdheVZkTlEyYUI2SzlQQTUySlJHMzRPUXpGeEVVcHIwcDFYR19wOW9Hd1pEMHAzSldmRDNtdTU5SU81bnBVakxPdnROSUwyWjBKTVBDcTZoZmYzVDNiZGhqMUhaaWliSGQ",
+      "title": "野付風蓮の国立公園化へ 産業クラスター創造研究会が会員勉強会【根室市】",
+      "summary": "野付風蓮の国立公園化へ 産業クラスター創造研究会が会員勉強会【根室市】 釧路新聞電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JYTNseFNnc3o5WUIzU1BubzlhQ2JBa3ZrbzZDOXM4VFNrWFc2SFd0cmVLUHZkZi1vUzRtZXBlMjFKRktSRlVDbDVKdmpvcUY1N3lv",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 22:00:00 GMT",
+      "published": "Sat, 26 Dec 2026 19:02:21 GMT",
       "sources": [
-        "Google News JP（感染症/集団感染） (ｄメニューニュース)"
+        "Google News JP（感染症/集団感染） (釧路新聞電子版)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "ba4bd285c9b4",
-      "region": "KR",
-      "title": "07. 낙타를 만난 적 없는 메르스",
-      "summary": "07. 낙타를 만난 적 없는 메르스 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DZExzSHg0aXdkeEZ0bEY0bE1UQlBuTDlTOGVpMFN2VlU4TmpzQ1l6eEdDeDllOTJBVXJwTDZwNlM3Rk9RWHVKeGJCT0NWWFRV",
+      "id": "b755197ee8fe",
+      "region": "JP",
+      "title": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む（画像）",
+      "summary": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む（画像） ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5idlhZbkd2NUZUYm1ZY2h4eUoxVUxVZTVjYU5Hb0I4aVpNWFRaUlpXUnlRM2dfRDEtb2lQbk9hdlF3Q012MUhMQ0F4azZkLTl2NWFZbE9FNnU2cW5ENjFmVFVxUlotalFJb1RoMzB2MWxMNUk5R09HeG56blNaUQ",
       "source_type": "news",
-      "lang": "ko",
+      "lang": "ja",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 03:31:58 GMT",
+      "published": "Mon, 28 Dec 2026 04:46:39 GMT",
       "sources": [
-        "Google News KR（집단감염/폐렴/인플루엔자） (브런치)"
+        "Google News JP（感染症/集団感染） (ITmedia)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "a74bfa04d243",
-      "region": "KR",
-      "title": "일부 국가들은 메르스 코로나바이러스(MERS-CoV) 확산으로 인해 방역 조치를 강화하고 있는데, 베트남은 이러한 위험을 어떻게 평가하고 있습니까?",
-      "summary": "일부 국가들은 메르스 코로나바이러스(MERS-CoV) 확산으로 인해 방역 조치를 강화하고 있는데, 베트남은 이러한 위험을 어떻게 평가하고 있습니까? Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHl3ZFc3SU03Y3JKSG5uLUZtaHZFNXZ5TFBUSmZDRlE3SDdCd1lfcnBwZGpQajVpQkJPUzN5T09LNkpIdTFzaXl5X01ySWdyUG16OTFORVp4NjdBT1pCbGhEQ00xUEhHUUJVN0daWVBEUWRjMFdrY1JWQmNiSllMMWhZYUxNWTRqNkFFYjI3UTBlSE01aTNDRHJ5S3p2OHBZUnJ1Yw",
+      "id": "b258b0034331",
+      "region": "JP",
+      "title": "インパネ全体、メータークラスターなど、これでもかというほどオーバルだらけ",
+      "summary": "インパネ全体、メータークラスターなど、これでもかというほどオーバルだらけ MonoMax web",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tU1NTalZ6aDJyNldMUFVwcEljczdvYnNoMElpZ3FGY0dFdjJqaHdEOTEtU19rRUp4STNkMXJ4eU1UTVZzWjNQTTRic2dNU09ZVmlPZDBONlIteWVEVFRtWnVpNDluUQ",
       "source_type": "news",
-      "lang": "ko",
+      "lang": "ja",
       "cadence": "realtime",
-      "published": "Sat, 26 Dec 2026 08:00:00 GMT",
+      "published": "Sun, 27 Dec 2026 22:45:28 GMT",
       "sources": [
-        "Google News KR（집단감염/폐렴/인플루엔자） (Vietnam.vn)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "a4ae074ea857",
-      "region": "KR",
-      "title": "중국에서 발생한 메르스 코로나바이러스 감염 사례 3건: 국경을 넘나드는 질병 감시에 대한 새로운 과제.",
-      "summary": "중국에서 발생한 메르스 코로나바이러스 감염 사례 3건: 국경을 넘나드는 질병 감시에 대한 새로운 과제. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORDlieEJPUTlQb3ZSZGNrVVdjY0lpUnROak1uMHRpWnNaOV9FSk9fLUdOU0xiSlE4anA2NUxhS2cweFFGQ1dNeEE4QlVXSzdCQTk4dGozQklNckdRME1rVzdvVWh5Y3VlOE05eGxfU25zUkJwOWdsTDFoaHhwVkFBYmhMNURXdG40Y0dCbjVfVFoxZkhEVUt4dTVtYTJqaW1SenZPRFV1LU43UFF2NGc",
-      "source_type": "news",
-      "lang": "ko",
-      "cadence": "realtime",
-      "published": "Sat, 26 Dec 2026 06:57:58 GMT",
-      "sources": [
-        "Google News KR（집단감염/폐렴/인플루엔자） (Vietnam.vn)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "62776cb66cec",
-      "region": "KR",
-      "title": "중국에서 메르스 발병 사례가 보고된 후 중앙아시아 국가들이 국경 통제를 강화하고 있다.",
-      "summary": "중국에서 메르스 발병 사례가 보고된 후 중앙아시아 국가들이 국경 통제를 강화하고 있다. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2RvdUZ3OTJjSHpoaDFIYVVhanRsTlVJNmRzNjFQc3ZXTmpHbmljbW5LaUswaG1rRHViTjc0blFjTm5iMFdlLS1MVGVXSU9NTF9ieV9wTFFFdUNXSnNnWFB5VVN5UnNiMmNLOGZOLW5UOExDb0RlR09qSkhrSS1FY0JjbUVRWTRWeW5NUTlodFAtS3pfT2FtWDBYZkFxMnVOZTdYVlBfb0wyQzlaMWdFOUhaV1U3QQ",
-      "source_type": "news",
-      "lang": "ko",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 00:18:47 GMT",
-      "sources": [
-        "Google News KR（집단감염/폐렴/인플루엔자） (Vietnam.vn)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "ca84026126c3",
-      "region": "SEA",
-      "title": "A year since truce, Thai cluster bombs still threaten Cambodia",
-      "summary": "A year since truce, Thai cluster bombs still threaten Cambodia Nikkei Asia",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTzRfczN1TTZ0MzBybVZXMlJwQlpkc1Q4Xzh0a2w1cnRlSW9JUzdUQU1RVGdrVTQxMDRNaW81ZGllRnlydmpGcGJCZXgza2N2OWRlazlTS1ljX245YlFEY3o5RmRET2ROVVBoUlhTVy1yYk8wR0wzZHVxWmpVazhDVFA3dEg1MGZjZnV1Q21PaG9QUU1lQXk3Tw",
-      "source_type": "news",
-      "lang": "en",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 20:05:00 GMT",
-      "sources": [
-        "Google News SEA（EN outbreak/dengue/pneumonia） (Nikkei Asia)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "810367797c23",
-      "region": "SEA",
-      "title": "Democratic Republic of Congo’s deadliest Ebola outbreak claims more than 7,000 lives",
-      "summary": "Democratic Republic of Congo’s deadliest Ebola outbreak claims more than 7,000 lives VOV5.VN",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWXdldkdqOEtZNnhiWk5lYzZ2TVAtamFJVkZVNXo0bWo0Q3ZZRFotTk5aODBVMmh5WW1fYWJUaUNBLXJacGNEX2RTX3hpY1hXODlJRkF1TlYtNzZneFA0YV9fTlotUjctdkZfWUxRUkdfS2JYUmk2dU5TM3dRWi00Zmd3OVFka05WeUVLZG40dDg1ZFBYWnhPMXRGV2RnSHI0Y1hTaGRsMjYzOV9FNHdhU0h0SzdNYzhnVDJVcg",
-      "source_type": "news",
-      "lang": "en",
-      "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 10:48:00 GMT",
-      "sources": [
-        "Google News SEA（EN outbreak/dengue/pneumonia） (VOV5.VN)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "e7868ca63b42",
-      "region": "SEA",
-      "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-      "summary": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response NBC News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaU9DUnVuXzlReW5LTklDMjd1TzNkOVpqbi1ka0pDdEhndVBiQjNUY3JwS21CVVhUOUtRWnJuSTVUdHZlNU1XRENkdmdoX2Z0TWhZS3dMQ01mUFdNNGhJSXVwMTloTkNIWHljWkxuMG4wRmxYemV1N25zcnhpazc2MHhvejIxXzdDV2hVaTdBSXUtZFhNVi1TUkFNdHQyNEp2UVJvbg",
-      "source_type": "news",
-      "lang": "en",
-      "cadence": "realtime",
-      "published": "Sat, 26 Dec 2026 12:08:40 GMT",
-      "sources": [
-        "Google News SEA（EN outbreak/dengue/pneumonia） (NBC News)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "482e542fdbc3",
-      "region": "SEA",
-      "title": "MERS in China's Xinjiang, Dengue in Southeast Asia: Winter Travel Infectious Disease Alert",
-      "summary": "MERS in China's Xinjiang, Dengue in Southeast Asia: Winter Travel Infectious Disease Alert 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SbnBfcFdaZWduNTRGMWdoRUJXQ3lJSXgyYkhtalZQUGhldVdFRDMxLXItYVFPbmxVVUFhU0U5cjRqS3VCaGVRczVDQk1fQ0J2YXdIdTlR",
-      "source_type": "news",
-      "lang": "en",
-      "cadence": "realtime",
-      "published": "Mon, 28 Dec 2026 03:08:28 GMT",
-      "sources": [
-        "Google News SEA（EN outbreak/dengue/pneumonia） (뉴스1)"
+        "Google News JP（感染症/集団感染） (MonoMax web)"
       ],
       "independent_sources": 1
     }
