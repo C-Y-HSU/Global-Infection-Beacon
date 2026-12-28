@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-28 12:47 TST",
+  "fetched_at": "2026-12-28 13:08 TST",
   "errors": [],
-  "count": 5,
+  "count": 39,
   "candidates": [
     {
       "id": "b73cbadf2e26",
@@ -9,6 +9,8 @@
       "title": "Disease Outbreak News",
       "summary": "",
       "url": "https://www.who.int/emergencies/disease-outbreak-news",
+      "source_type": "official",
+      "lang": "auto",
       "cadence": "irregular",
       "published": "",
       "sources": [
@@ -22,6 +24,8 @@
       "title": "COVID-19 dashboard",
       "summary": "",
       "url": "https://data.who.int/dashboards/covid19/cases",
+      "source_type": "official",
+      "lang": "auto",
       "cadence": "irregular",
       "published": "",
       "sources": [
@@ -35,6 +39,8 @@
       "title": "Therapeutics for people with COVID-19",
       "summary": "",
       "url": "https://www.who.int/therapeutics",
+      "source_type": "official",
+      "lang": "auto",
       "cadence": "irregular",
       "published": "",
       "sources": [
@@ -43,11 +49,13 @@
       "independent_sources": 1
     },
     {
-      "id": "b24efc12e6a9",
+      "id": "742d8e40b597",
       "region": "KR",
       "title": "Trends in infectious disease outbreaks and surveillance system",
       "summary": "",
       "url": "https://www.kdca.go.kr/eng/4353/subview.do",
+      "source_type": "official",
+      "lang": "auto",
       "cadence": "weekly",
       "published": "",
       "sources": [
@@ -61,10 +69,522 @@
       "title": "Korea Influenza Weekly Report",
       "summary": "",
       "url": "https://www.kdca.go.kr/eng/4293/subview.do",
+      "source_type": "official",
+      "lang": "auto",
       "cadence": "weekly",
       "published": "",
       "sources": [
         "KDCA"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "3603bb321eee",
+      "region": "TW",
+      "title": "防疫不鬆懈 66年次明年起可公費接種流感、新冠疫苗",
+      "summary": "防疫不鬆懈 66年次明年起可公費接種流感、新冠疫苗 馬祖日報",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EQ0x1NEtNVlVJTVhBSVZ6WHozNDVnT2Y0aWZKS0JQc0ZKOHBZTThKcWxFZnVuYkNwT1NlT2VDRVRuU2ltaHV6Tng3aFJQcG5LWFFacHFxcW80ZEpYRFE",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 16:01:01 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (馬祖日報)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "514a415ef537",
+      "region": "TW",
+      "title": "NBA》Reaves流感飆40分 帶領湖人逆轉終止灰熊3連勝",
+      "summary": "NBA》Reaves流感飆40分 帶領湖人逆轉終止灰熊3連勝 TSNA體育新聞團隊",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3RUY2U2V1SUtCMVZmWkNSWTd2N21WVkdLOFBSdzFmekRMMURDcjBkWmZqYTJHVW50X05QcXpZNnBuMkRCRXc",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 05:00:49 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (TSNA體育新聞團隊)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "fd977c4ac36b",
+      "region": "TW",
+      "title": "TWiV 1387：流感學堂開課了｜This Week in Virology",
+      "summary": "TWiV 1387：流感學堂開課了｜This Week in Virology BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qOUdyazVVZ3VYLUp3ckFMejNRV0JpazNwY3NQQWhQZUZna2lzRWtBNFp1STdFQng3aExCTmJLRHZoWkdZcTNpUzNZQ0kxZC1WeElHNk1uNU9LdU1sSnBlQjNtVQ",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 18:03:46 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (BigGo 財經)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "07935a4b2715",
+      "region": "TW",
+      "title": "加拿大三省解除禽流感管制 全國五年近1900萬隻禽鳥死亡或遭撲殺",
+      "summary": "加拿大三省解除禽流感管制 全國五年近1900萬隻禽鳥死亡或遭撲殺 singtao.ca",
+      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQOWxzOTRvWWFmNlZ4VTVHRjY1Z0N5TnpUVUJXNDRraXI2bWF2bGRWZkdickZmeVNyek94Mm92ZklUV24tMWd0U0x4d3Boa0RTZTZwRzFZX21PTlpHMG1TZHE5RTd1eTBWLTBBRkFUd1NCWWNvT2NtMWFiZzhSTEx5MS1kSm82V19zcUdjRl96VlV1XzhpRnh5OHBlNmxpeUNsajVaLVMzR1daSlp3bzBSVXNpOGpWcm1UakRwT1R2QmlWNV9NTG4tVjFCVkh0RGZ4Vm1TeUp0SENKWFRJdHVrVVhQZDhoOWlHeDZadlAyVVpuU1F4Y1ZVemN5MVRUZFNxQ1FER0VFZVR6UUJRS0hIRE5RQXI4bWtHTXd6Qm5zWFphT202SWJGcnFnVlR5TXdLQ3dCX3dEb21UMGNkMzBXckpSVUtDeVBkcE9jaWlId0NQbmFhbWRoRWlxdnJxM2l5anZmdENmYlFQVkZBb21qY0hKdUYtRHdYNW1Wd00tbGZrRFhNZ1k3czduOHQ0MThCUTlNY2N6LWdFbk03b3ZXTkJSbWVZUlhtbzktMTVPOWNQUdIBigFBVV95cUxNeVQ4ME5mMmJzcVM2MVhFdGo3c0ZTcnZoVjMwS01NNWxUZ0NUWWtyTFhQWm1kWXhiRnhzeVI1c0RhVTVwN2luZlFvSDl1NlZLMDJZUWxzalZVQnN3a0xZSnpwcFZlaXFhTGtpMGo4NjdJQVBlYWpVQ2hFNlBndDFpLXV6WDljVWJRWHc",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 01:15:57 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (singtao.ca)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "065fdb9690ce",
+      "region": "TW",
+      "title": "厚植長照人力資源 基隆注入照護新力量",
+      "summary": "厚植長照人力資源 基隆注入照護新力量 基隆市政府",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56ZkducjQ2ZVE3aXFwSndXaFNhaUtGRXZodzdaV1JtUlo5Yll5Xy1LVE9fVk85cjJVcEpKZFgxcXZJbkRzNTNObnVEa3Z3cDkxLVFHblF2a29PaW4xRDViVTZzVjI",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Sat, 26 Dec 2026 21:09:10 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (基隆市政府)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "916929da1dbc",
+      "region": "TW",
+      "title": "-公費疫苗擴大接種對象 長者可施打加強型流感",
+      "summary": "-公費疫苗擴大接種對象 長者可施打加強型流感 金門日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zQWhVSkxRMEZaSjl4Nm9jcTV6bWY4akU4cjRlOTBFbHZtYm50UFZ1YkJGSXdxVDNiNXFDVmJoRGdpN0hPVHBYSUx0dExyZ0kwM2dybm9tRjVEdw",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 16:02:55 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (金門日報)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "a9194c321681",
+      "region": "TW",
+      "title": "暴露後感染率超90% 麻疹高發如何避免中招",
+      "summary": "暴露後感染率超90% 麻疹高發如何避免中招 紫荊網",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZmdYRlppQ2I3TnNPWGtBb2xPSHJwUk5ZejlaYmN1ZWpRXzhXQy1DMFlTVG5BTV9oRG1lYzBIX3Q3YVRxZF9idlRrRmNwNjNfQXRic2NJdmIyeXYzOHlmTzJhdTBUT1JWbXZUYTdtTjR2UDBqeFJwbUVtQUNndmlyUDctWXVSdV9yb2YwYWpYRno",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 03:58:54 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (紫荊網)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "0eec27fe6a5f",
+      "region": "TW",
+      "title": "寒流、流感夾擊！血庫告急台北A型血剩4.3天 本周又遇元旦連假考驗",
+      "summary": "寒流、流感夾擊！血庫告急台北A型血剩4.3天 本周又遇元旦連假考驗 UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Na19lbjVjcWpKb3RRejVNdG45XzVpUUR6Nk9wYWNVVTRRd1ZWd3lYaXZaaXYtS1lMNEFYcnhVMHl3WkFDWWZKa25zLWQwVEpk0gFWQVVfeXFMT2k5dE1ERkdtVDJvOTZIdnZLN01FRGdWcW5XTDBVcS1rLS1BMjZwX19mUThHcVRhX3lZN1ZsODgycGdHVFJKSENIWjNDX1o4WF91Q1FndVE",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 11:33:36 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (UDN)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "3a0646ba1cf1",
+      "region": "TW",
+      "title": "長假後復工復課慎防流感及腸胃炎 衛生局籲外遊返澳須留意健康狀況",
+      "summary": "長假後復工復課慎防流感及腸胃炎 衛生局籲外遊返澳須留意健康狀況 澳門力報",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fV2hOYTBfcTlGWHAwQjJnckVFY08yeFJWcUJpU0pIYTRGaUY2ZlNGSldTRDVtOU1nVUl5N2p6LXNOQmZjV0JVbURlV2VlcFVwUGZB",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 23:04:33 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (澳門力報)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "5fba920ab882",
+      "region": "TW",
+      "title": "最多省2000元！2027年65歲以上免費打加強型流感疫苗 近9成長者沒聽過",
+      "summary": "最多省2000元！2027年65歲以上免費打加強型流感疫苗 近9成長者沒聽過 Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNZ1pSTzNGTTZ4aFZXeHl5aEpfc3BTNjRDQkdsMm1aWkFQU2RHY3ZMSTJ5bzlJVEhKcE5VNE1uVldXSlNrRzV2TnFlU0tTb3h2Um1BM2ZjRUt2REdqVlFud3YtRWowMUFFOWNMT0ZXOTQ0V2QzRFVPc1lqejhtSU5SVE9QeGp0SEVDVlBTVmxnMVRJUkw5N3lKeVJoS1k3RC03UDRvYlpvaTd6SFlMclM1cXhpQXBwdmI4MEY3ZUR5OGwyNmk5UG9ZUlJwM2tJVlJvR3NHMmg3S0VNQmpHT1JZU0Z6cUJEdjR2bTVjbVFPOFNqNTNvYkJBRGNRTkxIRkx0alBqVHpCNl92dEhoNUdTYjFzOEsteEY5cVRnamVWMjA1emtWS2NZUGoyZFVtUGlIa0g4Z0JNcHIzOUx5bVhRTmpQS2VPOFdKQ3BCemV3NEtSLV9JQUFvMkpuaEJJU3piMEwwWXA3cFZyM1A3LXFTT0pVbFRxd05hXzFXc3RpcFJfcTExOURERWo1ckFQaTRi",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 00:01:52 GMT",
+      "sources": [
+        "Google News TW（群聚/長照/疫情） (Yahoo新聞)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "7f5bbbfe3718",
+      "region": "JP",
+      "title": "大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表（スポニチアネックス）",
+      "summary": "大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表（スポニチアネックス） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pZ2ZwVTZtd2pvcF9SZWN2Tk9BM1JyNDlnaWpZQ0hfaXdrd1k3ZzFaNEF0cUtsQ2VOQ2RoOUhmelRDc0w1WHVMWi03MURSV0lubjJTemJPZW1scFhaeEJuUmRna1hmRld2ZFNJVkZEWEFUYzNTLXJFOG9nSXpxR0E",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 03:48:52 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (Yahoo!ニュース)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "a167d94ec38f",
+      "region": "JP",
+      "title": "インフルエンザ患者が急増「流行注意報を発表」 長崎地区は警報レベル (4) | 【長崎】21市町いまコレ！",
+      "summary": "インフルエンザ患者が急増「流行注意報を発表」 長崎地区は警報レベル (4) | 【長崎】21市町いまコレ！ NCC長崎文化放送",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yN00za0haQXpRNmZfUTZVOThMYkR2QzdsNFdqMFBOWkRSbUgzX3M5ZTRJa3BWUXM0TTJEQ0twOHZJMm9JTkRUUmdmTWZlVTQ3SkNYOVEzaWR1YWlmQTljUmFNb19XNkJx",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 23:28:17 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (NCC長崎文化放送)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "6b4dc3b91763",
+      "region": "JP",
+      "title": "都城市の鳥インフルエンザ 移動制限区域を解除 宮崎",
+      "summary": "都城市の鳥インフルエンザ 移動制限区域を解除 宮崎 NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTDNGejduLXBZd0V4akkwalItNDRyNkVvRXZ3bWM4cTFKRjd2ajI5T3FlaVI4WHVNSWRubHR5ZlpsQUJuTmEzc19veHFyQjVQdm5Zc1pYZkx1Y2RyUWo4",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 03:41:09 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (NHKニュース)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "ec817d20390c",
+      "region": "JP",
+      "title": "乃木坂46・鈴木佑捺、インフルエンザで療養 6期生全国ツアー休演へ【報告全文】",
+      "summary": "乃木坂46・鈴木佑捺、インフルエンザで療養 6期生全国ツアー休演へ【報告全文】 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aTG12bGt5RWFPMU93cnFMaHlsVy12MXlFNlViWU12bUJGWDRLZUlBSjh5aW95b2wzU1N1eC1hTnFpQjV5VlhlUTlUeWRnLTJZNHYxMk5pSGdlVTQ",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 19:46:00 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (山陽新聞)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "15eedb8c637b",
+      "region": "JP",
+      "title": "インフルエンザ、流行の「次の波」に要警戒！医師への調査から考える「多峰性インフルエンザ流行」への備え（マガジンサミット）",
+      "summary": "インフルエンザ、流行の「次の波」に要警戒！医師への調査から考える「多峰性インフルエンザ流行」への備え（マガジンサミット） ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkJCdS1TR0FoV210NUIwbVczblNuRjNILWxmc2JqR1hLYV9ZT0xkelU3TkF5ejdnX1V6VlVXWFBHbUZ4V3NQd244NkdEX1Z6VThnWWdheVZkTlEyYUI2SzlQQTUySlJHMzRPUXpGeEVVcHIwcDFYR19wOW9Hd1pEMHAzSldmRDNtdTU5SU81bnBVakxPdnROSUwyWjBKTVBDcTZoZmYzVDNiZGhqMUhaaWliSGQ",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 22:00:00 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (ｄメニューニュース)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "bc31afba76e7",
+      "region": "JP",
+      "title": "濵田省司知事「発熱で病院へ行ったら、インフルだった…」 インフルエンザ感染で仕事納め12月28日の公務を取りやめ",
+      "summary": "濵田省司知事「発熱で病院へ行ったら、インフルだった…」 インフルエンザ感染で仕事納め12月28日の公務を取りやめ TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWNlJ0ZVJVc3BaSG83RkxSUTUtWVQ3ZFJnUHctTDBoMU9LaWlWNnluemRZQXNWVVlJQVZZSjBMXzBoenE3a3NoQVF4LV9DdDYxWnpteXNBUkc5V0dLWTA4LWptcFJrcHNf",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 04:39:00 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (TBS NEWS DIG)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "358a57ac1796",
+      "region": "JP",
+      "title": "マリア・ザンボン氏：インフルエンザワクチンの備蓄は10年で2度方針転換、T細胞ワクチンはなお数年先",
+      "summary": "マリア・ザンボン氏：インフルエンザワクチンの備蓄は10年で2度方針転換、T細胞ワクチンはなお数年先 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdHRSU3B3OWdOSUVmbnFtbGZpNWtRQU1PZkdqdlNiYTl2Q2RJNlRTQUFScWhTdmM1QkliVExiMC00WldteUpMUDhrUHpKdjFTNGVRUHA1NnkwUQ",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 19:08:00 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (BigGo ファイナンス)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "9813d849f8cf",
+      "region": "JP",
+      "title": "大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表",
+      "summary": "大竹まこと、イベント相次ぎ欠席 「インフルエンザによる体調不良」公表 ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZZ1JXMUNOWHRtS1J4U2h4bFpBTjVYV1lwSWQ0SjlrVnBWcC1OUlladDJzSGY1cE5BREJEMlhEc3luQ0tReVpQeHFhdlVXZDNUZFY3VFJEcmg2czBJRVNn",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 03:48:52 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (ライブドアニュース)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "739d0614c3ba",
+      "region": "JP",
+      "title": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース",
+      "summary": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE9Dc09YRW9uQU5tSFM4VlFpS2NTTmowZlZOalZVaGYycWRRM1dhd1BCU2lIaHZ5Qnotdll2VTN6VVYtZmhoZU9FLWtGbFhxakJteUtjN1FfUmFGQlVkUUNCOVMxWFZ0ZUJQc01zTk5vei0wck1aMXV6WlpRMVJUY3BRN1A3UHRHWDJIZllZcjNUMmJXNW9MQXhyUDlXUDhiSmJMVVJrVkdXQjdQWWNWaVppZmY4S19DQmpxclg4OA",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 20:00:00 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (合同会社ロケットボーイズ)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "f540eefff436",
+      "region": "JP",
+      "title": "テーマパークでインフルエンザ予防!?人気アニメ「はたらく細胞」とのコラボイベントがラグーナテンボスで開催！",
+      "summary": "テーマパークでインフルエンザ予防!?人気アニメ「はたらく細胞」とのコラボイベントがラグーナテンボスで開催！ ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VdnVCUTBJRlN6UkFvYndRSDZ2RjhmNi1Geng3RWtnUkVpdE9TQkZUd21vdUs0NVA3cFFnZE95SzhkOHlGenVwaEhCTThWTjREUlhiOdIBWkFVX3lxTE9MMnBMWElYVERXVlFVNWxhR3cyRUhjdVRyOFV1dzNlbnNEQllPakdmV3lScFRlQ3ZhU0N0ZkFIVzZXZEMzX0hLc29hVE8wMFN6SWNacnc5d0p6QQ",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 17:17:15 GMT",
+      "sources": [
+        "Google News JP（感染症/集団感染） (ウォーカープラス)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "ba4bd285c9b4",
+      "region": "KR",
+      "title": "07. 낙타를 만난 적 없는 메르스",
+      "summary": "07. 낙타를 만난 적 없는 메르스 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DZExzSHg0aXdkeEZ0bEY0bE1UQlBuTDlTOGVpMFN2VlU4TmpzQ1l6eEdDeDllOTJBVXJwTDZwNlM3Rk9RWHVKeGJCT0NWWFRV",
+      "source_type": "news",
+      "lang": "ko",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 03:31:58 GMT",
+      "sources": [
+        "Google News KR（집단감염/폐렴/인플루엔자） (브런치)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "a74bfa04d243",
+      "region": "KR",
+      "title": "일부 국가들은 메르스 코로나바이러스(MERS-CoV) 확산으로 인해 방역 조치를 강화하고 있는데, 베트남은 이러한 위험을 어떻게 평가하고 있습니까?",
+      "summary": "일부 국가들은 메르스 코로나바이러스(MERS-CoV) 확산으로 인해 방역 조치를 강화하고 있는데, 베트남은 이러한 위험을 어떻게 평가하고 있습니까? Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHl3ZFc3SU03Y3JKSG5uLUZtaHZFNXZ5TFBUSmZDRlE3SDdCd1lfcnBwZGpQajVpQkJPUzN5T09LNkpIdTFzaXl5X01ySWdyUG16OTFORVp4NjdBT1pCbGhEQ00xUEhHUUJVN0daWVBEUWRjMFdrY1JWQmNiSllMMWhZYUxNWTRqNkFFYjI3UTBlSE01aTNDRHJ5S3p2OHBZUnJ1Yw",
+      "source_type": "news",
+      "lang": "ko",
+      "cadence": "realtime",
+      "published": "Sat, 26 Dec 2026 08:00:00 GMT",
+      "sources": [
+        "Google News KR（집단감염/폐렴/인플루엔자） (Vietnam.vn)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "a4ae074ea857",
+      "region": "KR",
+      "title": "중국에서 발생한 메르스 코로나바이러스 감염 사례 3건: 국경을 넘나드는 질병 감시에 대한 새로운 과제.",
+      "summary": "중국에서 발생한 메르스 코로나바이러스 감염 사례 3건: 국경을 넘나드는 질병 감시에 대한 새로운 과제. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORDlieEJPUTlQb3ZSZGNrVVdjY0lpUnROak1uMHRpWnNaOV9FSk9fLUdOU0xiSlE4anA2NUxhS2cweFFGQ1dNeEE4QlVXSzdCQTk4dGozQklNckdRME1rVzdvVWh5Y3VlOE05eGxfU25zUkJwOWdsTDFoaHhwVkFBYmhMNURXdG40Y0dCbjVfVFoxZkhEVUt4dTVtYTJqaW1SenZPRFV1LU43UFF2NGc",
+      "source_type": "news",
+      "lang": "ko",
+      "cadence": "realtime",
+      "published": "Sat, 26 Dec 2026 06:57:58 GMT",
+      "sources": [
+        "Google News KR（집단감염/폐렴/인플루엔자） (Vietnam.vn)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "62776cb66cec",
+      "region": "KR",
+      "title": "중국에서 메르스 발병 사례가 보고된 후 중앙아시아 국가들이 국경 통제를 강화하고 있다.",
+      "summary": "중국에서 메르스 발병 사례가 보고된 후 중앙아시아 국가들이 국경 통제를 강화하고 있다. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2RvdUZ3OTJjSHpoaDFIYVVhanRsTlVJNmRzNjFQc3ZXTmpHbmljbW5LaUswaG1rRHViTjc0blFjTm5iMFdlLS1MVGVXSU9NTF9ieV9wTFFFdUNXSnNnWFB5VVN5UnNiMmNLOGZOLW5UOExDb0RlR09qSkhrSS1FY0JjbUVRWTRWeW5NUTlodFAtS3pfT2FtWDBYZkFxMnVOZTdYVlBfb0wyQzlaMWdFOUhaV1U3QQ",
+      "source_type": "news",
+      "lang": "ko",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 00:18:47 GMT",
+      "sources": [
+        "Google News KR（집단감염/폐렴/인플루엔자） (Vietnam.vn)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "ca84026126c3",
+      "region": "SEA",
+      "title": "A year since truce, Thai cluster bombs still threaten Cambodia",
+      "summary": "A year since truce, Thai cluster bombs still threaten Cambodia Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTzRfczN1TTZ0MzBybVZXMlJwQlpkc1Q4Xzh0a2w1cnRlSW9JUzdUQU1RVGdrVTQxMDRNaW81ZGllRnlydmpGcGJCZXgza2N2OWRlazlTS1ljX245YlFEY3o5RmRET2ROVVBoUlhTVy1yYk8wR0wzZHVxWmpVazhDVFA3dEg1MGZjZnV1Q21PaG9QUU1lQXk3Tw",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 20:05:00 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (Nikkei Asia)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "810367797c23",
+      "region": "SEA",
+      "title": "Democratic Republic of Congo’s deadliest Ebola outbreak claims more than 7,000 lives",
+      "summary": "Democratic Republic of Congo’s deadliest Ebola outbreak claims more than 7,000 lives VOV5.VN",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWXdldkdqOEtZNnhiWk5lYzZ2TVAtamFJVkZVNXo0bWo0Q3ZZRFotTk5aODBVMmh5WW1fYWJUaUNBLXJacGNEX2RTX3hpY1hXODlJRkF1TlYtNzZneFA0YV9fTlotUjctdkZfWUxRUkdfS2JYUmk2dU5TM3dRWi00Zmd3OVFka05WeUVLZG40dDg1ZFBYWnhPMXRGV2RnSHI0Y1hTaGRsMjYzOV9FNHdhU0h0SzdNYzhnVDJVcg",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Sun, 27 Dec 2026 10:48:00 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (VOV5.VN)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "e7868ca63b42",
+      "region": "SEA",
+      "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+      "summary": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaU9DUnVuXzlReW5LTklDMjd1TzNkOVpqbi1ka0pDdEhndVBiQjNUY3JwS21CVVhUOUtRWnJuSTVUdHZlNU1XRENkdmdoX2Z0TWhZS3dMQ01mUFdNNGhJSXVwMTloTkNIWHljWkxuMG4wRmxYemV1N25zcnhpazc2MHhvejIxXzdDV2hVaTdBSXUtZFhNVi1TUkFNdHQyNEp2UVJvbg",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Sat, 26 Dec 2026 12:08:40 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (NBC News)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "482e542fdbc3",
+      "region": "SEA",
+      "title": "MERS in China's Xinjiang, Dengue in Southeast Asia: Winter Travel Infectious Disease Alert",
+      "summary": "MERS in China's Xinjiang, Dengue in Southeast Asia: Winter Travel Infectious Disease Alert 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SbnBfcFdaZWduNTRGMWdoRUJXQ3lJSXgyYkhtalZQUGhldVdFRDMxLXItYVFPbmxVVUFhU0U5cjRqS3VCaGVRczVDQk1fQ0J2YXdIdTlR",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 03:08:28 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (뉴스1)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "a1fef63317d9",
+      "region": "SEA",
+      "title": "CLUSTER III OF THE VIETNAMESE ASSOCIATION OF VETERANS AND BUSINESSPEOPLE: Inheriting dedication, steadily moving forward in development.",
+      "summary": "CLUSTER III OF THE VIETNAMESE ASSOCIATION OF VETERANS AND BUSINESSPEOPLE: Inheriting dedication, steadily moving forward in development. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2t5X3c0SURHOUpkZ1Bqb1FienFiWWRMMFZHTmV1MmdtRFdiZjVQRUdZRF9KV2MyLUhCaFFFT014VWtCckpja0g4a2J4MEhuQTg5TENFN2hFLW5KZTlwSGZ3R0RHWk4tbllZcG4yaFE5NXQzSHB4LWg0VDlhWm1BZkY3WW82RkhXaEdnNllzSldxUndaQzZkYnpNbndiX1NYV3oxM2hVSGVyVDZsemoxSWRMQVhwSS0tS2tia0xNTzBSeUZpaXJRMGJra0EtYmJRTnNEVWpCMA",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 02:29:37 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (Vietnam.vn)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "2c1790b1802f",
+      "region": "SEA",
+      "title": "Singapore factory output up 10.8% in November; growth in precision engineering and electronics",
+      "summary": "Singapore factory output up 10.8% in November; growth in precision engineering and electronics The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0VkeXJ6ZUNUVnZCX2s3YmhMalE4OE8zWVV1T3VXNUhIS2pnYkJJbklzdTJXYmJnY1FaMnlDekQ2TmQ1bUhRZjRPRWt4VkIyN2tDV3lfdDlzUDQ3YUtzaUpJaTBZRThjNllIVTFNS1UwUlJ6S3djVHF6eC1aLU5GaXpSNFV6T2RjSlZvTHl2NFR2UW1INUgxb3JkYm00TG5VejUyeGgzSUVkby03RG5jeVk1ZFlzTGNhQTA2N2dkc0ROaU40ejcySEstNnRXaTlCaG1KOQ",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 05:00:00 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (The Straits Times)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "ad41d9910a90",
+      "region": "SEA",
+      "title": "Thailand Study Finds Chikungunya Exposure Patterns Differ by Age and Geography",
+      "summary": "Thailand Study Finds Chikungunya Exposure Patterns Differ by Age and Geography Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQXRvTDBLanJqb2VwcWRCVkdMXzQ0aFpvcUFfV1pwdTJrV2pRWDR6cTZDSjB4UHRlRW1wcGFIaDFNT0xMWGVXNzA1ZTlMYWdZS0c1eVNTeUVYTXVqMUR0VGdKNlpRYW80MEZUQkxSMC15ejhxcDAyaFQzbjlsdzNNaGc3QUNaX29LamlVd0JJYkFucVdvaXBhMlFKT29oX3VZQXZ3SWhB",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Sat, 26 Dec 2026 10:32:57 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (Bioengineer.org)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "70cb771050b8",
+      "region": "SEA",
+      "title": "Korea Maps Overseas Disease Risks for Top 10 Travel Destinations",
+      "summary": "Korea Maps Overseas Disease Risks for Top 10 Travel Destinations Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTVNyTVV3T1NtX2lxZm9Td1ZzbUlBVUpWTjlvRjhCeHRDNjFYUDM1UE9WSjdVdFFwY280MHJidU1oRjNFNDQyVUZxekJMS01vT0tLWU1Wdk1mMTZTbmo5WGc0djRlcXZ6eThGTHlUY19tSlpvcHFlZmJPZVVscW8tNlUwZFBCSWFpdElhU0dNNUt0V2hNV3dfOHBn",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 03:01:18 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (Seoul Economic Daily)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "501dde93482a",
+      "region": "SEA",
+      "title": "DR Congo says Ebola outbreak death toll tops 7,000",
+      "summary": "DR Congo says Ebola outbreak death toll tops 7,000 Free Malaysia Today",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcURfZWJUNC1vZDFFb21PbmlxMHJiRkVTeWpiMHEwUlFNQnB0OHFLMmZlLV9YTExaLTVPTzU3T3VnQVhiRFZfcFpjME9YMUZZOUN2RHhaMGJmTHhHVWtaT3RIZXJWVjFNVzA5UVhsZGxEdHN0YmRzSXg3dThfOHIxOW0waWFMZ21kbWJrSlRuQ0h0SFBqb0N6ZEo1RWl2dmNxZGtzUVpCU3VuMy1fYVhR",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Sat, 26 Dec 2026 13:29:00 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (Free Malaysia Today)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "714ce3bae6ba",
+      "region": "SEA",
+      "title": "Singapore factory output growth picks up to 10.8% in November",
+      "summary": "Singapore factory output growth picks up to 10.8% in November The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdmFMTF9VRGVoNjRrSzFDTm9hT1Z4Qmc0TkJqb19TN2JPVzRMQjIxMEtZdzdkd0F2VE8zcjFsOGRJMEdkUUMyNzRWYURwVzM3clJBTEdwZjdOMFRjWnlxUnFEVjhCVy16Umh0U0xFY2N1MU9uNHhfTnVjd2YxSXMtdlRqajlSRDFqd1RjY1VtWU9EM29hSTJjdlZB",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "realtime",
+      "published": "Mon, 28 Dec 2026 05:00:00 GMT",
+      "sources": [
+        "Google News SEA（EN outbreak/dengue/pneumonia） (The Business Times)"
       ],
       "independent_sources": 1
     }
