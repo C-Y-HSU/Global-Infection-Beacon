@@ -1,0 +1,46 @@
+name: Daily Epi Radar
+
+on:
+  schedule:
+    # 台灣時間 (UTC+8) 每天 08:00 與 20:00 -> UTC 00:00 與 12:00
+    - cron: "0 0 * * *"
+    - cron: "0 12 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch and deduplicate
+        run: python scripts/fetch_and_dedup.py
+
+      - name: Run Red/Blue analysis
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/red_blue_radar.py
+
+      - name: Commit updated radar data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/raw_candidates.json data/radar_latest.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: update epi radar data"
+            git push
+          fi
