@@ -17,6 +17,23 @@ HEADERS = {
 BLOCKED_EXTS = (".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".zip")
 OLD_YEAR_PATTERN = re.compile(r"\b(201\d|202[0-3])\b")
 
+# 明顯與感管無關的雜訊黑名單（先擋掉，不浪費 AI token）
+NOISE_BLOCKLIST = (
+    "nba", "湖人", "灰熊", "籃球", "棒球", "足球", "賽事", "比分", "季後賽", "奧運",
+    "薪資", "調薪", "幼教", "勞動", "房價", "股票", "台股", "選舉", "文化標章", "觀光補助",
+    "reaves", "lakers", "grizzlies", "box office", "movie", "concert",
+)
+
+# 新聞必須命中的感管核心詞彙（至少中 1 個）
+EPI_SIGNAL_TERMS = (
+    "疫情", "群聚", "確診", "通報", "檢疫", "隔離", "陽性", "死亡", "重症", "流行",
+    "疫苗", "抗病毒", "疾管署", "cdc", "who", "感染管制", "院感", "呼吸道", "腸胃炎",
+    "諾羅", "流感", "新冠", "covid", "rsv", "登革熱", "麻疹", "百日咳", "結核", "m痘",
+    "猴痘", "mers", "不明肺炎", "sars", "ebola", "nipah", "outbreak", "cluster",
+    "surveillance", "epidemic", "pandemic", "pathogen", "集団感染", "クラスター",
+    "感染症", "집단감염", "감염병", "방역",
+)
+
 
 def normalize_url(url: str) -> str:
     parsed = urlparse(url.strip())
@@ -40,11 +57,6 @@ def make_fingerprint(region: str, title: str) -> str:
     return hashlib.sha1(f"{region}:{key[:50]}".encode("utf-8")).hexdigest()[:12]
 
 
-def matches_keywords(text: str, keywords: list[str]) -> bool:
-    low = text.lower()
-    return any(kw.lower() in low for kw in keywords)
-
-
 def is_noisy_link(url: str, title: str) -> bool:
     path_low = urlparse(url).path.lower()
     if path_low.endswith(BLOCKED_EXTS):
@@ -54,11 +66,20 @@ def is_noisy_link(url: str, title: str) -> bool:
     return False
 
 
-def fetch_rss(source: dict, keywords: list[str], source_type: str = "official") -> list[dict]:
+def is_epi_relevant(title: str, summary: str, source_type: str) -> bool:
+    text = f"{title} {summary}".lower()
+    if any(bad in text for bad in NOISE_BLOCKLIST):
+        return False
+    # 台灣 CDC RSS 與 WHO DONs / KDCA 清單本身就是官方疫訊，保留
+    if source_type == "official":
+        return True
+    return any(term in text for term in EPI_SIGNAL_TERMS)
+
+
+def fetch_rss(source: dict, source_type: str = "official") -> list[dict]:
     items = []
     feed = feedparser.parse(source["url"])
-    # 新聞每個來源最多抓 4 筆，避免爆量觸發 429 或擠掉官方公告
-    limit = 4 if source_type == "news" else 20
+    limit = 6 if source_type == "news" else 20
     for entry in feed.entries[:limit]:
         raw_title = clean_text(getattr(entry, "title", ""))
         summary = clean_text(BeautifulSoup(getattr(entry, "summary", ""), "html.parser").get_text())
@@ -66,12 +87,11 @@ def fetch_rss(source: dict, keywords: list[str], source_type: str = "official") 
         if not raw_title or is_noisy_link(link, raw_title):
             continue
 
-        if source_type != "news" and not matches_keywords(f"{raw_title} {summary}", keywords):
+        clean_title, publisher = strip_news_publisher(raw_title) if source_type == "news" else (raw_title, "")
+        if not is_epi_relevant(clean_title, summary, source_type):
             continue
 
-        clean_title, publisher = strip_news_publisher(raw_title) if source_type == "news" else (raw_title, "")
         source_label = f"{source['name']} ({publisher})" if publisher else source["name"]
-
         items.append({
             "region": source["region"],
             "source_name": source_label,
@@ -106,7 +126,8 @@ def fetch_html_links(source: dict, keywords: list[str]) -> list[dict]:
         norm_url = normalize_url(href)
         if norm_url in seen_local or is_noisy_link(norm_url, title):
             continue
-        if matches_keywords(title, keywords):
+        low = title.lower()
+        if any(k.lower() in low for k in keywords) or any(t in low for t in EPI_SIGNAL_TERMS):
             seen_local.add(norm_url)
             items.append({
                 "region": source["region"],
@@ -206,7 +227,7 @@ def main():
         try:
             stype = src.get("type")
             if stype == "rss":
-                got = fetch_rss(src, keywords, source_type="official")
+                got = fetch_rss(src, source_type="official")
             elif stype == "who_don":
                 got = fetch_who_don(src)
             elif stype == "kdca_list":
@@ -220,7 +241,7 @@ def main():
 
     for src in config.get("news_sources", []):
         try:
-            got = fetch_rss(src, keywords, source_type="news")
+            got = fetch_rss(src, source_type="news")
             print(f"[新聞] {src['region']} {src['name']} -> {len(got)} 筆")
             raw_items.extend(got)
         except Exception as e:
@@ -248,7 +269,7 @@ def main():
             if item["source_type"] == "official":
                 grouped[fp]["source_type"] = "official"
 
-    # 官方優先排在前面，避免新聞把官方擠出名單
+    # 官方全部保留，新聞只補最多 12 筆，避免擠掉官方公告
     official_list = []
     news_list = []
     for g in grouped.values():
@@ -258,13 +279,13 @@ def main():
         else:
             news_list.append(g)
 
-    candidates = (official_list + news_list)[:28]
+    candidates = official_list + news_list[:12]
 
     out = {
         "fetched_at": datetime.now(TST).strftime("%Y-%m-%d %H:%M TST"),
         "errors": errors,
         "official_count": len(official_list),
-        "news_count": len(news_list),
+        "news_count": len(news_list[:12]),
         "count": len(candidates),
         "candidates": candidates,
     }
@@ -273,7 +294,7 @@ def main():
     Path("data/raw_candidates.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print(f"完成抓取：官方 {len(official_list)} 筆、新聞 {len(news_list)} 筆，取前 {len(candidates)} 筆，錯誤 {len(errors)} 筆")
+    print(f"完成抓取：官方 {len(official_list)} 筆、新聞 {len(news_list[:12])} 筆，錯誤 {len(errors)} 筆")
 
 
 if __name__ == "__main__":
