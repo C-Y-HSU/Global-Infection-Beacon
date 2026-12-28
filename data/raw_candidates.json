@@ -1,10 +1,223 @@
 {
-  "fetched_at": "2026-12-28 16:12 TST",
-  "errors": [],
-  "official_count": 1,
+  "fetched_at": "2026-12-28 18:58 TST",
+  "errors": [
+    "[官方] KR KDCA 傳染病統計: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4292/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7f8b3dec8590>, 'Connection to www.kdca.go.kr timed out. (connect timeout=20)'))",
+    "[官方] KR KDCA 流感週報: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4293/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7f8b3dd8c350>, 'Connection to www.kdca.go.kr timed out. (connect timeout=20)'))"
+  ],
+  "official_count": 15,
   "news_count": 12,
-  "count": 13,
+  "count": 27,
   "candidates": [
+    {
+      "id": "3dd751bdd039",
+      "region": "TW",
+      "title": "WHO評估印度泰倫加納州立百病毒感染症疫情 全球公共衛生風險為「低」 呼籲民眾至流行地區仍應提高警覺 落實自我防護措施",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月23日表示，印度南部泰倫加納州(Telangana)首度發生立百病毒感染症疫情，該州自今年12月2日確診首例，截至12月20日累計7例確定病例，其中5例死亡(致死率71.4%)、2例持續治療中。病例分布於傑格蒂亞爾郡(Jagtial)及卡里姆納加爾郡(Karimnagar)，均為20多歲至50多歲成人，臨床表現以神經系統症狀為主。初步調查顯示，疫情可能與飲用當地以椰棗樹汁發酵製成的傳統棕櫚酒(palm toddy)有關，惟感染源仍待確認。最後1例於12月12日確診，此後尚未再出現新增病例。當地持續追蹤約579名接觸者，並呼籲民眾避免飲用生棕櫚汁及棕櫚酒。疾管署國際監測資料顯示，印度今年累計報告10例立百病毒感染症確定病例，分布於3個州，其中以泰倫加納州7例最多，均於12月報告；另西孟加拉州於1月報告2例，喀拉拉州於6月報告1例。回顧歷年疫情，印",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/1pxlPXX46TSU8NA8f4AAhg",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 新聞稿 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "ea68def267a1",
+      "region": "TW",
+      "title": "中央與地方協力持續臺中市本土茲卡病毒感染症疫情防治 請民眾落實「巡、倒、清、刷」 出現疑似症狀儘速就醫",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月22日表示，臺中市本土茲卡病毒感染症疫情暫無新增病例，為進一步掌握疫情及評估可能感染源，疾管署偕同地方政府於12月18日至12月21日間，針對個案潛伏期間密切接觸者共12名進行採檢，檢驗結果均為陰性，另於個案居住地及活動地進行社區擴大採檢，總計檢驗199人，其中160人為陰性，9人因檢驗結果未能確定安排於一週後進行第二次採檢，餘30人檢驗中。另捕獲的12隻白線斑蚊成蚊，經檢測，茲卡病毒檢驗結果均為陰性。 疾管署指出，機動防疫隊持續針對疫情風險地區，偕同地方政府進行環境風險及防治後成效評估，至12月21日共派遣11組29人次，查獲244個積水容器，20個陽性容器，已開立10張稽查督察紀錄單，提供臺中市政府進行進一步防治工作。另國家衛生研究院國家蚊媒傳染病防治研究中心(下稱蚊媒中心)亦積極於風險地區進行病媒監測工作，近日陸續捕獲成蚊共12隻，經檢驗",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/iNP2oZgSNfXlHuoR857jmg",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 新聞稿 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "b2d1f48dcc0c",
+      "region": "TW",
+      "title": "防蚊工作不間斷 本土登革熱疫情持續監測 請民眾主動清除家戶內外孳生源 出現疑似症狀儘速就醫",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月22日表示，國內尚有２起本土登革熱社區群聚事件仍於監測期間，分別為高雄市鼓山區及苓雅區，其中鼓山區群聚事件為登革病毒第一型引起，最近一例確定病例發病日期為12月5日，已逾2週無新增個案，預計監測至明(2027)年1月5日。另一起為苓雅區群聚事件，該起群聚目前共3例病例，均感染登革病毒第二型，預計監測至明年1月19日。 疾管署說明，苓雅區群聚事件指標個案於潛伏期間曾至該區和煦里國民市場，12月17日發病，12月19日就醫通報後確診，另2名確診個案於潛伏期間亦具該市場活動史，研判3名個案感染地為苓雅區和煦里，且該市場感染風險較高，衛生單位已加強該場域孳生源清除等防治工作，同時設立社區採檢站擴大採檢，以找出潛在個案，呼籲近期有相關場域活動史的民眾如出現不適症狀可至社區採檢站採檢，共同阻斷傳播途徑。疾管署機動防疫隊亦持續協助地方防治工作，自11月上旬起",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/2ajfHFM2xZjRws-dg1OEpA",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 新聞稿 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "cc264a6e8f25",
+      "region": "TW",
+      "title": "WHO公布中國新疆MERS疫情最新調查結果 疾管署持續密切監測疫情 籲請民眾赴流行地區落實防護措施 返國如有疑似症狀主動通報儘速就醫",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月21日表示，世界衛生組織(WHO)於今年12月20日公布中國新疆維吾爾自治區烏魯木齊市3例中東呼吸症候群冠狀病毒感染症(MERS)確定病例之初步調查結果，該國於12月18日向WHO通報，自今年11月30日起該市陸續發現3例不明原因肺炎個案，於12月17日經實驗室檢驗確診為MERS，其中1例死亡，為中國自2015年以來首度報告MERS病例。 依WHO公布資料，個案均具潛在疾病，於11月中旬發病住院，分別為50多歲男性(已康復)、80多歲女性(病情已好轉)及70多歲女性(具多重慢性疾病，因病情惡化，出現多重器官衰竭死亡)，其中2例住同一家醫院，但位於不同樓層病房，且無共用醫護或清潔人員，活動軌跡亦無重疊。另外，3名個案於發病前14天內均無國外旅遊史，亦未離開該市，且皆無MERS病例、駱駝或駱駝製品之接觸史，尚未發現個案間具有流行病學關聯，感染來源仍",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/c6Uur9_5S5ZfyzswypcMmA",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 新聞稿 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "668f02d7d656",
+      "region": "TW",
+      "title": "中國新疆新增3例MERS確診病例，疾管署提升當地國際旅遊疫情建議至第一級「注意」，籲請民眾及醫療院所提高警覺",
+      "summary": "疾病管制署（下稱疾管署）今(2026)年12月19日表示，依據中國新疆烏魯木齊市疾病預防控制中心今年12月18日公布資料，該市自11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗，於12月17日確診為中東呼吸症候群冠狀病毒感染症（MERS）。3例個案為1男2女，年齡介於54至83歲，其中1例死亡、1例已治癒、1例病情好轉。截至目前，當地未發現新增病例，所有密切接觸者健康監測均無異常。考量此次疫情之個案感染來源及流行病學關聯性尚未釐清，疾管署經風險評估，自即日起將中國新疆之MERS國際旅遊疫情建議等級提升至第一級「注意（Watch）」，提醒前往當地之民眾遵守一般預防措施，加強個人防護，以降低感染風險。 疾管署說明，依據世界衛生組織（WHO）今年12月3日公布之監測資料，全球自2012年至今年11月底累計通報2,646例MERS確診病例，其中966例死亡，病例死亡率為36.5%，以沙烏地",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/0aoXWw0V8DihGy5YzTwF0w",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 新聞稿 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "0bb6d26d5c58",
+      "region": "TW",
+      "title": "國內出現首例本土茲卡病毒感染症確定病例 請民眾落實孳生源清除 避免前往疫情風險區 如出現疑似症狀儘速就醫",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月17日公布國內首例本土茲卡病毒感染症確定病例，為臺中市本國籍60多歲男性，於12月11日出現全身痠痛、發燒、咳嗽、喉嚨痛等症狀，至診所就醫，惟症狀未改善，且疼痛加劇，至醫院就診，就醫後經醫院通報登革熱等傳染病採檢送驗，續經疾管署實驗室檢驗確診茲卡病毒感染症。個案目前住院治療中，同住者及密切接觸者均無症狀。 疾管署指出，個案潛伏期無國外旅遊史，主要活動地點為臺中市居住地及太平區咬人狗坑步道，研判為本土病例，感染源待進一步釐清。衛生單位已針對個案居住地及主要活動地周邊環境展開病媒蚊監測、孳生源清除、化學防治、接觸者健康監測及衛教等工作；並於咬人狗坑步道(疫情風險區)各入口設立為期1個月告示牌[至明(2027)年1月17日]，提醒民眾非必要避免前往該區域活動。中央已由疾管署成立機動防疫隊執行病媒蚊孳生源查核、督導化學防治、成效評估及風險點複查；疾管署",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/HOlgj8OO50A99G3pEYXDJQ",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 新聞稿 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "78fd77b98117",
+      "region": "TW",
+      "title": "國內新增1例境外移入屈公病個案 籲請民眾自流行地區返國後 如出現疑似症狀請儘速就醫並告知旅遊史",
+      "summary": "疾病管制署(下稱疾管署)今(2026)年12月15日公布國內新增1例屈公病境外移入病例，為居住北部地區30多歲外國籍女性，今年11月下旬曾至菲律賓，11月30日入境後出現發燒、頭痛、紅疹、肌肉痛等症狀，當日就醫並通報採檢送驗後確診，研判為菲律賓境外移入個案。衛生單位已完成個案居住地及活動地病媒蚊密度調查及化學防治等防治工作，並加強社區健康監測。 疾管署監測資料顯示，今年截至12月14日累計15例屈公病確定病例，均為境外移入，感染國家分別為印尼及菲律賓(各7例)及馬來西亞(1例)；今年境外移入病例數低於2024-2025年同期。 疾管署統計，今年截至10月底全球累計報告逾28萬例病例及116例死亡，近期新增病例數呈下降趨勢。疫情以美洲最為嚴峻，其中以巴西13萬5,878例病例最多；亞洲方面，鄰近的菲律賓今年累計病例數(1,533例)較去年同期增加近9成，中國則持續有病例發生，惟疫情規模低於去",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/qrSSmuiqCb73d_qxysSfBw",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 新聞稿 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "0b3d38133dda",
+      "region": "TW",
+      "title": "國內出現首例本土茲卡病毒感染症個案，籲請各位醫師提高警覺，加強疑似病例通報(疾病管制署致醫界通函第623號)",
+      "summary": "全國醫界朋友，您好： 疾病管制署於2026年12月17日公布首例茲卡病毒感染症本土病例，為居住於臺中市大里區60多歲男性，於12月11日出現全身痠痛、發燒、咳嗽、喉嚨痛等症狀，曾至診所及醫院就醫，經醫院通報登革熱等傳染病採檢送驗，疾病管制署實驗室主動監測檢驗確診為茲卡病毒感染症。個案目前住院治療中，同住者及密切接觸者均無症狀。個案潛伏期主要活動地點包括臺中市大里區、太平區、東區及咬人狗坑步道。 茲卡病毒感染症潛伏期約3-14天，個案在發病第1天至發病後7天為具傳染性之病毒血症期，及早發現疑似病例並採取相關防疫措施，是有效控制疫情之關鍵。典型症狀為發燒、紅疹、關節痛、關節炎等，與登革熱相似但較輕微，有上述疑似症狀就診個案，務必詳細詢問TOCC，包含旅遊史（Travel history）、職業別（Occupation）、相關接觸史（Contact history）及是否群聚（Cluster），",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/-AAOV6kxs96Fja1VJtq_Tg",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 致醫界通函 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "a56fb1d38545",
+      "region": "TW",
+      "title": "國際麻疹疫情持續，國內新增麻疹境外移入病例，籲請醫師提高警覺，落實詢問TOCC並加強疑似個案通報及採行必要之感染管制措施(疾病管制署致醫界通函第622號)",
+      "summary": "各位醫界朋友，您好： 國內今（2026）年迄今累計9例境外移入麻疹確定病例，感染國家分別為越南2例，馬來西亞、美國、印度、印尼、吉爾吉斯、日本及泰國各1例。 目前國際麻疹疫情持續，鄰近東南亞國家及美洲區多個國家亦持續出現疫情，疾病管制署籲請醫師提高警覺，針對出現麻疹疑似症狀就醫病人，務必落實詢問TOCC（旅遊史、職業別、接觸史及是否群聚），另外，藉由接種疫苗所產生的保護力可能隨時間衰退，致發生突破性感染，由於曾接種疫苗之突破性感染者，症狀通常較不典型，可能只有發燒或出疹，亦或有發燒出疹但無「3C」症狀（咳嗽〔Cough〕、鼻炎或流鼻水〔Coryza〕及結膜炎〔Conjunctivitis〕）且疹子不明顯，因此切勿僅以典型麻疹症狀作為臨床診斷標準。 疾病管制署呼籲臨床醫師，如發現疑似麻疹個案，應立即通報採檢送驗，並落實院內感染管制措施，以避免疫情擴散，及因個案於可傳染期多次就醫造成後續群聚感",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/vNeFJtEDxISUrJQdVB528g",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 致醫界通函 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "b4f5a37a8cfb",
+      "region": "TW",
+      "title": "印度通報5例立百病毒感染症死亡病例，請醫師提高警覺與加強通報，並落實感染控制防護措施(疾病管制署致醫界通函第621號)",
+      "summary": "全國醫界朋友，您好： 依據國際監測資料，印度南部泰倫加納州（Telangana）立百病毒疫情持續，依該州衛生主管機關2026年12月9日公布資料，累計6例確定病例，其中5例死亡（CFR：83.3%），其接觸者均已完成追蹤並接受隔離檢疫。當局迄今已檢驗64人，其中58人呈陰性，另計692人接受居家或醫院隔離。初步調查顯示疫情可能與飲用受污染之棕櫚酒（palm toddy）有關。目前當地衛生主管機關已加強疫情監測、接觸者追蹤及隔離措施，並呼籲民眾避免飲用生椰棗樹汁及棕櫚酒等可能遭果蝠污染之飲品。 WHO尚未公布本次疫情之風險評估，本署目前對該國旅遊疫情建議等級為第一級：注意（Watch），並將視疫情發展滾動式調整旅遊疫情建議等級。 考量國際交流與人員往來日益頻繁，無法排除境外移入病例之可能性，籲請醫師於臨床診治病人時，務必詢問「TOCC」（即旅遊史、職業別、接觸史、是否群聚等），提高警覺及加強",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/aWY-K0oqLwVAmKt5BxtNDg",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 致醫界通函 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "97ce46e444af",
+      "region": "TW",
+      "title": "公費流感抗病毒藥劑擴大使用條件適用期間將於115年11月30日截止(疾病管制署致醫界通函第620號)",
+      "summary": "全國醫界朋友，您好： 鑑於目前流感疫情趨緩，原於流感疫情高峰期放寬之公費流感抗病毒藥劑(下稱公費藥劑)使用條件「有類流感症狀，且具下列身分之流感高傳播族群」，將於今(2026)年11月30日截止。自12月1日起，恢復為流感併發重症通報病例、具流感高風險慢性病之類流感等病人(如附件)，仍可使用公費藥劑，籲請醫師持續提高警覺，及時給予用藥治療。 依疾病管制署(下稱疾管署)疫情監測資料顯示，第46週(11/15-11/21)類流感門急診就診計89,403人次，較前一週略降1.5%，近期疫情緩降，故公費藥劑之使用條件自今年12月1日起，將恢復為重症個案及感染後易併發重症之高風險群等，包括(1)「流感併發重症」通報病例、(2) 「新型A型流感」通報病例、(3)孕婦及產後兩週內之婦女經評估需及時用藥者、(4)未滿5歲及65歲以上之類流感患者、(5)確診或疑似罹患流感住院(含急診待床)之病患、(6)具重",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/Us36ybBpnN9v2IE4-c4PXA",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 致醫界通函 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "ada284a0a925",
+      "region": "TW",
+      "title": "高雄市出現本土登革熱群聚疫情，籲請提高警覺，加強疑似病例通報，適時使用登革熱NS1快速診斷試劑輔助診斷 (疾病管制署致醫界通函第619號)",
+      "summary": "全國醫界朋友，您好： 高雄市小港區及鼓山區近期分別出現本土登革熱群聚疫情，自今(2026)年11月起截至11月24日已累計7例個案，其中小港區4例，感染登革病毒第二型，鼓山區3例，感染登革病毒第一型。疫情調查發現，部分個案隱藏期超過3日，且病毒血症期間有社區活動史，疫情傳播風險上升。 登革熱個案於發病前1天至發病後5天為具傳染性之病毒血症期，及早發現疑似病例並採取相關防疫措施，為阻斷社區傳播及防範疫情擴散之關鍵。籲請醫界朋友提高通報警覺，於診療病患時，如遇發燒、頭痛、後眼窩痛、肌肉痛、關節痛、骨頭痛、出疹（部分個案有腹瀉症狀）等疑似登革熱症狀之個案，請詳細詢問旅遊史(Travel history)、職業別(Occupation)、相關接觸史(Contact history)及是否群聚(Cluster)，並請特別留意具本土登革熱疫情發生地區活動史之就醫民眾，及早通報並適時使用「登革熱NS1快",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/3iF5fOupdEfApSJpC18Msg",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 致醫界通函 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "bca4886ce338",
+      "region": "TW",
+      "title": "疾病管制署延長擴大公費流感抗病毒藥劑使用對象「有類流感症狀，且具下列身分之流感高傳播族群」之適用期限至115年11月30日止，籲請醫師善用公費藥劑，共同防治流感(疾病管制署致醫界通函第618號)",
+      "summary": "全國醫界朋友，您好： 疾病管制署（下稱疾管署）今（11/11）日表示，依疫情監測資料顯示，國內流感疫情下降，惟重症死亡數仍高，故延長公費流感抗病毒藥劑（下稱公費藥劑）使用條件「有類流感症狀，且具下列身分之流感高傳播族群」適用期限至今（115）年11月30日止（如附件）。 1.醫事單位之防疫相關人員（含具執業登記醫事人員及醫療院所非醫事人員）。 2.安養、長期照顧（服務）等機構之受照顧者及所屬工作人員。 3.幼兒園及托育機構工作人員、居家托育人員（保母）。 4.幼兒園、國小、國中、高中、高職、五專 1 至 3 年級學生。 5.與流感重症高風險族群同住或其照顧者。 6.禽畜養殖等相關行業工作人員、動物園工作人員及動物防疫人員。 7.其他人口密集機構（如軍營等）易發生群聚之人員。 目前我國公費藥劑配置於各縣市衛生局規劃之全國約4千家合約醫療機構（詳見疾管署全球資訊網 https://www.cd",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/C9hSE6TzHkGgE6WdjmoUaQ",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 致醫界通函 RSS"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "c2da8ee3c0b8",
+      "region": "TW",
+      "title": "梅毒疫情持續，請醫界落實通報、及時診斷及治療，共同防治梅毒傳播(疾病管制署致醫界通函第615號)",
+      "summary": "全國醫界朋友，您好： 依據疾病管制署（下稱疾管署）監測資料，2026年1至8月國內梅毒新增6,900例，較2025年同期(6,702例)增加3%。確診個案以男性(78%)及15-44歲(70%)為主，又女性及15-24歲年輕族群梅毒通報分別為1,538例及1,340例，亦較2025年同期增加4%，顯示國內梅毒疫情亟需關注；先天性梅毒病例通報數近年亦呈增加趨勢，2026年1至8月共通報68例，雖低於2025年同期79例，但仍高於2023年及2024年同期22例及39例，由於先天性梅毒極可能病例須追蹤至出生滿15個月以上始能確認感染情形，2023到2025年出生世代已確認之確定病例分別為4例、8例及4例，且2025年出生世代仍有個案須持續追蹤中。顯示梅毒母子垂直感染防治仍須持續強化，只有持續早期發現個案，儘速提供適切的治療，才能有效預防梅毒的傳播。 梅毒為可治癒的性傳染病，及早診斷並接受適當治",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/egRYQ6riquLMkRfhvcQ71A",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "",
+      "sources": [
+        "台灣 CDC 致醫界通函 RSS"
+      ],
+      "independent_sources": 1
+    },
     {
       "id": "17ca0af10b7e",
       "region": "JP",
@@ -111,92 +324,92 @@
       "independent_sources": 1
     },
     {
-      "id": "3518d6e4892e",
-      "region": "JP",
-      "title": "ノロウイルスの流行シーズン到来、予防法やかかった時の対処法は",
-      "summary": "ノロウイルスの流行シーズン到来、予防法やかかった時の対処法は CNN.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ySzhNbjg0OEZjNF9zTFdyamRYckd6QktWcW9HMFZNRUVPSzR1bFQ2OTdCV3ZCc2NBYUthR0lTZXFkNEQ4M1ZoaENJYUNfRDNRVmFwTw",
+      "id": "4211b06547a0",
+      "region": "TW",
+      "title": "中國有感染源不明的MERS疫情，媒體報導過度渲染為「不明病毒疫情」",
+      "summary": "中國有感染源不明的MERS疫情，媒體報導過度渲染為「不明病毒疫情」 台灣事實查核中心",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGRWN3E1WF9SbEJKRkV5aDBwNFZjZk1SMFVER01QUDVkWWhNb25RV3JDTTluX3RQWXA2TDJlNUdPQVZMTTZOMjFRMDVqTTZhMHdSd0FKaTFhQzJqM1Y1Y3V6TXVDcUE0Xy01ZEVHZEx2OXJFVGswb3dOWVFSZHU5TE03N00yOEhGdFVIYWFhbTlEOXhpRF9ubHY5TEJVN2s",
       "source_type": "news",
-      "lang": "ja",
+      "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 02:30:00 GMT",
+      "published": "Mon, 28 Dec 2026 10:21:21 GMT",
       "sources": [
-        "Google News JP（集団感染/院内感染） (CNN.co.jp)"
+        "Google News TW（疫情/群聚） (台灣事實查核中心)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "526ba60ceb4b",
-      "region": "JP",
-      "title": "ノロウイルスで３０代～９０代の２２人が食中毒 宮城・柴田町",
-      "summary": "ノロウイルスで３０代～９０代の２２人が食中毒 宮城・柴田町 khb東日本放送",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Lb3QtMUlKbHRlLXhDR0wySTc4bHI1YWoxeE1vX1daU0g3b1ltb25tdjd6aW5TLU9XSlZOZDB4bGJBa0RSVTFfS25BcTN1X2c",
+      "id": "cd790571b83c",
+      "region": "TW",
+      "title": "天冷了，為何還有登革熱病例？",
+      "summary": "天冷了，為何還有登革熱病例？ 聯合報數位版",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CY0dfeGUyZHBlVGtsYUM1NlByYTByLW1ZSGJEdUk1RTZkWkJ5MVFGN1oxNTM4S3M3OWNucmdUWGdCMXQ5N2dJdVRZM28zbmNYd3ZkanI2QUZQQWc",
       "source_type": "news",
-      "lang": "ja",
+      "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 07:19:00 GMT",
+      "published": "Sat, 26 Dec 2026 11:26:43 GMT",
       "sources": [
-        "Google News JP（集団感染/院内感染） (khb東日本放送)"
+        "Google News TW（疫情/群聚） (聯合報數位版)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "962795c80f7e",
-      "region": "JP",
-      "title": "ノロウイルス 冬は特に注意を - 安心ラジオ",
-      "summary": "ノロウイルス 冬は特に注意を - 安心ラジオ NHK",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBRkg2WEpub2t5emttVDdvVk45WHNmSWhBVzNoYkM0S2xJQXd3YjJxYmxGQ2s2MHRVZHZSeG94N0NPZmJxLW0zM2pxaTZJWFloaHRZQkpMS2szN0dGeUpqNXVOckpNRUtJSEdqLWZBcEFWRGNZazY0Vw",
+      "id": "c3d27e611190",
+      "region": "TW",
+      "title": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區",
+      "summary": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區 Taiwan News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNzVLcTZRd3hBQWlSODVNYk5lTkxTZTNQLXFtTjBVejc1NVg3XzJkMVFReHdSVlAzaGtxZURnVFFYOTdwYVA2Zy1rUHdWZF9ldmw5VFFLQkw",
       "source_type": "news",
-      "lang": "ja",
+      "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 20:47:59 GMT",
+      "published": "Mon, 28 Dec 2026 02:31:00 GMT",
       "sources": [
-        "Google News JP（集団感染/院内感染） (NHK)"
+        "Google News TW（疫情/群聚） (Taiwan News)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "bb76214369bd",
-      "region": "JP",
-      "title": "同じ飲食店で食事した女性３人が食中毒、ノロウイルスを検出…店は生かきや蒸しかきなどを提供（読売新聞オンライン）",
-      "summary": "同じ飲食店で食事した女性３人が食中毒、ノロウイルスを検出…店は生かきや蒸しかきなどを提供（読売新聞オンライン） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DcWhKSjBFRXJTTXlQUWVGQ0loQTRYMVJFWlVmRVAwYW9sRkZDOWVxVDZrRHRNWVpLc2FldlVYM2MyZXE4ak9CQkM3RURDQ1pDcmdmRlFlbXc4Y0JKbXd3VFpRVThjZmE0cGR3TWh4TUZnVlFVSFhibVFEY1F5YVE",
+      "id": "32d844268627",
+      "region": "TW",
+      "title": "獨家》高雄中央公園噴登革熱藥未公告！毛孩拉血送急診 市府道歉了",
+      "summary": "獨家》高雄中央公園噴登革熱藥未公告！毛孩拉血送急診 市府道歉了 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PYlVnVWxnN3RaaFgzeGc5NDctaWtJcFdhOGxSZmJDbFZxNkVPVVpMSzJGVFBOX19MX2FPTXhNX25LZEJPZVp6R05ZdHpXYmtxSGNmMFhydnFNVzNNbWVpQmNvOEU3U0VuT1ZRLWJR",
       "source_type": "news",
-      "lang": "ja",
+      "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Sat, 26 Dec 2026 03:25:06 GMT",
+      "published": "Mon, 28 Dec 2026 07:51:02 GMT",
       "sources": [
-        "Google News JP（集団感染/院内感染） (Yahoo!ニュース)"
+        "Google News TW（疫情/群聚） (中時新聞網)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "a7d70ac7b50e",
-      "region": "JP",
-      "title": "【集団食中毒】柴田町の民間事業所でノロウイルス 22人重症者なし快方へ",
-      "summary": "【集団食中毒】柴田町の民間事業所でノロウイルス 22人重症者なし快方へ TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lbW16Nzk1TlNVT2gzbWpBZFdjeFRKYXowSmFNbEhESE9tMmktWFo5V3I3WEJ4b1EzZWU2Y3lQdjgyakJIenlrcERNS0VvcGhLWnFYdWpTWHBoczF6UVU0Y2FsNWpZUDQ",
+      "id": "e839a82c10d0",
+      "region": "TW",
+      "title": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權 | 民視新聞網",
+      "summary": "剛果伊波拉疫情失控逾7000死 藥廠獲抗體新藥授權 | 民視新聞網 LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14RmNka3Y0anVUS0dIemxIaEhLODd4RHBLbG5fdkJmem40NDNNb3lBelRLcFFiSUdNdW1sdmNINWpKOUthbU5qaHdFVlI1aEFjQUVKbGhR",
       "source_type": "news",
-      "lang": "ja",
+      "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 06:09:00 GMT",
+      "published": "Mon, 28 Dec 2026 05:25:21 GMT",
       "sources": [
-        "Google News JP（集団感染/院内感染） (TBS NEWS DIG)"
+        "Google News TW（疫情/群聚） (LINE TODAY)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "f58bcb61c6b4",
-      "region": "JP",
-      "title": "児童ら２５６人下痢や嘔吐、大阪 ノロウイルス検出、入院者なし",
-      "summary": "児童ら２５６人下痢や嘔吐、大阪 ノロウイルス検出、入院者なし 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTVVwODVtY0VLUGw1T1FSY3A0Q1RhLUZzbEk2NEFWYzVDZnQ5UU54b0otd0dfVEoxVnpiblVDYW1kVTlaQUxWSk5WWWZkazRScXpUeHpyaHg1ZjI0Y1ZoRzhlZnhhOGpHb3pBdG5YNk9Cc2lOaWxlSURPNzBrTGFLWjZaSUtFOGlwWVE",
+      "id": "a6484a29ea69",
+      "region": "TW",
+      "title": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3",
+      "summary": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3 今傳媒 JNEWS",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSXzVqZ0Z2Tzh6UURoejlqUFNNaDVRaFJibFVLcFR2RUNiUVdnQTBCODE0bjR0Q1V4UUpLOEdqNk1WVk12NUVEamNCX2stVFRkZ0HSAVJBVV95cUxQUl81amdGdk84elFEaHo5alBTTWg1UWhSYmxVS3BUdkVDYlFXZ0EwQjgxNG40dENVeFFKSzhHajZNVlZNdjVFRGpjQl9rLVRUZGdB",
       "source_type": "news",
-      "lang": "ja",
+      "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "Sun, 27 Dec 2026 02:54:39 GMT",
+      "published": "Sun, 27 Dec 2026 10:49:05 GMT",
       "sources": [
-        "Google News JP（集団感染/院内感染） (山陽新聞)"
+        "Google News TW（疫情/群聚） (今傳媒 JNEWS)"
       ],
       "independent_sources": 1
     }
