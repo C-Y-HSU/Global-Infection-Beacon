@@ -66,8 +66,8 @@
     },
     {
       "region": "JP",
-      "name": "Google News JP（感染症/集団感染）",
-      "url": "https://news.google.com/rss/search?q=(集団感染+OR+クラスター+OR+原因不明の肺炎+OR+麻しん+OR+感染症法)+-NBA+-野球+-五輪+when:2d&hl=ja&gl=JP&ceid=JP:ja",
+      "name": "Google News JP（集団感染/院内感染）",
+      "url": "https://news.google.com/rss/search?q=(集団感染+OR+院内感染+OR+原因不明の肺炎+OR+麻しん+OR+ノロウイルス+OR+感染症流行)-クラスター計画-産業-IT-CVE-車-株+when:2d&hl=ja&gl=JP&ceid=JP:ja",
       "type": "news_rss",
       "lang": "ja",
       "cadence": "realtime"
@@ -75,7 +75,7 @@
     {
       "region": "KR",
       "name": "Google News KR（집단감염/감염병）",
-      "url": "https://news.google.com/rss/search?q=(집단감염+OR+원인불명+폐렴+OR+홍역+OR+법정감염병)+-NBA+-야구+when:2d&hl=ko&gl=KR&ceid=KR:ko",
+      "url": "https://news.google.com/rss/search?q=(집단감염+OR+원인불명+폐렴+OR+홍역+OR+법정감염병)-NBA-야구-주식+when:2d&hl=ko&gl=KR&ceid=KR:ko",
       "type": "news_rss",
       "lang": "ko",
       "cadence": "realtime"
@@ -83,7 +83,7 @@
     {
       "region": "SEA",
       "name": "Google News SEA（Outbreak/MERS/Dengue）",
-      "url": "https://news.google.com/rss/search?q=(MERS+OR+outbreak+OR+cluster+OR+dengue+OR+measles+OR+mpox)+(Singapore+OR+Thailand+OR+Vietnam+OR+Malaysia+OR+Taiwan)+-NBA+-basketball+when:2d&hl=en&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/search?q=(MERS+OR+outbreak+OR+cluster+OR+dengue+OR+measles+OR+mpox)+(Singapore+OR+Thailand+OR+Vietnam+OR+Malaysia+OR+Taiwan)-NBA-basketball-stock+when:2d&hl=en&gl=US&ceid=US:en",
       "type": "news_rss",
       "lang": "en",
       "cadence": "realtime"
