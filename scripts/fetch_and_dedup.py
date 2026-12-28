@@ -3,6 +3,7 @@ import json
 import re
 from collections import Counter
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urlparse, urlunparse
 
@@ -17,6 +18,7 @@ HEADERS = {
 }
 BLOCKED_EXTS = (".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".zip")
 OLD_YEAR_PATTERN = re.compile(r"\b(201\d|202[0-3])\b")
+ISO_DATE_PATTERN = re.compile(r"\b(202\d[-/]\d{1,2}[-/]\d{1,2})\b")
 
 NOISE_BLOCKLIST = (
     "nba", "湖人", "灰熊", "籃球", "棒球", "足球", "賽事", "比分", "季後賽", "奧運",
@@ -47,6 +49,49 @@ def normalize_url(url: str) -> str:
 
 def clean_text(text: str) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
+
+
+def format_published_time(raw_pub: str) -> str:
+    """盡量把 RSS/ISO 時間轉成台灣時間 YYYY-MM-DD HH:MM TST，失敗則保留原字串"""
+    s = clean_text(raw_pub)
+    if not s:
+        return ""
+    try:
+        dt = parsedate_to_datetime(s)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(TST).strftime("%Y-%m-%d %H:%M TST")
+    except Exception:
+        pass
+    try:
+        dt = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=TST)
+        return dt.astimezone(TST).strftime("%Y-%m-%d %H:%M TST")
+    except Exception:
+        pass
+    m = ISO_DATE_PATTERN.search(s)
+    if m:
+        return m.group(1).replace("/", "-")
+    return s[:32]
+
+
+def extract_nearby_date(tag) -> str:
+    """從連結外層列/卡片中找日期字串（若無則回傳空字串）"""
+    container = tag.find_parent(["tr", "li", "article", "div"])
+    if not container:
+        return ""
+    time_el = container.find("time")
+    if time_el:
+        dt_attr = time_el.get("datetime") or time_el.get_text()
+        formatted = format_published_time(dt_attr)
+        if formatted:
+            return formatted
+    txt = clean_text(container.get_text(" "))
+    m = ISO_DATE_PATTERN.search(txt)
+    if m:
+        return m.group(1).replace("/", "-")
+    return ""
 
 
 def strip_news_publisher(title: str) -> tuple[str, str]:
@@ -99,6 +144,8 @@ def fetch_rss(source: dict, source_type: str = "official") -> tuple[list[dict], 
         if not is_epi_relevant(clean_title, summary, source_type, lang=lang):
             continue
 
+        raw_pub = getattr(entry, "published", "") or getattr(entry, "updated", "")
+        published = format_published_time(raw_pub)
         source_label = f"{source['name']} ({publisher})" if publisher else source["name"]
         items.append({
             "region": source["region"],
@@ -109,14 +156,14 @@ def fetch_rss(source: dict, source_type: str = "official") -> tuple[list[dict], 
             "title": clean_title,
             "summary": summary[:400],
             "url": link,
-            "published": clean_text(getattr(entry, "published", "")),
+            "published": published,
         })
     return items, len(raw_entries)
 
 
 def fetch_html_links(source: dict, keywords: list[str]) -> tuple[list[dict], int]:
     items = []
-    resp = requests.get(source["url"], headers=HEADERS, timeout=20)
+    resp = requests.get(source["url"], headers=HEADERS, timeout=30)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
     anchors = soup.find_all("a", href=True)
@@ -147,7 +194,7 @@ def fetch_html_links(source: dict, keywords: list[str]) -> tuple[list[dict], int
                 "title": title[:200],
                 "summary": "",
                 "url": norm_url,
-                "published": "",
+                "published": extract_nearby_date(a),
             })
         if len(items) >= 5:
             break
@@ -156,7 +203,7 @@ def fetch_html_links(source: dict, keywords: list[str]) -> tuple[list[dict], int
 
 def fetch_who_don(source: dict) -> tuple[list[dict], int]:
     items = []
-    resp = requests.get(source["url"], headers=HEADERS, timeout=20)
+    resp = requests.get(source["url"], headers=HEADERS, timeout=30)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
     anchors = soup.find_all("a", href=True)
@@ -184,7 +231,7 @@ def fetch_who_don(source: dict) -> tuple[list[dict], int]:
             "title": title[:200],
             "summary": "",
             "url": norm_url,
-            "published": "",
+            "published": extract_nearby_date(a),
         })
         if len(items) >= 5:
             break
@@ -193,7 +240,7 @@ def fetch_who_don(source: dict) -> tuple[list[dict], int]:
 
 def fetch_kdca_list(source: dict) -> tuple[list[dict], int]:
     items = []
-    resp = requests.get(source["url"], headers=HEADERS, timeout=20)
+    resp = requests.get(source["url"], headers=HEADERS, timeout=30)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
     anchors = soup.select("table a, .board-list a, a[href*='artclView.do']")
@@ -221,7 +268,7 @@ def fetch_kdca_list(source: dict) -> tuple[list[dict], int]:
             "title": title[:200],
             "summary": "",
             "url": norm_url,
-            "published": "",
+            "published": extract_nearby_date(a),
         })
         if len(items) >= 5:
             break
@@ -291,6 +338,8 @@ def main():
                 grouped[fp]["sources"].append(item["source_name"])
             if item["source_type"] == "official":
                 grouped[fp]["source_type"] = "official"
+            if not grouped[fp].get("published") and item.get("published"):
+                grouped[fp]["published"] = item["published"]
 
     print("[DEBUG] 去重後地區分布:", dict(Counter(x["region"] for x in grouped.values())))
 
