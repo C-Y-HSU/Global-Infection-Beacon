@@ -33,22 +33,64 @@ def analyze_item(client: genai.Client, item: dict) -> dict:
   "blue_team": "替代解釋或降噪說明（如季節性背景值、例行週報、舊聞、翻譯誤差、單一來源），50-100字。"
 }}
 """
-    last_err = None
     for attempt in range(2):
         try:
-            resp = client.models.generate_content(
-                model=MODEL_NAME,
-                contents=prompt,
-            )
+            resp = client.models.generate_content(model=MODEL_NAME, contents=prompt)
             text = (resp.text or "").strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
             return json.loads(text)
         except Exception as e:
-            last_err = e
             if "429" in str(e) and attempt == 0:
                 print("觸發 429 限速，等待 60 秒後重試...")
                 time.sleep(60)
                 continue
-            raise last_err
+            raise
+
+
+def summarize_taiwan_light(client: genai.Client, items: list[dict]) -> dict:
+    """用 1 次呼叫對台灣本島與國際外溢風險做紅/黃/橘/綠燈總評估"""
+    compact = [
+        {
+            "type": x.get("source_type"),
+            "region": x.get("region"),
+            "title": x.get("title"),
+            "red": x.get("red_team", "")[:80],
+            "blue": x.get("blue_team", "")[:80],
+        }
+        for x in items[:20]
+    ]
+    prompt = f"""你是感染管制與流行病學總評估幕僚。請根據以下今日情報清單，嚴格只輸出 JSON（不要 markdown）：
+
+燈號定義（形容台灣本島疫情狀況）：
+- green（綠燈）：完整追蹤與充分檢測支持疫情受控。
+- yellow（黃燈）：感染源不明、檢測分母缺失、追蹤未完成，或待驗證異常訊號。
+- orange（橘燈）：確認跨境輸入、非動物暴露次級群聚，或可信證據支持病例異常增加。
+- red（紅燈）：可信的持續性社區傳播、多代人傳人或跨國本土傳播證據。
+
+情報清單：
+{json.dumps(compact, ensure_ascii=False)}
+
+請輸出：
+{{
+  "color": "green|yellow|orange|red",
+  "headline": "一句話總結台灣本島燈號理由（繁體中文）",
+  "spillover_risk": "國際疫情影響台灣的可能性與危害程度簡評（含低/中/高分級與理由）",
+  "facility_action": "對住宿型長照機構的 1-2 句感管提醒"
+}}
+"""
+    try:
+        resp = client.models.generate_content(model=MODEL_NAME, contents=prompt)
+        text = (resp.text or "").strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
+        parsed = json.loads(text)
+        if parsed.get("color") not in ("green", "yellow", "orange", "red"):
+            parsed["color"] = "yellow"
+        return parsed
+    except Exception as e:
+        return {
+            "color": "yellow",
+            "headline": f"總燈號評估暫時無法產生（{e}），預設為待驗證黃燈。",
+            "spillover_risk": "請依最新 WHO DONs 與 TW CDC 公告人工判定。",
+            "facility_action": "維持住民症狀日誌、發燒/呼吸道群聚警戒與探視分流。",
+        }
 
 
 def main():
@@ -58,7 +100,7 @@ def main():
 
     raw_path = Path("data/raw_candidates.json")
     if not raw_path.exists():
-        raise FileNotFoundError("找不到 data/raw_candidates.json，請先執行 fetch_and_dedup.py")
+        raise FileNotFoundError("找不到 data/raw_candidates.json")
 
     raw_data = json.loads(raw_path.read_text(encoding="utf-8"))
     latest_path = Path("data/radar_latest.json")
@@ -88,7 +130,6 @@ def main():
             output_items.append(reused)
             continue
 
-        # 每次呼叫前先間隔 5 秒，避免超過 Free Tier 15 RPM
         if api_calls > 0:
             time.sleep(5)
         api_calls += 1
@@ -115,14 +156,19 @@ def main():
             "url": cand["url"],
         })
 
+    if api_calls > 0:
+        time.sleep(5)
+    overall = summarize_taiwan_light(client, output_items)
+
     result = {
         "updated_at": datetime.now(TST).strftime("%Y-%m-%d %H:%M TST"),
         "rules_banner": RULES_BANNER,
+        "overall_assessment": overall,
         "fetch_errors": raw_data.get("errors", []),
         "items": output_items,
     }
     latest_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"完成紅藍對抗：共 {len(output_items)} 筆（本次呼叫 AI {api_calls} 次）")
+    print(f"完成紅藍對抗：共 {len(output_items)} 筆（本次呼叫 AI {api_calls + 1} 次，燈號：{overall.get('color')}）")
 
 
 if __name__ == "__main__":
