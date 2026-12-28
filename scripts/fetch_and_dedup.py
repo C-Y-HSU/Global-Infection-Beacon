@@ -28,7 +28,6 @@ def clean_text(text: str) -> str:
 
 
 def strip_news_publisher(title: str) -> tuple[str, str]:
-    """把 Google News 標題尾巴的 ' - 媒體名' 拆開"""
     parts = title.rsplit(" - ", 1)
     if len(parts) == 2 and len(parts[1]) <= 30:
         return parts[0].strip(), parts[1].strip()
@@ -66,7 +65,6 @@ def fetch_rss(source: dict, keywords: list[str], source_type: str = "official") 
         if not raw_title or is_noisy_link(link, raw_title):
             continue
 
-        # 新聞已由 Google News 關鍵字篩選，不再重複擋掉外語標題
         if source_type != "news" and not matches_keywords(f"{raw_title} {summary}", keywords):
             continue
 
@@ -125,6 +123,78 @@ def fetch_html_links(source: dict, keywords: list[str]) -> list[dict]:
     return items
 
 
+def fetch_who_don(source: dict) -> list[dict]:
+    items = []
+    resp = requests.get(source["url"], headers=HEADERS, timeout=20)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+    seen = set()
+
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        if "/emergencies/disease-outbreak-news/item/" not in href:
+            continue
+        if href.startswith("/"):
+            href = "https://www.who.int" + href
+        norm_url = normalize_url(href)
+        if norm_url in seen:
+            continue
+        title = clean_text(a.get_text())
+        if len(title) < 8:
+            continue
+        seen.add(norm_url)
+        items.append({
+            "region": source["region"],
+            "source_name": source["name"],
+            "source_type": "official",
+            "lang": "en",
+            "cadence": source.get("cadence", "daily"),
+            "title": title[:200],
+            "summary": "",
+            "url": norm_url,
+            "published": "",
+        })
+        if len(items) >= 5:
+            break
+    return items
+
+
+def fetch_kdca_list(source: dict) -> list[dict]:
+    items = []
+    resp = requests.get(source["url"], headers=HEADERS, timeout=20)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+    seen = set()
+
+    for a in soup.select("table a, .board-list a, a[href*='artclView.do']"):
+        title = clean_text(a.get_text())
+        href = a.get("href", "").strip()
+        if len(title) < 8 or not href:
+            continue
+        if href.startswith("/"):
+            href = "https://www.kdca.go.kr" + href
+        elif not href.startswith("http"):
+            continue
+        norm_url = normalize_url(href)
+        if norm_url in seen:
+            continue
+        seen.add(norm_url)
+        items.append({
+            "region": source["region"],
+            "source_name": source["name"],
+            "source_type": "official",
+            "lang": "en",
+            "cadence": source.get("cadence", "weekly"),
+            "title": title[:200],
+            "summary": "",
+            "url": norm_url,
+            "published": "",
+        })
+        if len(items) >= 5:
+            break
+    return items
+
+
 def main():
     config = json.loads(Path("sources.json").read_text(encoding="utf-8"))
     keywords = config.get("keywords", [])
@@ -133,8 +203,13 @@ def main():
 
     for src in config.get("sources", []):
         try:
-            if src.get("type") == "rss":
+            stype = src.get("type")
+            if stype == "rss":
                 raw_items.extend(fetch_rss(src, keywords, source_type="official"))
+            elif stype == "who_don":
+                raw_items.extend(fetch_who_don(src))
+            elif stype == "kdca_list":
+                raw_items.extend(fetch_kdca_list(src))
             else:
                 raw_items.extend(fetch_html_links(src, keywords))
         except Exception as e:
