@@ -13,10 +13,10 @@
     },
     {
       "region": "GLOBAL",
-      "name": "WHO DONs",
+      "name": "WHO DONs（最新通報）",
       "url": "https://www.who.int/emergencies/disease-outbreak-news",
-      "type": "html",
-      "cadence": "irregular"
+      "type": "who_don",
+      "cadence": "daily"
     },
     {
       "region": "JP",
@@ -27,9 +27,16 @@
     },
     {
       "region": "KR",
-      "name": "KDCA",
-      "url": "https://www.kdca.go.kr/eng/index.do",
-      "type": "html",
+      "name": "KDCA 傳染病統計",
+      "url": "https://www.kdca.go.kr/eng/4292/subview.do",
+      "type": "kdca_list",
+      "cadence": "weekly"
+    },
+    {
+      "region": "KR",
+      "name": "KDCA 流感週報",
+      "url": "https://www.kdca.go.kr/eng/4293/subview.do",
+      "type": "kdca_list",
       "cadence": "weekly"
     },
     {
