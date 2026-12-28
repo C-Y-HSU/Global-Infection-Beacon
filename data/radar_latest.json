@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-12-28 08:00 TST",
+  "rules_banner": "同一個來源轉載一百次，只算一項證據。沒查到的消息，不等於沒發生。官方零新增，也不等於零感染。",
+  "items": [
+    {
+      "id": "demo-001",
+      "region": "JP",
+      "title": "範例：呼吸道群聚監測提醒",
+      "independent_sources": 1,
+      "cadence": "weekly",
+      "is_new_evidence": true,
+      "red_team": "可能存在輕症未採檢或通報延遲，需留意機構探視與跨區移動。",
+      "blue_team": "目前仍屬冬季常見呼吸道背景值，且同篇報導被多家媒體轉載。",
+      "url": "https://id-info.jihs.go.jp/en/index.html"
+    }
+  ]
+}
