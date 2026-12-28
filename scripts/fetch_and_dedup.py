@@ -1,6 +1,7 @@
 import hashlib
 import json
 import re
+from collections import Counter
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urlparse, urlunparse
@@ -81,12 +82,13 @@ def is_epi_relevant(title: str, summary: str, source_type: str, lang: str = "aut
     return any(term in text for term in EPI_SIGNAL_TERMS)
 
 
-def fetch_rss(source: dict, source_type: str = "official") -> list[dict]:
+def fetch_rss(source: dict, source_type: str = "official") -> tuple[list[dict], int]:
     items = []
     feed = feedparser.parse(source["url"])
     limit = 6 if source_type == "news" else 20
+    raw_entries = feed.entries[:limit]
     lang = source.get("lang", "auto")
-    for entry in feed.entries[:limit]:
+    for entry in raw_entries:
         raw_title = clean_text(getattr(entry, "title", ""))
         summary = clean_text(BeautifulSoup(getattr(entry, "summary", ""), "html.parser").get_text())
         link = normalize_url(getattr(entry, "link", source["url"]))
@@ -109,17 +111,18 @@ def fetch_rss(source: dict, source_type: str = "official") -> list[dict]:
             "url": link,
             "published": clean_text(getattr(entry, "published", "")),
         })
-    return items
+    return items, len(raw_entries)
 
 
-def fetch_html_links(source: dict, keywords: list[str]) -> list[dict]:
+def fetch_html_links(source: dict, keywords: list[str]) -> tuple[list[dict], int]:
     items = []
     resp = requests.get(source["url"], headers=HEADERS, timeout=20)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
+    anchors = soup.find_all("a", href=True)
     seen_local = set()
 
-    for a in soup.find_all("a", href=True):
+    for a in anchors:
         title = clean_text(a.get_text())
         href = a["href"].strip()
         if len(title) < 8:
@@ -148,17 +151,18 @@ def fetch_html_links(source: dict, keywords: list[str]) -> list[dict]:
             })
         if len(items) >= 5:
             break
-    return items
+    return items, len(anchors)
 
 
-def fetch_who_don(source: dict) -> list[dict]:
+def fetch_who_don(source: dict) -> tuple[list[dict], int]:
     items = []
     resp = requests.get(source["url"], headers=HEADERS, timeout=20)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
+    anchors = soup.find_all("a", href=True)
     seen = set()
 
-    for a in soup.find_all("a", href=True):
+    for a in anchors:
         href = a["href"].strip()
         if "/emergencies/disease-outbreak-news/item/" not in href:
             continue
@@ -184,17 +188,18 @@ def fetch_who_don(source: dict) -> list[dict]:
         })
         if len(items) >= 5:
             break
-    return items
+    return items, len(anchors)
 
 
-def fetch_kdca_list(source: dict) -> list[dict]:
+def fetch_kdca_list(source: dict) -> tuple[list[dict], int]:
     items = []
     resp = requests.get(source["url"], headers=HEADERS, timeout=20)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
+    anchors = soup.select("table a, .board-list a, a[href*='artclView.do']")
     seen = set()
 
-    for a in soup.select("table a, .board-list a, a[href*='artclView.do']"):
+    for a in anchors:
         title = clean_text(a.get_text())
         href = a.get("href", "").strip()
         if len(title) < 8 or not href:
@@ -220,7 +225,7 @@ def fetch_kdca_list(source: dict) -> list[dict]:
         })
         if len(items) >= 5:
             break
-    return items
+    return items, len(anchors)
 
 
 def main():
@@ -230,28 +235,40 @@ def main():
     errors = []
 
     for src in config.get("sources", []):
+        before_len = len(raw_items)
         try:
             stype = src.get("type")
             if stype == "rss":
-                got = fetch_rss(src, source_type="official")
+                got, seen_cnt = fetch_rss(src, source_type="official")
             elif stype == "who_don":
-                got = fetch_who_don(src)
+                got, seen_cnt = fetch_who_don(src)
             elif stype == "kdca_list":
-                got = fetch_kdca_list(src)
+                got, seen_cnt = fetch_kdca_list(src)
             else:
-                got = fetch_html_links(src, keywords)
-            print(f"[官方] {src['region']} {src['name']} -> {len(got)} 筆")
+                got, seen_cnt = fetch_html_links(src, keywords)
             raw_items.extend(got)
+            print(
+                f"[官方] {src['region']} {src['name']} | 掃描={seen_cnt} 保留={len(got)} "
+                f"| raw_items={before_len}->{len(raw_items)}"
+            )
         except Exception as e:
             errors.append(f"[官方] {src['region']} {src['name']}: {e}")
+            print(f"[官方-ERR] {src['region']} {src['name']}: {e}")
 
     for src in config.get("news_sources", []):
+        before_len = len(raw_items)
         try:
-            got = fetch_rss(src, source_type="news")
-            print(f"[新聞] {src['region']} {src['name']} -> {len(got)} 筆")
+            got, seen_cnt = fetch_rss(src, source_type="news")
             raw_items.extend(got)
+            print(
+                f"[新聞] {src['region']} {src['name']} | 掃描={seen_cnt} 保留={len(got)} "
+                f"| raw_items={before_len}->{len(raw_items)}"
+            )
         except Exception as e:
             errors.append(f"[新聞] {src['region']} {src['name']}: {e}")
+            print(f"[新聞-ERR] {src['region']} {src['name']}: {e}")
+
+    print("[DEBUG] raw_items 地區分布:", dict(Counter(x["region"] for x in raw_items)))
 
     grouped = {}
     for item in raw_items:
@@ -275,6 +292,8 @@ def main():
             if item["source_type"] == "official":
                 grouped[fp]["source_type"] = "official"
 
+    print("[DEBUG] 去重後地區分布:", dict(Counter(x["region"] for x in grouped.values())))
+
     official_list = []
     news_list = []
     for g in grouped.values():
@@ -285,6 +304,7 @@ def main():
             news_list.append(g)
 
     candidates = official_list + news_list[:12]
+    print("[DEBUG] 最終候選地區分布:", dict(Counter(x["region"] for x in candidates)))
 
     out = {
         "fetched_at": datetime.now(TST).strftime("%Y-%m-%d %H:%M TST"),
