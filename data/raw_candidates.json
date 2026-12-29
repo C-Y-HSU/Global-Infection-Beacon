@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-29 14:13 TST",
+  "fetched_at": "2026-12-30 03:48 TST",
   "errors": [],
-  "official_count": 14,
+  "official_count": 13,
   "news_count": 12,
-  "count": 26,
+  "count": 25,
   "candidates": [
     {
       "id": "3dd751bdd039",
@@ -75,21 +75,6 @@
       "lang": "auto",
       "cadence": "daily",
       "published": "2026-12-19 11:00 TST",
-      "sources": [
-        "台灣 CDC 新聞稿 RSS"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "0bb6d26d5c58",
-      "region": "TW",
-      "title": "國內出現首例本土茲卡病毒感染症確定病例 請民眾落實孳生源清除 避免前往疫情風險區 如出現疑似症狀儘速就醫",
-      "summary": "疾病管制署(下稱疾管署)今(2026)年12月17日公布國內首例本土茲卡病毒感染症確定病例，為臺中市本國籍60多歲男性，於12月11日出現全身痠痛、發燒、咳嗽、喉嚨痛等症狀，至診所就醫，惟症狀未改善，且疼痛加劇，至醫院就診，就醫後經醫院通報登革熱等傳染病採檢送驗，續經疾管署實驗室檢驗確診茲卡病毒感染症。個案目前住院治療中，同住者及密切接觸者均無症狀。 疾管署指出，個案潛伏期無國外旅遊史，主要活動地點為臺中市居住地及太平區咬人狗坑步道，研判為本土病例，感染源待進一步釐清。衛生單位已針對個案居住地及主要活動地周邊環境展開病媒蚊監測、孳生源清除、化學防治、接觸者健康監測及衛教等工作；並於咬人狗坑步道(疫情風險區)各入口設立為期1個月告示牌[至明(2027)年1月17日]，提醒民眾非必要避免前往該區域活動。中央已由疾管署成立機動防疫隊執行病媒蚊孳生源查核、督導化學防治、成效評估及風險點複查；疾管署",
-      "url": "https://www.cdc.gov.tw/Bulletin/Detail/HOlgj8OO50A99G3pEYXDJQ",
-      "source_type": "official",
-      "lang": "auto",
-      "cadence": "daily",
-      "published": "2026-12-17 14:00 TST",
       "sources": [
         "台灣 CDC 新聞稿 RSS"
       ],
@@ -291,17 +276,77 @@
       "independent_sources": 1
     },
     {
-      "id": "a123e7bdfcb3",
-      "region": "GLOBAL",
-      "title": "Yellow fever - WHO African Region - World Health Organization (WHO)",
-      "summary": "Yellow fever - WHO African Region World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VVzh4aTJfbmpWYl9VYjhiUTFoTTdKN3VteWFZY3VLZkZuNE1uNURHWEc2bkVDUWxsTXI0b0hUeHppTUJabkZ5UmJ5MzZCRDM3RWZia25hWGQwM2ZCalJrczlSV1pERHl4T0h5ZzI0Zm95S2R4SEpZSnRB",
+      "id": "b3ba04906828",
+      "region": "TW",
+      "title": "高雄本土登革熱今+0 國民市場攤商健康監測二次採檢52人檢驗均陰性社區緊急防治查獲15戶陽性戶多為常見孳生源籲請民眾防疫不鬆懈落實巡倒清刷",
+      "summary": "高雄本土登革熱今+0 國民市場攤商健康監測二次採檢52人檢驗均陰性社區緊急防治查獲15戶陽性戶多為常見孳生源籲請民眾防疫不鬆懈落實巡倒清刷 高雄市政府衛生局",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOanFDYVY2dXEyVnFZQ2NLaUFxZ0x4Y0pIVlhVV280TmpHeE54WGk3YkotSmNQR1FGdnNNWGtxM1NQOGctV2RSR1NhTU5EMmdRUkZ4azRDS1hSWF9jSGwwSnUxemVYYWlmNjc1ZVd4ZkxvTjZFWmxQbi1ZUzl6WFV3WkdfSHlmNmw1dk5BYk91VTFQeEFQX0xlaWpoVGQ2UFdqNGgzNg",
       "source_type": "news",
-      "lang": "en",
-      "cadence": "daily",
-      "published": "2026-12-18 16:00 TST",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-29 23:11 TST",
       "sources": [
-        "WHO DONs（透過 RSS 備援）"
+        "Google News TW（疫情/群聚） (高雄市政府衛生局)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "db31adae84c3",
+      "region": "TW",
+      "title": "高雄登革熱噴藥 驚見獨居男已成白骨",
+      "summary": "高雄登革熱噴藥 驚見獨居男已成白骨 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaHdBMTdlVUV4TXNheXg4d0ZnaGZJVm9ObThrTGJic0xnR2JhV0JPOEIxMjFFUWhsd1FoSlRuSlJDeG1oMjcyZHMtWWhsaGV6WktpZFNYakhTY3lzUWpYQ3dDakgyWUFF0gFuQVVfeXFMUHdaZW8tV0NlUWtmdnR5WVN2ajNRdnRUX2RkUXVVTm91TFdPdW4tWEl2QnRJWXBvcUJCZzF0bHJyWTdUMHMwUDM4bkNWeUk0OVBwZTkwUENwVVZBU09xUmtEeXRCd2diTko2c3JjNGc",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-29 19:26 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (自由時報)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "583a45913886",
+      "region": "TW",
+      "title": "【北部男「半年沒性愛」染變種M痘 共用寢具、抱睡也有風險】 感染來源待釐清 （#嘴邊肉）",
+      "summary": "【北部男「半年沒性愛」染變種M痘 共用寢具、抱睡也有風險】 感染來源待釐清 （#嘴邊肉） Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPSEljcGl3eG5GNHBHOVFrV00xSThOQjVFREFtMllnc25QN04xVUVDTDQtcXNEVXhQSnlTTnBvQmIwWGVnMlp4VWFKYVdiV0dkQmJBUlI2ajRwX2M2YVFJeHM5MkFYTjE1bVVBSmI2WjVhYWNNeXU0cHlCRkFKSjFPbmNIR3VSblpuY2JnQkhhd3ZVM0FoRlhCcW5rcUFIRURINlNmTVM3Vzk2M1VzYmFKWG5kdHU3cHRJU3czZHJLRlBOeFdPUEtOTFU4bmtya3NyQlcxcmpadVpielFRZkZZaUZQcHJidVpNbUJKbFZTZUhCSXpxb092aWRIRHl5OHFPVlZzU0RnTUVNZUFQNWRmUkpZbmtUeVdMVXlDVnhfWTBUU3FzbkEyZU9GVzJ4UXFzdmJVSS1pUExHaVBOUFRZSVRDeHlNcEtNM0w3bXluSzNHOEF0U0IxbVltV0p2WGRpOEt5TERBbU1Hb280U1VIVkVDNGU3dVc2VVU4UkJuR0lHNlhGcVFZNVVjNUZPdlpUNXhhRWU5cDZNMlU3X2EyUXFfMGhMcWx2U256ZVh3QmxtS2JFNW85dWJwa0RTcHlDQTZidnlOdzVmMzZaVXdZRWtONENBb2h4Y2E0YjFhWmtBTHltTC00ZmFJUUktQQ",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-29 23:33 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (Facebook)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "e930765cb778",
+      "region": "TW",
+      "title": "他半年無性接觸竟染M痘！確診數創3年新高 逾6成本土個案集中「這3都」",
+      "summary": "他半年無性接觸竟染M痘！確診數創3年新高 逾6成本土個案集中「這3都」 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KWUNySERFMWRKcVdSY3pmOUpJQ2I2WUkyclYwUDJET09UTnFJZXZDX296WE9QMmlQTHNiZlBfeXVrSWNOdWZreGlUR2s",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-29 15:34 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (三立新聞)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "f0d436443973",
+      "region": "TW",
+      "title": "今年99例M痘確診創3年新高！Ib型成主流、好發於「這年齡層」",
+      "summary": "今年99例M痘確診創3年新高！Ib型成主流、好發於「這年齡層」 台視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hX0JsMThSQ1JlNDFCSFozeUhQS3d6dFFNRmhSUkxqeHVSRmdRX01TN2VaWWRZR1lDcE1BUDBaU2k0dXoya2RlYjJKbnhGWFliRUd0cDNRVQ",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-29 17:49 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (台視新聞網)"
       ],
       "independent_sources": 1
     },
@@ -321,79 +366,20 @@
       "independent_sources": 1
     },
     {
-      "id": "6da6970e262d",
-      "region": "TW",
-      "title": "高雄登革熱噴藥遭質疑沒公告！愛犬公園散步慘急診 市府還原過程",
-      "summary": "高雄登革熱噴藥遭質疑沒公告！愛犬公園散步慘急診 市府還原過程 ETtoday新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKWWc3M0wxYkp6S19sMjJhRUZCVnpuZEU5RG9hSVhaUk5GQV9HXzhBdVRNc2ppeFNVT08ySDRUbmJIcU50YmFfdWM2NTZYTnVab0lwOHFlbmtPRU5WR1E",
+      "id": "eb70b174f6f4",
+      "region": "JP",
+      "title": "配達寿司でノロウイルス集団食中毒 14人が症状訴える 仙台・国分町の飲食店",
+      "summary": "配達寿司でノロウイルス集団食中毒 14人が症状訴える 仙台・国分町の飲食店 khb東日本放送",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JbncxbW1PTFlnX2RsTWVsYk1qeWNPMF9PSllpRFdTMmdwcXFhUVBKdWMzZUVBZ2I3NVFzaGJtWUhaSFcxdlR6MmY2RUZ4azQ",
       "source_type": "news",
-      "lang": "zh-TW",
+      "lang": "ja",
       "cadence": "realtime",
-      "published": "2026-12-29 13:51 TST",
+      "published": "2026-12-29 16:55 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (ETtoday新聞雲)"
+        "Google News JP（集団感染/院内感染） (khb東日本放送)",
+        "Google News JP（集団感染/院内感染） (au Webポータル)"
       ],
-      "independent_sources": 1
-    },
-    {
-      "id": "4211b06547a0",
-      "region": "TW",
-      "title": "中國有感染源不明的MERS疫情，媒體報導過度渲染為「不明病毒疫情」",
-      "summary": "中國有感染源不明的MERS疫情，媒體報導過度渲染為「不明病毒疫情」 台灣事實查核中心",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGRWN3E1WF9SbEJKRkV5aDBwNFZjZk1SMFVER01QUDVkWWhNb25RV3JDTTluX3RQWXA2TDJlNUdPQVZMTTZOMjFRMDVqTTZhMHdSd0FKaTFhQzJqM1Y1Y3V6TXVDcUE0Xy01ZEVHZEx2OXJFVGswb3dOWVFSZHU5TE03N00yOEhGdFVIYWFhbTlEOXhpRF9ubHY5TEJVN2s",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-28 18:21 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (台灣事實查核中心)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "80eea5842a26",
-      "region": "TW",
-      "title": "俄羅斯爆疫情 單週病例破110萬 564所學校停課",
-      "summary": "俄羅斯爆疫情 單週病例破110萬 564所學校停課 新唐人電視台",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Majg2R0ZCZEg0cXl3OUhfQUJEeVVfTzktOGRQUWw0ZHd4ZzdHSjZ1d20zWkM2SkhiRE5LWjlzWU9ibEMwM2VNZXFGR0ZQNjk4OUtabER0OFFCbEpyd3FNM9IBZkFVX3lxTE9Hby1EV3FBX25HbGpUMU1ZUDdkV0pQa1NmZS1qenU3dXByTE1FQkdOTm1pUDJxWHJVaEkxcVRWOWxMRkFRVG9oZ1JSTmgtLWhIOWhpNVRIUlNTUkw1U2RsWTNWcTlhUQ",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-29 13:42 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (新唐人電視台)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "fbf2076df867",
-      "region": "TW",
-      "title": "登革熱噴藥竟沒公告！中央公園毛孩疑中毒惹議衛生局搬新措施止血| 政治焦點",
-      "summary": "登革熱噴藥竟沒公告！中央公園毛孩疑中毒惹議衛生局搬新措施止血| 政治焦點 太報 TaiSounds",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wc2JFdVdLTUsya1hGZEpEYjVvOHFhUVQ2MU5lejRGQ0JnbjdSWFQ3MWlnM3g5a0RKZklwNUNWbjZxdGJMVHBWWDlmOFF4d3BSRlFXc1F4elllMmlf",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-29 12:50 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (太報 TaiSounds)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "a37b0192d88e",
-      "region": "TW",
-      "title": "中央公園登革熱噴藥沒公告 毛小孩拉血送急診",
-      "summary": "中央公園登革熱噴藥沒公告 毛小孩拉血送急診 鏡新聞",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0NExuNnFmX2ppeU9wSEFDNjVwU1gxQjlwdFFJZ2Q4VEhjOFVwSlA1M2hlRTJtekU5M0kzdVhRMWpYaUJwb2w5aGFiUU5IMldSMFBwRGNVQ1o",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-29 13:21 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (鏡新聞)"
-      ],
-      "independent_sources": 1
+      "independent_sources": 2
     }
   ]
 }
