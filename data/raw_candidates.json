@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-29 06:14 TST",
+  "fetched_at": "2026-12-29 14:13 TST",
   "errors": [],
-  "official_count": 15,
+  "official_count": 14,
   "news_count": 12,
-  "count": 27,
+  "count": 26,
   "candidates": [
     {
       "id": "3dd751bdd039",
@@ -90,21 +90,6 @@
       "lang": "auto",
       "cadence": "daily",
       "published": "2026-12-17 14:00 TST",
-      "sources": [
-        "台灣 CDC 新聞稿 RSS"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "78fd77b98117",
-      "region": "TW",
-      "title": "國內新增1例境外移入屈公病個案 籲請民眾自流行地區返國後 如出現疑似症狀請儘速就醫並告知旅遊史",
-      "summary": "疾病管制署(下稱疾管署)今(2026)年12月15日公布國內新增1例屈公病境外移入病例，為居住北部地區30多歲外國籍女性，今年11月下旬曾至菲律賓，11月30日入境後出現發燒、頭痛、紅疹、肌肉痛等症狀，當日就醫並通報採檢送驗後確診，研判為菲律賓境外移入個案。衛生單位已完成個案居住地及活動地病媒蚊密度調查及化學防治等防治工作，並加強社區健康監測。 疾管署監測資料顯示，今年截至12月14日累計15例屈公病確定病例，均為境外移入，感染國家分別為印尼及菲律賓(各7例)及馬來西亞(1例)；今年境外移入病例數低於2024-2025年同期。 疾管署統計，今年截至10月底全球累計報告逾28萬例病例及116例死亡，近期新增病例數呈下降趨勢。疫情以美洲最為嚴峻，其中以巴西13萬5,878例病例最多；亞洲方面，鄰近的菲律賓今年累計病例數(1,533例)較去年同期增加近9成，中國則持續有病例發生，惟疫情規模低於去",
-      "url": "https://www.cdc.gov.tw/Bulletin/Detail/qrSSmuiqCb73d_qxysSfBw",
-      "source_type": "official",
-      "lang": "auto",
-      "cadence": "daily",
-      "published": "2026-12-15 14:00 TST",
       "sources": [
         "台灣 CDC 新聞稿 RSS"
       ],
@@ -291,6 +276,21 @@
       "independent_sources": 1
     },
     {
+      "id": "75c05ebb0904",
+      "region": "GLOBAL",
+      "title": "Item - World Health Organization (WHO)",
+      "summary": "Item World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MbVJET3pnWnRhSko0N0FNdEZnUUdkbUd4NzhSUEV6SUlXVnVLTy1Jc2d2X0VEWlczeHpVV0VENHFxVlozbDJ0SFNpZGg5cmx1ZUtZWlJsbFd1YWxHSUxjQUhCTUs1UHRTbFE",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "2021-03-16 14:28 TST",
+      "sources": [
+        "WHO DONs（透過 RSS 備援）"
+      ],
+      "independent_sources": 1
+    },
+    {
       "id": "a123e7bdfcb3",
       "region": "GLOBAL",
       "title": "Yellow fever - WHO African Region - World Health Organization (WHO)",
@@ -306,17 +306,32 @@
       "independent_sources": 1
     },
     {
-      "id": "75c05ebb0904",
-      "region": "GLOBAL",
-      "title": "Item - World Health Organization (WHO)",
-      "summary": "Item World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MbVJET3pnWnRhSko0N0FNdEZnUUdkbUd4NzhSUEV6SUlXVnVLTy1Jc2d2X0VEWlczeHpVV0VENHFxVlozbDJ0SFNpZGg5cmx1ZUtZWlJsbFd1YWxHSUxjQUhCTUs1UHRTbFE",
+      "id": "fb16b63e3d49",
+      "region": "TW",
+      "title": "金縣一名兒童新增確診麻疹病例，與先前發表的病例有關。",
+      "summary": "金縣一名兒童新增確診麻疹病例，與先前發表的病例有關。 Public Health Insider",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaXNGWGpsOGl6aGtPcTZjVmJCZVJnbm9iOURQNWRlWkZKMktxbTQ1dElNX1c4TGZYTF9KVU1tc2V2RzhFN1VCaXM4cy1PbEpLZHpyWGZDTXA4MVpMUDl3Z1VEWXg1V0QxZEVOMU96WHIwQmhQUmg0VXFTSk82WFc0dFRRZ1RldHAzSFMxY2RZbzBlX0k2UUQzSG9BMWQ0bTlDN2ZMQ1pLLUl1LXRPbE9rcm1xTUlINFhxODFTT3FENXZfRlpnLTUwOUVFU0VhUdIB0wFBVV95cUxQUnp4TVM0QlNDeDBBWFlXYU1RbFVENF9PVHZuZnp4eUYwb2pXbFRBdmkzSEh0aUFXajJMNG5lS05Tb196SHdzYWI1RnJMUl9xcmgyUXFodTFiNlVlMVBsbnRadGk3eDZ4Uk93cTUtMFVsbkhHRGNXSnhYYkpMaEpsTmZUR1BlRGVPUV9DbWM5eGQ2M0VNQ1ktdzlTb2RLQ1BVQjBPdjU4V2Y0VFpsd0FGVVdURzhCa3VYQ2NubURfWFRDNUNhMmVyc2NpQWQtbVBIOG84",
       "source_type": "news",
-      "lang": "en",
-      "cadence": "daily",
-      "published": "2021-03-16 14:28 TST",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-29 11:19 TST",
       "sources": [
-        "WHO DONs（透過 RSS 備援）"
+        "Google News TW（疫情/群聚） (Public Health Insider)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "6da6970e262d",
+      "region": "TW",
+      "title": "高雄登革熱噴藥遭質疑沒公告！愛犬公園散步慘急診 市府還原過程",
+      "summary": "高雄登革熱噴藥遭質疑沒公告！愛犬公園散步慘急診 市府還原過程 ETtoday新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKWWc3M0wxYkp6S19sMjJhRUZCVnpuZEU5RG9hSVhaUk5GQV9HXzhBdVRNc2ppeFNVT08ySDRUbmJIcU50YmFfdWM2NTZYTnVab0lwOHFlbmtPRU5WR1E",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-29 13:51 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (ETtoday新聞雲)"
       ],
       "independent_sources": 1
     },
@@ -336,77 +351,47 @@
       "independent_sources": 1
     },
     {
-      "id": "a6484a29ea69",
+      "id": "80eea5842a26",
       "region": "TW",
-      "title": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3",
-      "summary": "高雄本土登革熱今＋0 苓雅區3採檢站延長開設至1/3 今傳媒 JNEWS",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSXzVqZ0Z2Tzh6UURoejlqUFNNaDVRaFJibFVLcFR2RUNiUVdnQTBCODE0bjR0Q1V4UUpLOEdqNk1WVk12NUVEamNCX2stVFRkZ0HSAVJBVV95cUxQUl81amdGdk84elFEaHo5alBTTWg1UWhSYmxVS3BUdkVDYlFXZ0EwQjgxNG40dENVeFFKSzhHajZNVlZNdjVFRGpjQl9rLVRUZGdB",
+      "title": "俄羅斯爆疫情 單週病例破110萬 564所學校停課",
+      "summary": "俄羅斯爆疫情 單週病例破110萬 564所學校停課 新唐人電視台",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Majg2R0ZCZEg0cXl3OUhfQUJEeVVfTzktOGRQUWw0ZHd4ZzdHSjZ1d20zWkM2SkhiRE5LWjlzWU9ibEMwM2VNZXFGR0ZQNjk4OUtabER0OFFCbEpyd3FNM9IBZkFVX3lxTE9Hby1EV3FBX25HbGpUMU1ZUDdkV0pQa1NmZS1qenU3dXByTE1FQkdOTm1pUDJxWHJVaEkxcVRWOWxMRkFRVG9oZ1JSTmgtLWhIOWhpNVRIUlNTUkw1U2RsWTNWcTlhUQ",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-27 18:49 TST",
+      "published": "2026-12-29 13:42 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (今傳媒 JNEWS)"
+        "Google News TW（疫情/群聚） (新唐人電視台)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "d68eaa661b8f",
+      "id": "fbf2076df867",
       "region": "TW",
-      "title": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU",
-      "summary": "新冠捲土重來？歐洲跨年前疫情升溫 這國12死、23人進ICU TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85XzVaUXoxUjlGX2ZkMzc5c3pnc0taMEhjRXk2M1g2akV4SW1jX2ZmdFUzQUtxVFF2Y0dsWi1FQ1REV0hCTF9TRjgwc1Ruc0U",
+      "title": "登革熱噴藥竟沒公告！中央公園毛孩疑中毒惹議衛生局搬新措施止血| 政治焦點",
+      "summary": "登革熱噴藥竟沒公告！中央公園毛孩疑中毒惹議衛生局搬新措施止血| 政治焦點 太報 TaiSounds",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wc2JFdVdLTUsya1hGZEpEYjVvOHFhUVQ2MU5lejRGQ0JnbjdSWFQ3MWlnM3g5a0RKZklwNUNWbjZxdGJMVHBWWDlmOFF4d3BSRlFXc1F4elllMmlf",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-28 13:17 TST",
+      "published": "2026-12-29 12:50 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (TVBS新聞)"
+        "Google News TW（疫情/群聚） (太報 TaiSounds)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "fec7b18df092",
+      "id": "a37b0192d88e",
       "region": "TW",
-      "title": "民主剛果伊波拉疫情逾7000死 致死率超過50%",
-      "summary": "民主剛果伊波拉疫情逾7000死 致死率超過50% 聚財網",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56NmpjeWZUWWtkV2NSNGVja3ktd3ZDUzVfZDdsbEY0R0hZWV9Zdy11NmI1QzVwLUVKMzBDX2xIaDVVRnZhc292RUpMckg",
+      "title": "中央公園登革熱噴藥沒公告 毛小孩拉血送急診",
+      "summary": "中央公園登革熱噴藥沒公告 毛小孩拉血送急診 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0NExuNnFmX2ppeU9wSEFDNjVwU1gxQjlwdFFJZ2Q4VEhjOFVwSlA1M2hlRTJtekU5M0kzdVhRMWpYaUJwb2w5aGFiUU5IMldSMFBwRGNVQ1o",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-29 01:03 TST",
+      "published": "2026-12-29 13:21 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (聚財網)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "c3d27e611190",
-      "region": "TW",
-      "title": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區",
-      "summary": "剛果民主共和國伊波拉疫情累計逾1.4萬例、逾7000人死亡 8省淪疫區 Taiwan News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNzVLcTZRd3hBQWlSODVNYk5lTkxTZTNQLXFtTjBVejc1NVg3XzJkMVFReHdSVlAzaGtxZURnVFFYOTdwYVA2Zy1rUHdWZF9ldmw5VFFLQkw",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-28 10:31 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (Taiwan News)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "2853424698de",
-      "region": "TW",
-      "title": "美國麻疹反彈背后的隱性經濟成本- 股市爆料同學會",
-      "summary": "美國麻疹反彈背后的隱性經濟成本- 股市爆料同學會 CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XOTBTVGhteTgyVzhPcUJpUzgyekNKbnVKSkVDQmtZekIxSnFNdmhONm1IS3kwQXI5T1Q5YUVLS1llcjljcEdCMmt0MnhpMFowMm4xMFpvdi0",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-28 20:29 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (CMoney)"
+        "Google News TW（疫情/群聚） (鏡新聞)"
       ],
       "independent_sources": 1
     }
