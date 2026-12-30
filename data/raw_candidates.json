@@ -1,10 +1,25 @@
 {
-  "fetched_at": "2026-12-30 13:19 TST",
+  "fetched_at": "2026-12-31 07:24 TST",
   "errors": [],
   "official_count": 13,
   "news_count": 12,
   "count": 25,
   "candidates": [
+    {
+      "id": "453207516d52",
+      "region": "TW",
+      "title": "「公費疫苗傳遞愛 共同守護下一代」1月1日起公費輪狀病毒疫苗上路暨感恩寶佳公益慈善基金會捐贈幼兒A型肝炎疫苗邁入第10年",
+      "summary": "疾病管制署（下稱疾管署）今（2026）年12月30日舉辦「公費疫苗傳遞愛 共同守護下一代」記者會，由衛生福利部莊人祥次長、疾管署羅一鈞署長、臺灣兒科醫學會李秉穎常務理事及財團法人寶佳公益慈善基金會（下稱寶佳基金會）賴進祥董事長共同出席，除感謝寶佳基金會長期無償捐贈幼兒A型肝炎疫苗，守護我國兒童健康之貢獻，也提醒家長自明（2027）年起可依時程帶孩子公費接種輪狀病毒疫苗。 衛生福利部莊人祥次長表示，多年來，政府持續完善公費預防接種政策，自明年1月1日起將輪狀病毒疫苗納入公費接種，預計首年約有12.5萬名幼兒受惠，每名幼兒完整接種可節省家長約5,000至6,300元的支出，不僅提升幼兒健康保護力，更能減輕育兒負擔。綜觀我國預防接種政策與日本、韓國及新加坡等亞洲先進國家相比，亦展現亮眼成果，幼兒常規疫苗基礎劑接種率達97%以上、追加劑達94%以上，高於日本且與韓國、新加坡相當；2018年將A型肝",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/VRllnpdH4h6PiJrhdAD7wQ",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "2026-12-30 14:00 TST",
+      "sources": [
+        "台灣 CDC 新聞稿 RSS"
+      ],
+      "independent_sources": 1
+    },
     {
       "id": "3dd751bdd039",
       "region": "TW",
@@ -60,21 +75,6 @@
       "lang": "auto",
       "cadence": "daily",
       "published": "2026-12-21 15:30 TST",
-      "sources": [
-        "台灣 CDC 新聞稿 RSS"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "668f02d7d656",
-      "region": "TW",
-      "title": "中國新疆新增3例MERS確診病例，疾管署提升當地國際旅遊疫情建議至第一級「注意」，籲請民眾及醫療院所提高警覺",
-      "summary": "疾病管制署（下稱疾管署）今(2026)年12月19日表示，依據中國新疆烏魯木齊市疾病預防控制中心今年12月18日公布資料，該市自11月30日起陸續發現3例不明原因肺炎個案，經實驗室檢驗，於12月17日確診為中東呼吸症候群冠狀病毒感染症（MERS）。3例個案為1男2女，年齡介於54至83歲，其中1例死亡、1例已治癒、1例病情好轉。截至目前，當地未發現新增病例，所有密切接觸者健康監測均無異常。考量此次疫情之個案感染來源及流行病學關聯性尚未釐清，疾管署經風險評估，自即日起將中國新疆之MERS國際旅遊疫情建議等級提升至第一級「注意（Watch）」，提醒前往當地之民眾遵守一般預防措施，加強個人防護，以降低感染風險。 疾管署說明，依據世界衛生組織（WHO）今年12月3日公布之監測資料，全球自2012年至今年11月底累計通報2,646例MERS確診病例，其中966例死亡，病例死亡率為36.5%，以沙烏地",
-      "url": "https://www.cdc.gov.tw/Bulletin/Detail/0aoXWw0V8DihGy5YzTwF0w",
-      "source_type": "official",
-      "lang": "auto",
-      "cadence": "daily",
-      "published": "2026-12-19 11:00 TST",
       "sources": [
         "台灣 CDC 新聞稿 RSS"
       ],
@@ -216,21 +216,6 @@
       "independent_sources": 1
     },
     {
-      "id": "75c05ebb0904",
-      "region": "GLOBAL",
-      "title": "Item - World Health Organization (WHO)",
-      "summary": "Item World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MbVJET3pnWnRhSko0N0FNdEZnUUdkbUd4NzhSUEV6SUlXVnVLTy1Jc2d2X0VEWlczeHpVV0VENHFxVlozbDJ0SFNpZGg5cmx1ZUtZWlJsbFd1YWxHSUxjQUhCTUs1UHRTbFE",
-      "source_type": "news",
-      "lang": "en",
-      "cadence": "daily",
-      "published": "2021-03-16 14:28 TST",
-      "sources": [
-        "WHO DONs（透過 RSS 備援）"
-      ],
-      "independent_sources": 1
-    },
-    {
       "id": "14ed76fd131b",
       "region": "GLOBAL",
       "title": "Nipah virus infection - India - World Health Organization (WHO)",
@@ -276,11 +261,71 @@
       "independent_sources": 1
     },
     {
+      "id": "75c05ebb0904",
+      "region": "GLOBAL",
+      "title": "Item - World Health Organization (WHO)",
+      "summary": "Item World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MbVJET3pnWnRhSko0N0FNdEZnUUdkbUd4NzhSUEV6SUlXVnVLTy1Jc2d2X0VEWlczeHpVV0VENHFxVlozbDJ0SFNpZGg5cmx1ZUtZWlJsbFd1YWxHSUxjQUhCTUs1UHRTbFE",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "2021-03-16 14:28 TST",
+      "sources": [
+        "WHO DONs（透過 RSS 備援）"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "17bddaa73eba",
+      "region": "TW",
+      "title": "高雄市登革熱病媒蚊密度監測積水孳生病媒蚊幼蟲點位(12/24)",
+      "summary": "高雄市登革熱病媒蚊密度監測積水孳生病媒蚊幼蟲點位(12/24) 高雄市政府衛生局",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZTZzdmh1UW83VDRpOTV3NDFRc212bGJDVHl3NTYwLUNzc2IwQXRLWGJpc09oN2ZOMkJ4LUJXd2JLcTVuWHNLeDkzWjJPVVJaLVJTUkRjWnRLaklyMGZnckh3U1J0REUtZnRRVWo5bk82b3dTdnZNVVlyeGU3eGZVVnRudzlRcGVDNWdRa2VRS2s3SzRNNmpwa3lieFUtLVU5OGFoSA",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-30 15:24 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (高雄市政府衛生局)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "583a45913886",
+      "region": "TW",
+      "title": "【北部男「半年沒性愛」染變種M痘 共用寢具、抱睡也有風險】 感染來源待釐清 （#嘴邊肉）",
+      "summary": "【北部男「半年沒性愛」染變種M痘 共用寢具、抱睡也有風險】 感染來源待釐清 （#嘴邊肉） Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPSEljcGl3eG5GNHBHOVFrV00xSThOQjVFREFtMllnc25QN04xVUVDTDQtcXNEVXhQSnlTTnBvQmIwWGVnMlp4VWFKYVdiV0dkQmJBUlI2ajRwX2M2YVFJeHM5MkFYTjE1bVVBSmI2WjVhYWNNeXU0cHlCRkFKSjFPbmNIR3VSblpuY2JnQkhhd3ZVM0FoRlhCcW5rcUFIRURINlNmTVM3Vzk2M1VzYmFKWG5kdHU3cHRJU3czZHJLRlBOeFdPUEtOTFU4bmtya3NyQlcxcmpadVpielFRZkZZaUZQcHJidVpNbUJKbFZTZUhCSXpxb092aWRIRHl5OHFPVlZzU0RnTUVNZUFQNWRmUkpZbmtUeVdMVXlDVnhfWTBUU3FzbkEyZU9GVzJ4UXFzdmJVSS1pUExHaVBOUFRZSVRDeHlNcEtNM0w3bXluSzNHOEF0U0IxbVltV0p2WGRpOEt5TERBbU1Hb280U1VIVkVDNGU3dVc2VVU4UkJuR0lHNlhGcVFZNVVjNUZPdlpUNXhhRWU5cDZNMlU3X2EyUXFfMGhMcWx2U256ZVh3QmxtS2JFNW85dWJwa0RTcHlDQTZidnlOdzVmMzZaVXdZRWtONENBb2h4Y2E0YjFhWmtBTHltTC00ZmFJUUktQQ",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-30 18:01 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (Facebook)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "ab4dd3b22696",
+      "region": "TW",
+      "title": "全美爆35年最嚴重麻疹疫情 嬌生爽身粉與Snap成癮案推和解 | 民視新聞網",
+      "summary": "全美爆35年最嚴重麻疹疫情 嬌生爽身粉與Snap成癮案推和解 | 民視新聞網 LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SN0hPNTA5dkZKZERwVkRfdTRPV2FETDQxOThkLVBuV1RMTkFzYVBldUlXbG9SSG9DRGx6VC1YbVZkY0htc09XV1QxSzExWEVGMzZHVi1n",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-31 05:14 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (LINE TODAY)"
+      ],
+      "independent_sources": 1
+    },
+    {
       "id": "ae6868ac425e",
       "region": "TW",
       "title": "民眾目擊登革熱噴藥未事前公告、印屬喀什米爾山區嚴重雪崩13亡、韓國羅州市砸1.48兆韓元蓋人造太陽",
       "summary": "民眾目擊登革熱噴藥未事前公告、印屬喀什米爾山區嚴重雪崩13亡、韓國羅州市砸1.48兆韓元蓋人造太陽 環境資訊中心",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ySER0S0tSQW1rMmF5M19iMVRyYmU0SzJsM25Vc1c5S3g4ZEFQeFhtSlNwbFQ0N1A1emkzc0Y1NDVTSGcydUJ4Sw",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzLXpGdHJPRjZZSTFucDJaTWRjYUJIQlBXSVNTQ1Y0VVd6RmcyMlVzWENfZWZ5UnFmbHFLU0tTVlpBYndJd3d3QUt6eUhlQQ",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
@@ -291,95 +336,49 @@
       "independent_sources": 1
     },
     {
-      "id": "b3ba04906828",
+      "id": "53ab54f0d82e",
       "region": "TW",
-      "title": "高雄本土登革熱今+0 國民市場攤商健康監測二次採檢52人檢驗均陰性社區緊急防治查獲15戶陽性戶多為常見孳生源籲請民眾防疫不鬆懈落實巡倒清刷",
-      "summary": "高雄本土登革熱今+0 國民市場攤商健康監測二次採檢52人檢驗均陰性社區緊急防治查獲15戶陽性戶多為常見孳生源籲請民眾防疫不鬆懈落實巡倒清刷 高雄市政府衛生局",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOanFDYVY2dXEyVnFZQ2NLaUFxZ0x4Y0pIVlhVV280TmpHeE54WGk3YkotSmNQR1FGdnNNWGtxM1NQOGctV2RSR1NhTU5EMmdRUkZ4azRDS1hSWF9jSGwwSnUxemVYYWlmNjc1ZVd4ZkxvTjZFWmxQbi1ZUzl6WFV3WkdfSHlmNmw1dk5BYk91VTFQeEFQX0xlaWpoVGQ2UFdqNGgzNg",
+      "title": "美國麻疹病例逼近萬例！CDC：23人死亡 創逾30多年來新高",
+      "summary": "美國麻疹病例逼近萬例！CDC：23人死亡 創逾30多年來新高 Taiwan News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xbEJ4V184ZUZRNXY3UGluNThFaUg3UUJCclY2Q1p3WE4zb19yOHlqTnp0YjRZTXdTM2dxVDRRVWdOWVZfUHZDcEtTbFBoRUxlVnd4QWplOFk",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-29 23:11 TST",
+      "published": "2026-12-30 16:02 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (高雄市政府衛生局)"
+        "Google News TW（疫情/群聚） (Taiwan News)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "2f4b14e93580",
+      "id": "a4cf404e039e",
       "region": "TW",
-      "title": "美國今年麻疹確診病例逼近1萬例 死亡人數升至23人",
-      "summary": "美國今年麻疹確診病例逼近1萬例 死亡人數升至23人 香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GeVAyRzczS3lDZU9Hc0pBazVENEtOaENtZ0dfUThzOEtxMHJycmplSURWUmRRRmxKME5qNk5RMmpiOVBzRXYxb1hjRDk4ZnJuYUJLZ0dvQ2VqTGx2d2Z0R3FjOEZ1TFJoSklaWmdUdjE1RUxYelJz",
+      "title": "獨家｜登革熱防疫噴藥未通知就開鎖入屋！住戶控遭闖入住家 衛生局認漏貼公告致歉",
+      "summary": "獨家｜登革熱防疫噴藥未通知就開鎖入屋！住戶控遭闖入住家 衛生局認漏貼公告致歉 壹蘋新聞網",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaaXZKcl9oQVlyM3pkZm9WZ3ZCYkY3MVJHQVQ4OXNqSGhMX1NNVFB1ZXNjTFhoMmtCOXY5YWxmbUxfQzJxNWFhalMxRG9odm9zVndlc2RKd0Jhb0JFeVB1bHlESnA3LTVmWDJVYjFLYllLNmdOQXVXYTlYZWxCUQ",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-30 11:33 TST",
+      "published": "2026-12-31 00:01 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (香港文匯報)"
+        "Google News TW（疫情/群聚） (壹蘋新聞網)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "f1b10037fa22",
-      "region": "TW",
-      "title": "疾管署示警 流感疫情春節恐再登高峰",
-      "summary": "疾管署示警 流感疫情春節恐再登高峰 自由健康網",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lTlV2Vjl2VWF3aURuWmN5cU5iNnZoR3dabk5sd1ZGeGhwMGxOa1FvX2VWSGtLeHpMTGtBNERUWEFzdFR2ZzQzYjFxZkZUaDluRVJZTlJvajFZb0U",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-30 05:30 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (自由健康網)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "ca8ea46db14e",
-      "region": "TW",
-      "title": "美國餐飲業陷入破產潮，申請破產保護數量超過疫情時期美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "summary": "美國餐飲業陷入破產潮，申請破產保護數量超過疫情時期美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcmNIakRyZjNQcWFJSGF5a2QxZjNxTFcyUldGdTJlWm1HaWM2NWxJSWZTRnZ3NEtLQnhQTFJnMG9EYnRRTWdSQVFwdWt5dk55NEdaZ2pLYWY0VTU5blNKTGVXeF9IUUFfSHk1WWE0YmFkamo3cmYtOEZEYUVsWUNvRGtlZWZaVUU1S0E",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-30 10:27 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (AASTOCKS.com)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "9044a5bef1d5",
+      "id": "df1e4a3d12ae",
       "region": "JP",
-      "title": "富山市でノロウイルスによる集団食中毒 職場で弁当を食べた男女10人が下痢・おう吐等の症状 原因の総菜製造業者に営業停止処分【富山県】（チューリップテレビ）",
-      "summary": "富山市でノロウイルスによる集団食中毒 職場で弁当を食べた男女10人が下痢・おう吐等の症状 原因の総菜製造業者に営業停止処分【富山県】（チューリップテレビ） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pSWVySjdIdUxRdjZXNTVCZ1BnVFQ4OW9waVRsTDBMT1FBb2tTQ2F1UWVlM1lHOWhaaE56VUl4N0tzWFc3REQ0aEdzX0w5b2dlVlpjaW9EeTc1YjRMbmdld19MNzNLVXlPaUQ4UXd4TlNEV0ZaMXh3VXJ4MGswWkk",
+      "title": "弁当食べた１０人食中毒 ノロウイルス、富山市の惣菜製造業 ３日間営業停止（北國新聞社）",
+      "summary": "弁当食べた１０人食中毒 ノロウイルス、富山市の惣菜製造業 ３日間営業停止（北國新聞社） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GTjRzUkpiR3dFdm1UX1JIYmYteEU2WDUteVlPS1BlY05TTDFWTmdIbzZmTkNCSEVBbkVYQ0daTEw2Um40dGRTM0YxTlRCdjlsQmprRW5BdG9yenJ1eTVGQ3FlOFgzRGtzQy1XeHJyUFdSZUhjMDVlUW1GQU1NRHM",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "2026-12-30 11:38 TST",
+      "published": "2026-12-30 16:57 TST",
       "sources": [
         "Google News JP（集団感染/院内感染） (Yahoo!ニュース)"
       ],
       "independent_sources": 1
-    },
-    {
-      "id": "eb70b174f6f4",
-      "region": "JP",
-      "title": "配達寿司でノロウイルス集団食中毒 14人が症状訴える 仙台・国分町の飲食店",
-      "summary": "配達寿司でノロウイルス集団食中毒 14人が症状訴える 仙台・国分町の飲食店 khb東日本放送",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JbncxbW1PTFlnX2RsTWVsYk1qeWNPMF9PSllpRFdTMmdwcXFhUVBKdWMzZUVBZ2I3NVFzaGJtWUhaSFcxdlR6MmY2RUZ4azQ",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "2026-12-29 16:55 TST",
-      "sources": [
-        "Google News JP（集団感染/院内感染） (khb東日本放送)",
-        "Google News JP（集団感染/院内感染） (au Webポータル)"
-      ],
-      "independent_sources": 2
     }
   ]
 }
