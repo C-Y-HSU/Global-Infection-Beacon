@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 03:48 TST",
+  "fetched_at": "2026-12-30 13:19 TST",
   "errors": [],
   "official_count": 13,
   "news_count": 12,
@@ -216,6 +216,21 @@
       "independent_sources": 1
     },
     {
+      "id": "75c05ebb0904",
+      "region": "GLOBAL",
+      "title": "Item - World Health Organization (WHO)",
+      "summary": "Item World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MbVJET3pnWnRhSko0N0FNdEZnUUdkbUd4NzhSUEV6SUlXVnVLTy1Jc2d2X0VEWlczeHpVV0VENHFxVlozbDJ0SFNpZGg5cmx1ZUtZWlJsbFd1YWxHSUxjQUhCTUs1UHRTbFE",
+      "source_type": "news",
+      "lang": "en",
+      "cadence": "daily",
+      "published": "2021-03-16 14:28 TST",
+      "sources": [
+        "WHO DONs（透過 RSS 備援）"
+      ],
+      "independent_sources": 1
+    },
+    {
       "id": "14ed76fd131b",
       "region": "GLOBAL",
       "title": "Nipah virus infection - India - World Health Organization (WHO)",
@@ -261,17 +276,17 @@
       "independent_sources": 1
     },
     {
-      "id": "75c05ebb0904",
-      "region": "GLOBAL",
-      "title": "Item - World Health Organization (WHO)",
-      "summary": "Item World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MbVJET3pnWnRhSko0N0FNdEZnUUdkbUd4NzhSUEV6SUlXVnVLTy1Jc2d2X0VEWlczeHpVV0VENHFxVlozbDJ0SFNpZGg5cmx1ZUtZWlJsbFd1YWxHSUxjQUhCTUs1UHRTbFE",
+      "id": "ae6868ac425e",
+      "region": "TW",
+      "title": "民眾目擊登革熱噴藥未事前公告、印屬喀什米爾山區嚴重雪崩13亡、韓國羅州市砸1.48兆韓元蓋人造太陽",
+      "summary": "民眾目擊登革熱噴藥未事前公告、印屬喀什米爾山區嚴重雪崩13亡、韓國羅州市砸1.48兆韓元蓋人造太陽 環境資訊中心",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ySER0S0tSQW1rMmF5M19iMVRyYmU0SzJsM25Vc1c5S3g4ZEFQeFhtSlNwbFQ0N1A1emkzc0Y1NDVTSGcydUJ4Sw",
       "source_type": "news",
-      "lang": "en",
-      "cadence": "daily",
-      "published": "2021-03-16 14:28 TST",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-30 12:00 TST",
       "sources": [
-        "WHO DONs（透過 RSS 備援）"
+        "Google News TW（疫情/群聚） (環境資訊中心)"
       ],
       "independent_sources": 1
     },
@@ -291,77 +306,62 @@
       "independent_sources": 1
     },
     {
-      "id": "db31adae84c3",
+      "id": "2f4b14e93580",
       "region": "TW",
-      "title": "高雄登革熱噴藥 驚見獨居男已成白骨",
-      "summary": "高雄登革熱噴藥 驚見獨居男已成白骨 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaHdBMTdlVUV4TXNheXg4d0ZnaGZJVm9ObThrTGJic0xnR2JhV0JPOEIxMjFFUWhsd1FoSlRuSlJDeG1oMjcyZHMtWWhsaGV6WktpZFNYakhTY3lzUWpYQ3dDakgyWUFF0gFuQVVfeXFMUHdaZW8tV0NlUWtmdnR5WVN2ajNRdnRUX2RkUXVVTm91TFdPdW4tWEl2QnRJWXBvcUJCZzF0bHJyWTdUMHMwUDM4bkNWeUk0OVBwZTkwUENwVVZBU09xUmtEeXRCd2diTko2c3JjNGc",
+      "title": "美國今年麻疹確診病例逼近1萬例 死亡人數升至23人",
+      "summary": "美國今年麻疹確診病例逼近1萬例 死亡人數升至23人 香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GeVAyRzczS3lDZU9Hc0pBazVENEtOaENtZ0dfUThzOEtxMHJycmplSURWUmRRRmxKME5qNk5RMmpiOVBzRXYxb1hjRDk4ZnJuYUJLZ0dvQ2VqTGx2d2Z0R3FjOEZ1TFJoSklaWmdUdjE1RUxYelJz",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-29 19:26 TST",
+      "published": "2026-12-30 11:33 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (自由時報)"
+        "Google News TW（疫情/群聚） (香港文匯報)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "583a45913886",
+      "id": "f1b10037fa22",
       "region": "TW",
-      "title": "【北部男「半年沒性愛」染變種M痘 共用寢具、抱睡也有風險】 感染來源待釐清 （#嘴邊肉）",
-      "summary": "【北部男「半年沒性愛」染變種M痘 共用寢具、抱睡也有風險】 感染來源待釐清 （#嘴邊肉） Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPSEljcGl3eG5GNHBHOVFrV00xSThOQjVFREFtMllnc25QN04xVUVDTDQtcXNEVXhQSnlTTnBvQmIwWGVnMlp4VWFKYVdiV0dkQmJBUlI2ajRwX2M2YVFJeHM5MkFYTjE1bVVBSmI2WjVhYWNNeXU0cHlCRkFKSjFPbmNIR3VSblpuY2JnQkhhd3ZVM0FoRlhCcW5rcUFIRURINlNmTVM3Vzk2M1VzYmFKWG5kdHU3cHRJU3czZHJLRlBOeFdPUEtOTFU4bmtya3NyQlcxcmpadVpielFRZkZZaUZQcHJidVpNbUJKbFZTZUhCSXpxb092aWRIRHl5OHFPVlZzU0RnTUVNZUFQNWRmUkpZbmtUeVdMVXlDVnhfWTBUU3FzbkEyZU9GVzJ4UXFzdmJVSS1pUExHaVBOUFRZSVRDeHlNcEtNM0w3bXluSzNHOEF0U0IxbVltV0p2WGRpOEt5TERBbU1Hb280U1VIVkVDNGU3dVc2VVU4UkJuR0lHNlhGcVFZNVVjNUZPdlpUNXhhRWU5cDZNMlU3X2EyUXFfMGhMcWx2U256ZVh3QmxtS2JFNW85dWJwa0RTcHlDQTZidnlOdzVmMzZaVXdZRWtONENBb2h4Y2E0YjFhWmtBTHltTC00ZmFJUUktQQ",
+      "title": "疾管署示警 流感疫情春節恐再登高峰",
+      "summary": "疾管署示警 流感疫情春節恐再登高峰 自由健康網",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lTlV2Vjl2VWF3aURuWmN5cU5iNnZoR3dabk5sd1ZGeGhwMGxOa1FvX2VWSGtLeHpMTGtBNERUWEFzdFR2ZzQzYjFxZkZUaDluRVJZTlJvajFZb0U",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-29 23:33 TST",
+      "published": "2026-12-30 05:30 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (Facebook)"
+        "Google News TW（疫情/群聚） (自由健康網)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "e930765cb778",
+      "id": "ca8ea46db14e",
       "region": "TW",
-      "title": "他半年無性接觸竟染M痘！確診數創3年新高 逾6成本土個案集中「這3都」",
-      "summary": "他半年無性接觸竟染M痘！確診數創3年新高 逾6成本土個案集中「這3都」 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KWUNySERFMWRKcVdSY3pmOUpJQ2I2WUkyclYwUDJET09UTnFJZXZDX296WE9QMmlQTHNiZlBfeXVrSWNOdWZreGlUR2s",
+      "title": "美國餐飲業陷入破產潮，申請破產保護數量超過疫情時期美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "summary": "美國餐飲業陷入破產潮，申請破產保護數量超過疫情時期美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcmNIakRyZjNQcWFJSGF5a2QxZjNxTFcyUldGdTJlWm1HaWM2NWxJSWZTRnZ3NEtLQnhQTFJnMG9EYnRRTWdSQVFwdWt5dk55NEdaZ2pLYWY0VTU5blNKTGVXeF9IUUFfSHk1WWE0YmFkamo3cmYtOEZEYUVsWUNvRGtlZWZaVUU1S0E",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-29 15:34 TST",
+      "published": "2026-12-30 10:27 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (三立新聞)"
+        "Google News TW（疫情/群聚） (AASTOCKS.com)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "f0d436443973",
-      "region": "TW",
-      "title": "今年99例M痘確診創3年新高！Ib型成主流、好發於「這年齡層」",
-      "summary": "今年99例M痘確診創3年新高！Ib型成主流、好發於「這年齡層」 台視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hX0JsMThSQ1JlNDFCSFozeUhQS3d6dFFNRmhSUkxqeHVSRmdRX01TN2VaWWRZR1lDcE1BUDBaU2k0dXoya2RlYjJKbnhGWFliRUd0cDNRVQ",
+      "id": "9044a5bef1d5",
+      "region": "JP",
+      "title": "富山市でノロウイルスによる集団食中毒 職場で弁当を食べた男女10人が下痢・おう吐等の症状 原因の総菜製造業者に営業停止処分【富山県】（チューリップテレビ）",
+      "summary": "富山市でノロウイルスによる集団食中毒 職場で弁当を食べた男女10人が下痢・おう吐等の症状 原因の総菜製造業者に営業停止処分【富山県】（チューリップテレビ） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pSWVySjdIdUxRdjZXNTVCZ1BnVFQ4OW9waVRsTDBMT1FBb2tTQ2F1UWVlM1lHOWhaaE56VUl4N0tzWFc3REQ0aEdzX0w5b2dlVlpjaW9EeTc1YjRMbmdld19MNzNLVXlPaUQ4UXd4TlNEV0ZaMXh3VXJ4MGswWkk",
       "source_type": "news",
-      "lang": "zh-TW",
+      "lang": "ja",
       "cadence": "realtime",
-      "published": "2026-12-29 17:49 TST",
+      "published": "2026-12-30 11:38 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (台視新聞網)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "fb16b63e3d49",
-      "region": "TW",
-      "title": "金縣一名兒童新增確診麻疹病例，與先前發表的病例有關。",
-      "summary": "金縣一名兒童新增確診麻疹病例，與先前發表的病例有關。 Public Health Insider",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaXNGWGpsOGl6aGtPcTZjVmJCZVJnbm9iOURQNWRlWkZKMktxbTQ1dElNX1c4TGZYTF9KVU1tc2V2RzhFN1VCaXM4cy1PbEpLZHpyWGZDTXA4MVpMUDl3Z1VEWXg1V0QxZEVOMU96WHIwQmhQUmg0VXFTSk82WFc0dFRRZ1RldHAzSFMxY2RZbzBlX0k2UUQzSG9BMWQ0bTlDN2ZMQ1pLLUl1LXRPbE9rcm1xTUlINFhxODFTT3FENXZfRlpnLTUwOUVFU0VhUdIB0wFBVV95cUxQUnp4TVM0QlNDeDBBWFlXYU1RbFVENF9PVHZuZnp4eUYwb2pXbFRBdmkzSEh0aUFXajJMNG5lS05Tb196SHdzYWI1RnJMUl9xcmgyUXFodTFiNlVlMVBsbnRadGk3eDZ4Uk93cTUtMFVsbkhHRGNXSnhYYkpMaEpsTmZUR1BlRGVPUV9DbWM5eGQ2M0VNQ1ktdzlTb2RLQ1BVQjBPdjU4V2Y0VFpsd0FGVVdURzhCa3VYQ2NubURfWFRDNUNhMmVyc2NpQWQtbVBIOG84",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-29 11:19 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (Public Health Insider)"
+        "Google News JP（集団感染/院内感染） (Yahoo!ニュース)"
       ],
       "independent_sources": 1
     },
