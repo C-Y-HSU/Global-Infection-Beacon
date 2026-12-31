@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-31 07:24 TST",
+  "fetched_at": "2026-12-31 13:21 TST",
   "errors": [],
-  "official_count": 13,
+  "official_count": 12,
   "news_count": 12,
-  "count": 25,
+  "count": 24,
   "candidates": [
     {
       "id": "453207516d52",
@@ -171,21 +171,6 @@
       "independent_sources": 1
     },
     {
-      "id": "c2da8ee3c0b8",
-      "region": "TW",
-      "title": "梅毒疫情持續，請醫界落實通報、及時診斷及治療，共同防治梅毒傳播(疾病管制署致醫界通函第615號)",
-      "summary": "全國醫界朋友，您好： 依據疾病管制署（下稱疾管署）監測資料，2026年1至8月國內梅毒新增6,900例，較2025年同期(6,702例)增加3%。確診個案以男性(78%)及15-44歲(70%)為主，又女性及15-24歲年輕族群梅毒通報分別為1,538例及1,340例，亦較2025年同期增加4%，顯示國內梅毒疫情亟需關注；先天性梅毒病例通報數近年亦呈增加趨勢，2026年1至8月共通報68例，雖低於2025年同期79例，但仍高於2023年及2024年同期22例及39例，由於先天性梅毒極可能病例須追蹤至出生滿15個月以上始能確認感染情形，2023到2025年出生世代已確認之確定病例分別為4例、8例及4例，且2025年出生世代仍有個案須持續追蹤中。顯示梅毒母子垂直感染防治仍須持續強化，只有持續早期發現個案，儘速提供適切的治療，才能有效預防梅毒的傳播。 梅毒為可治癒的性傳染病，及早診斷並接受適當治",
-      "url": "https://www.cdc.gov.tw/Bulletin/Detail/egRYQ6riquLMkRfhvcQ71A",
-      "source_type": "official",
-      "lang": "auto",
-      "cadence": "daily",
-      "published": "2026-09-10 14:00 TST",
-      "sources": [
-        "台灣 CDC 致醫界通函 RSS"
-      ],
-      "independent_sources": 1
-    },
-    {
       "id": "17ca0af10b7e",
       "region": "JP",
       "title": "Infectious AgentsSurveillance Report IASR",
@@ -276,6 +261,66 @@
       "independent_sources": 1
     },
     {
+      "id": "ccfe674dde17",
+      "region": "TW",
+      "title": "金縣的麻疹疫情現況如何？與埃里克·週醫生的問答",
+      "summary": "金縣的麻疹疫情現況如何？與埃里克·週醫生的問答 Public Health Insider",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3pxNUI1aGloZEZqSmx3c1E5Z1Jxc3VOUG9aVFJ0UkhGYVRQbG90ckxmNDdRTzExZEZzbmV5Q3hNVGF3VXJsQ0xFemViaTg3M3lYU01YU3BPRjEtX3dZQV92dGxfbEhMTDN1bUNleUQ5ajhKaS15WUFXRGZkcWNWNUtnNDRsWXlDN2RqZVVVZDNZTUQyZ0ZaNWJnMFFnUk9iaVlOT1FTUEhQeXI1Y0Q5X0R0SdIBuAFBVV95cUxPakxZQ0UxWHBSZ19tODlOT0pRMlR6YmRHbGI0OTZfSEx1R3gxMVZFWjlrQ3VOcGpwMkQzNTVQcmhCdFhvZ1hsMkNJM3AxTHhFbjZlQjZlOU54UHNDaWFmOERjQzN0Q2lKLUJJcDJBd2ZXUzdiZjlwWklBMkwtNEFjS2VDT1J6elUxcDQ2NUdHTmg3QVA4Vlo3NGYxVzdIT1FON1FUWno5VHB5dWdjQ1ZmeHNCTlU2R2Jf",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-31 11:14 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (Public Health Insider)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "e52aeea98a61",
+      "region": "TW",
+      "title": "M痘病例暴增5成！ 憂跨年狂歡後失控疾管署大動作示警醫界",
+      "summary": "M痘病例暴增5成！ 憂跨年狂歡後失控疾管署大動作示警醫界 匯流新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4c2dqRnFoWW5FY3oxeG42dkZNTEdDUkpzNVktam9qT2g3QTN3b0dCUV9uLTdZZHBPb09QMF9aYUZkRXRQU1pLSFF3",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-31 12:12 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (匯流新聞網)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "5ed3e5e61f35",
+      "region": "TW",
+      "title": "M痘Ib型不只長私處！臉、四肢誤當皰疹、毛囊炎 更易傳家人",
+      "summary": "M痘Ib型不只長私處！臉、四肢誤當皰疹、毛囊炎 更易傳家人 知新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUM0RoUFAyMXRibnZQWXpWUk10TnJVa1Q3bTQ4UURkR01kUWJzV3Z5MFc1V1k0YkRlTDdqaUNqbXJweE45SFNkaGVHZzZxWmh0NWdmYTZnOXR2Zm1TTENlYzVJaGRIWERXeHZ4OGZsQQ",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-31 12:28 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (知新聞)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "af6f659d36b2",
+      "region": "TW",
+      "title": "美流感疫情升溫 逾三分之二州水平偏高",
+      "summary": "美流感疫情升溫 逾三分之二州水平偏高 大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HckNJT1dyT29YTXJuNnQ0VndHYXdTT2hqZmtlV3pjcjAxZkE4SXdSa04yY3pYQXFkU3RwRzRIUE9uRTBMVWZKUTJ3eWo1dDVoWmxpVFJIcDhaRXJvUmQ2X0VB0gFnQVVfeXFMUHBMejlrbmo5ZFRnb2ZIOV9COExpRldkbnhROXBwQTZqdFNLRlJiUjE0TnprSzBkVUpHWm1WUFhERWpaanlVWU01aHBFWkpOckk0TWRrc0ZJUWJhamxlazljZXVkM1ZFZw",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-31 11:26 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (大紀元)"
+      ],
+      "independent_sources": 1
+    },
+    {
       "id": "17bddaa73eba",
       "region": "TW",
       "title": "高雄市登革熱病媒蚊密度監測積水孳生病媒蚊幼蟲點位(12/24)",
@@ -291,77 +336,17 @@
       "independent_sources": 1
     },
     {
-      "id": "583a45913886",
+      "id": "8ebc8fd763fd",
       "region": "TW",
-      "title": "【北部男「半年沒性愛」染變種M痘 共用寢具、抱睡也有風險】 感染來源待釐清 （#嘴邊肉）",
-      "summary": "【北部男「半年沒性愛」染變種M痘 共用寢具、抱睡也有風險】 感染來源待釐清 （#嘴邊肉） Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPSEljcGl3eG5GNHBHOVFrV00xSThOQjVFREFtMllnc25QN04xVUVDTDQtcXNEVXhQSnlTTnBvQmIwWGVnMlp4VWFKYVdiV0dkQmJBUlI2ajRwX2M2YVFJeHM5MkFYTjE1bVVBSmI2WjVhYWNNeXU0cHlCRkFKSjFPbmNIR3VSblpuY2JnQkhhd3ZVM0FoRlhCcW5rcUFIRURINlNmTVM3Vzk2M1VzYmFKWG5kdHU3cHRJU3czZHJLRlBOeFdPUEtOTFU4bmtya3NyQlcxcmpadVpielFRZkZZaUZQcHJidVpNbUJKbFZTZUhCSXpxb092aWRIRHl5OHFPVlZzU0RnTUVNZUFQNWRmUkpZbmtUeVdMVXlDVnhfWTBUU3FzbkEyZU9GVzJ4UXFzdmJVSS1pUExHaVBOUFRZSVRDeHlNcEtNM0w3bXluSzNHOEF0U0IxbVltV0p2WGRpOEt5TERBbU1Hb280U1VIVkVDNGU3dVc2VVU4UkJuR0lHNlhGcVFZNVVjNUZPdlpUNXhhRWU5cDZNMlU3X2EyUXFfMGhMcWx2U256ZVh3QmxtS2JFNW85dWJwa0RTcHlDQTZidnlOdzVmMzZaVXdZRWtONENBb2h4Y2E0YjFhWmtBTHltTC00ZmFJUUktQQ",
+      "title": "北部30多歲男「半年沒性接觸」染M痘 疾管署揭5大傳染途徑：接觸體液也可能中招",
+      "summary": "北部30多歲男「半年沒性接觸」染M痘 疾管署揭5大傳染途徑：接觸體液也可能中招 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xU1hMSVh1ZFZvM2pyUDlNaGFIMU9zY2xIUld1aXpLNFg5MmNERk1FeWd2RzQ0a2ZQd3dHYUp2LUxVVXNtbGJ3MmpiaGJwRmFKUnp6NUhjVVpxSU0",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-30 18:01 TST",
+      "published": "2026-12-31 08:19 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (Facebook)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "ab4dd3b22696",
-      "region": "TW",
-      "title": "全美爆35年最嚴重麻疹疫情 嬌生爽身粉與Snap成癮案推和解 | 民視新聞網",
-      "summary": "全美爆35年最嚴重麻疹疫情 嬌生爽身粉與Snap成癮案推和解 | 民視新聞網 LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SN0hPNTA5dkZKZERwVkRfdTRPV2FETDQxOThkLVBuV1RMTkFzYVBldUlXbG9SSG9DRGx6VC1YbVZkY0htc09XV1QxSzExWEVGMzZHVi1n",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-31 05:14 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (LINE TODAY)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "ae6868ac425e",
-      "region": "TW",
-      "title": "民眾目擊登革熱噴藥未事前公告、印屬喀什米爾山區嚴重雪崩13亡、韓國羅州市砸1.48兆韓元蓋人造太陽",
-      "summary": "民眾目擊登革熱噴藥未事前公告、印屬喀什米爾山區嚴重雪崩13亡、韓國羅州市砸1.48兆韓元蓋人造太陽 環境資訊中心",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzLXpGdHJPRjZZSTFucDJaTWRjYUJIQlBXSVNTQ1Y0VVd6RmcyMlVzWENfZWZ5UnFmbHFLU0tTVlpBYndJd3d3QUt6eUhlQQ",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-30 12:00 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (環境資訊中心)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "53ab54f0d82e",
-      "region": "TW",
-      "title": "美國麻疹病例逼近萬例！CDC：23人死亡 創逾30多年來新高",
-      "summary": "美國麻疹病例逼近萬例！CDC：23人死亡 創逾30多年來新高 Taiwan News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xbEJ4V184ZUZRNXY3UGluNThFaUg3UUJCclY2Q1p3WE4zb19yOHlqTnp0YjRZTXdTM2dxVDRRVWdOWVZfUHZDcEtTbFBoRUxlVnd4QWplOFk",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-30 16:02 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (Taiwan News)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "a4cf404e039e",
-      "region": "TW",
-      "title": "獨家｜登革熱防疫噴藥未通知就開鎖入屋！住戶控遭闖入住家 衛生局認漏貼公告致歉",
-      "summary": "獨家｜登革熱防疫噴藥未通知就開鎖入屋！住戶控遭闖入住家 衛生局認漏貼公告致歉 壹蘋新聞網",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaaXZKcl9oQVlyM3pkZm9WZ3ZCYkY3MVJHQVQ4OXNqSGhMX1NNVFB1ZXNjTFhoMmtCOXY5YWxmbUxfQzJxNWFhalMxRG9odm9zVndlc2RKd0Jhb0JFeVB1bHlESnA3LTVmWDJVYjFLYllLNmdOQXVXYTlYZWxCUQ",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-31 00:01 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (壹蘋新聞網)"
+        "Google News TW（疫情/群聚） (鏡週刊Mirror Media)"
       ],
       "independent_sources": 1
     },
