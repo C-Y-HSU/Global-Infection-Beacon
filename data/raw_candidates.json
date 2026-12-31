@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31 13:21 TST",
+  "fetched_at": "2027-01-01 03:43 TST",
   "errors": [],
   "official_count": 12,
   "news_count": 12,
@@ -190,11 +190,11 @@
       "region": "GLOBAL",
       "title": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
       "summary": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiLXRMaGh5OFVFWlRkR3BzVjZkZzI1OS1tOV9ReXlyVmZKNjJ5NkM3aTdoVU4xaW1vWFZUV2RfaU00T1FoVm9XbHl2Ty16TklRWlRPazl3V242aGNtNjZjVHJzZnktVkV0OGNqaG5kZl9WZDA5WkJNYk9n",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdWVvTWRaNmZrejR5TFdRVjZzT0JRRE1ZeW0zMTFfYy1oZTZGVUFhNjJSVEt4YWUxQUN6d3BHMGhqTzVJS2kta05aXzBvT3ZIbWNWdnVpSTFHVlVHSFliVk9STkN0Rml2OFVjTzhXekV6VGNaTnhZYzl3",
       "source_type": "news",
       "lang": "en",
       "cadence": "daily",
-      "published": "2026-12-20 16:00 TST",
+      "published": "2026-12-31 13:29 TST",
       "sources": [
         "WHO DONs（透過 RSS 備援）"
       ],
@@ -261,6 +261,21 @@
       "independent_sources": 1
     },
     {
+      "id": "cd790571b83c",
+      "region": "TW",
+      "title": "天冷了，為何還有登革熱病例？",
+      "summary": "天冷了，為何還有登革熱病例？ 聯合報數位版",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CY0dfeGUyZHBlVGtsYUM1NlByYTByLW1ZSGJEdUk1RTZkWkJ5MVFGN1oxNTM4S3M3OWNucmdUWGdCMXQ5N2dJdVRZM28zbmNYd3ZkanI2QUZQQWc",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-31 03:40 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (聯合報數位版)"
+      ],
+      "independent_sources": 1
+    },
+    {
       "id": "ccfe674dde17",
       "region": "TW",
       "title": "金縣的麻疹疫情現況如何？與埃里克·週醫生的問答",
@@ -272,6 +287,51 @@
       "published": "2026-12-31 11:14 TST",
       "sources": [
         "Google News TW（疫情/群聚） (Public Health Insider)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "24661ca471b5",
+      "region": "TW",
+      "title": "不只生殖器起疹！變種M痘Ib型「臉部四肢」病灶常誤認毛囊炎",
+      "summary": "不只生殖器起疹！變種M痘Ib型「臉部四肢」病灶常誤認毛囊炎 ETtoday健康雲",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pa3ZoUFMwckZnaUZZWTljaEhJUU5OenJTLVJDaTBmNi15MXZkRk5EU3BkOU82ajV6endHcVdFMXM2dDlhT0o1V0hFdFMwODh00gFPQVVfeXFMT0daXzFLNWVaSEhFWUEwdF9pdlZ5TDRnNVNVWE1FeXFDcEJPMERHYTZmVHdvRmRQMTIyRmN1dE1XU21ZMXhPVzE3WHlpdkNBYw",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-31 15:48 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (ETtoday健康雲)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "43d42d37bae4",
+      "region": "TW",
+      "title": "M痘病例增逾5成 Ib型症狀似毛囊炎須留意",
+      "summary": "M痘病例增逾5成 Ib型症狀似毛囊炎須留意 自由健康網",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xNjNKZ3lkZjBBZG5YUUI1VS1QUUhXX29pMmNuYko1T2x5LWdRZ2ZmdGY5bGl6MkEtMF84SC1ZcW1CSVctQ0JRQUdnXzZCWDlxWGljRkdSNmh4NVVtLVVCR0JLcF8",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-31 14:07 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (自由健康網)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "b8b6f2cb817d",
+      "region": "TW",
+      "title": "這波M痘超可怕！未發病就可傳染不只床單，人擠人皮膚接觸就危險跨年人擠人小心- 營養好食",
+      "summary": "這波M痘超可怕！未發病就可傳染不只床單，人擠人皮膚接觸就危險跨年人擠人小心- 營養好食 TVBS 健康2.0",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Oa25qU2tZX1llbVZvUU0tQTRyNVA1eGg2N3dHYUtDaVVEQnd2alhIVkZ3Yzc4OEdIdDZ4YWN2WTRuVnIzeWZ4dlozdC1SSEs2QlR4MEdn",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2026-12-31 16:51 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (TVBS 健康2.0)"
       ],
       "independent_sources": 1
     },
@@ -291,77 +351,17 @@
       "independent_sources": 1
     },
     {
-      "id": "5ed3e5e61f35",
-      "region": "TW",
-      "title": "M痘Ib型不只長私處！臉、四肢誤當皰疹、毛囊炎 更易傳家人",
-      "summary": "M痘Ib型不只長私處！臉、四肢誤當皰疹、毛囊炎 更易傳家人 知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUM0RoUFAyMXRibnZQWXpWUk10TnJVa1Q3bTQ4UURkR01kUWJzV3Z5MFc1V1k0YkRlTDdqaUNqbXJweE45SFNkaGVHZzZxWmh0NWdmYTZnOXR2Zm1TTENlYzVJaGRIWERXeHZ4OGZsQQ",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-31 12:28 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (知新聞)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "af6f659d36b2",
-      "region": "TW",
-      "title": "美流感疫情升溫 逾三分之二州水平偏高",
-      "summary": "美流感疫情升溫 逾三分之二州水平偏高 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HckNJT1dyT29YTXJuNnQ0VndHYXdTT2hqZmtlV3pjcjAxZkE4SXdSa04yY3pYQXFkU3RwRzRIUE9uRTBMVWZKUTJ3eWo1dDVoWmxpVFJIcDhaRXJvUmQ2X0VB0gFnQVVfeXFMUHBMejlrbmo5ZFRnb2ZIOV9COExpRldkbnhROXBwQTZqdFNLRlJiUjE0TnprSzBkVUpHWm1WUFhERWpaanlVWU01aHBFWkpOckk0TWRrc0ZJUWJhamxlazljZXVkM1ZFZw",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-31 11:26 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (大紀元)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "17bddaa73eba",
-      "region": "TW",
-      "title": "高雄市登革熱病媒蚊密度監測積水孳生病媒蚊幼蟲點位(12/24)",
-      "summary": "高雄市登革熱病媒蚊密度監測積水孳生病媒蚊幼蟲點位(12/24) 高雄市政府衛生局",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZTZzdmh1UW83VDRpOTV3NDFRc212bGJDVHl3NTYwLUNzc2IwQXRLWGJpc09oN2ZOMkJ4LUJXd2JLcTVuWHNLeDkzWjJPVVJaLVJTUkRjWnRLaklyMGZnckh3U1J0REUtZnRRVWo5bk82b3dTdnZNVVlyeGU3eGZVVnRudzlRcGVDNWdRa2VRS2s3SzRNNmpwa3lieFUtLVU5OGFoSA",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-30 15:24 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (高雄市政府衛生局)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "8ebc8fd763fd",
-      "region": "TW",
-      "title": "北部30多歲男「半年沒性接觸」染M痘 疾管署揭5大傳染途徑：接觸體液也可能中招",
-      "summary": "北部30多歲男「半年沒性接觸」染M痘 疾管署揭5大傳染途徑：接觸體液也可能中招 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xU1hMSVh1ZFZvM2pyUDlNaGFIMU9zY2xIUld1aXpLNFg5MmNERk1FeWd2RzQ0a2ZQd3dHYUp2LUxVVXNtbGJ3MmpiaGJwRmFKUnp6NUhjVVpxSU0",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-31 08:19 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (鏡週刊Mirror Media)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "df1e4a3d12ae",
+      "id": "fccfb87c282f",
       "region": "JP",
-      "title": "弁当食べた１０人食中毒 ノロウイルス、富山市の惣菜製造業 ３日間営業停止（北國新聞社）",
-      "summary": "弁当食べた１０人食中毒 ノロウイルス、富山市の惣菜製造業 ３日間営業停止（北國新聞社） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GTjRzUkpiR3dFdm1UX1JIYmYteEU2WDUteVlPS1BlY05TTDFWTmdIbzZmTkNCSEVBbkVYQ0daTEw2Um40dGRTM0YxTlRCdjlsQmprRW5BdG9yenJ1eTVGQ3FlOFgzRGtzQy1XeHJyUFdSZUhjMDVlUW1GQU1NRHM",
+      "title": "ノロウイルス食中毒 富山市の業者製造の弁当食べた10人に症状（2026年12月29日掲載）｜KNB NEWS NNN",
+      "summary": "ノロウイルス食中毒 富山市の業者製造の弁当食べた10人に症状（2026年12月29日掲載）｜KNB NEWS NNN 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFdPaUt5aFI2VkFEamwtT1o2YjBQd0poZTF1NmhScXdySzhTLUVaTWUzSmFRVFVTcWdBYWY1N2RaaWFIbUtyRWdpTnRHTUFmS2hCT3VocG1oVTZrZ2cxbHlTc2VEaG50cTVjb0YxM3lDY1FIbk1sQ081MVhiMVVrbnZhWkZsQ3M",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "2026-12-30 16:57 TST",
+      "published": "2026-12-30 12:02 TST",
       "sources": [
-        "Google News JP（集団感染/院内感染） (Yahoo!ニュース)"
+        "Google News JP（集団感染/院内感染） (日テレNEWS NNN)"
       ],
       "independent_sources": 1
     }
