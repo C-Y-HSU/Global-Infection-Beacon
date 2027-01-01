@@ -1,9 +1,6 @@
 {
-  "fetched_at": "2027-01-01 13:44 TST",
-  "errors": [
-    "[官方] KR KDCA 傳染病統計: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4292/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7fa2d66c4d90>, 'Connection to www.kdca.go.kr timed out. (connect timeout=30)'))",
-    "[官方] KR KDCA 流感週報: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4293/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7fa2d66c6750>, 'Connection to www.kdca.go.kr timed out. (connect timeout=30)'))"
-  ],
+  "fetched_at": "2027-01-02 03:40 TST",
+  "errors": [],
   "official_count": 13,
   "news_count": 12,
   "count": 25,
@@ -234,36 +231,6 @@
       "independent_sources": 1
     },
     {
-      "id": "2d90269add32",
-      "region": "GLOBAL",
-      "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo - World Health Organization (WHO)",
-      "summary": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qaXlkTnBqZF9wTzlKem1weHVkN0RJUzZhQjcxa1ZFekRIdW8yNTJDeHFpc19yZWl1MkhHMlhoazNmSU9zSWJQUFpXUTU3cHZIbFp5cFU4ejNvSmo5NVFGWXl3VFJWN1lYS3k1NjA0aTFCVEZNWTRHSl9R",
-      "source_type": "news",
-      "lang": "en",
-      "cadence": "daily",
-      "published": "2026-12-18 16:00 TST",
-      "sources": [
-        "WHO DONs（透過 RSS 備援）"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "fc770a612951",
-      "region": "GLOBAL",
-      "title": "Mpox clade Ia, Germany - World Health Organization (WHO)",
-      "summary": "Mpox clade Ia, Germany World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55NDY2cTJraGxQYkNBUmQ5MVBGVUxOX3FySVpmbElnMnJQeUY1enA3NWllcFlCdk1JQlR3Qnc0azUyeE1EOGN0VjhKTUNRdHpsZmVuMFQyYU4wYkZmdmNteFFPa1A4S3BwYkVMbkRUMUY4YVpTaUhZemtR",
-      "source_type": "news",
-      "lang": "en",
-      "cadence": "daily",
-      "published": "2026-12-18 16:00 TST",
-      "sources": [
-        "WHO DONs（透過 RSS 備援）"
-      ],
-      "independent_sources": 1
-    },
-    {
       "id": "75c05ebb0904",
       "region": "GLOBAL",
       "title": "Item - World Health Organization (WHO)",
@@ -279,92 +246,77 @@
       "independent_sources": 1
     },
     {
-      "id": "cd790571b83c",
+      "id": "bdd97da35dd6",
       "region": "TW",
-      "title": "天冷了，為何還有登革熱病例？",
-      "summary": "天冷了，為何還有登革熱病例？ 聯合報數位版",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CY0dfeGUyZHBlVGtsYUM1NlByYTByLW1ZSGJEdUk1RTZkWkJ5MVFGN1oxNTM4S3M3OWNucmdUWGdCMXQ5N2dJdVRZM28zbmNYd3ZkanI2QUZQQWc",
+      "title": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」",
+      "summary": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPeU9aM2tUY25JekdMaERWRjloUURmOE16TFpPSDQzQnFTUXZEUGxSTk1Ibm5oVXA4ek5ORlVmdDR0TW1maUlGU1pMTklpV2c",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-31 03:40 TST",
+      "published": "2027-01-01 19:50 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (聯合報數位版)"
+        "Google News TW（疫情/群聚） (鉅亨網)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "9629e04999c9",
+      "id": "db2486e4f829",
       "region": "TW",
-      "title": "M痘去年增逾5成 Ib型成社區主流",
-      "summary": "M痘去年增逾5成 Ib型成社區主流 自由健康網",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QUVNnbngyaFFjTTFNZi13RjA1LW9KU18tVlB6TlVJQkQ4US1SbjI0SV9uU2NyaFBNUWdTaTFJRTZYcnlfYjZDOENxdHh3SndBSE9wbEdxdHlkV2s",
+      "title": "出現兩例李斯特菌感染後 美FDA調查疫情",
+      "summary": "出現兩例李斯特菌感染後 美FDA調查疫情 大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KbHdOZ2Rpb2JoeWxkU3pid2Q0eURlcC12UVFJbzNlMnlYYi1NenhNNEZUZEpYWnktaVdwVEhzMG9idDhjUm5lb0xUOFJ1SzlucDNhckE4VFBmUUhoNGVv0gFkQVVfeXFMUEhnc3I2X09HUVZZYVlxYVJ2RERYbHR1bDhCSmVuRTZMdGk2MHVfeFBQTVAwTGt0NEZyUTlnNXMyaGcxMlk1QVlfb3R1ZVVPYUtESFFzd2NiU21vUVFkV3V0dV9SZQ",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2027-01-01 05:30 TST",
+      "published": "2027-01-02 01:23 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (自由健康網)"
+        "Google News TW（疫情/群聚） (大紀元)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "b51d84d27447",
+      "id": "ba2b1e111309",
       "region": "TW",
-      "title": "這波M痘超可怕！未發病就可傳染 不只床單，人擠人皮膚接觸就危險跨年人擠人小心",
-      "summary": "這波M痘超可怕！未發病就可傳染 不只床單，人擠人皮膚接觸就危險跨年人擠人小心 TVBS 健康2.0",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43UnlLR210bHhCVEdDMTROOGhtYlZGeUp0d0lUZVlrOFJVc056T1FXc0FNU3E1VEhKcWNGdVBCY2hKRXJ4bFFDcTFBQVhSdklDMXRj",
+      "title": "澳門博彩收入 2026年增幅創疫情後最低",
+      "summary": "澳門博彩收入 2026年增幅創疫情後最低 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qem5KQmxUcHRKV3FuZnF5dlRtY1RqUjk4QlpzWFRTZGxwY0NWSnFCeUs1VDIyZzloY29ja18tT2hkSHk2NWVKb183ZzdfZzBjVU5SYXdjd1ZLQdIBX0FVX3lxTE9QamJjT3VTTXpvUzFNYlB6OUEyNHJHSlhFbXN1YXFWUnJWeXJRbFRrQUdSWkJZb3l4aWcxQXZKTE8xUElTTVYwcWREQW1BSlR5a2dWemZzNUZkRHRBMXY0",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2027-01-01 11:23 TST",
+      "published": "2027-01-01 20:54 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (TVBS 健康2.0)"
+        "Google News TW（疫情/群聚） (經濟日報)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "c3609de0b5b2",
+      "id": "1187a44e2e0a",
       "region": "TW",
-      "title": "年輕族群梅毒疫情上升 匿名免費快篩今起擴大至35歲以下",
-      "summary": "年輕族群梅毒疫情上升 匿名免費快篩今起擴大至35歲以下 知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TLVlaNXdqOG55S1g3Ym9NS2JPTzJheHpQVlYyZDR1a3pLSEU3dVJSMi12MG5KcDI2UUZsQng0ODVFU3c0dWV4YUsyRmtoTVl6WmFmMUlrbGl4SW5GRFBkcDBPX2V6ZHBmWEpXTFZlYw",
+      "title": "M痘症狀有哪些？疹子長什麼樣、公費疫苗誰能打一次看",
+      "summary": "M痘症狀有哪些？疹子長什麼樣、公費疫苗誰能打一次看 PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN2YwVFQ0ZUU1b0FFM1pKd0EtN2NrSXBOemVOQVViQU5Bd0hCMGluTERuaTR2amF3Y2lpRFBRXzQ1Qy0xdno1RFJIZDZlbGJ3bHNnQVIza1dBVGFMU09YWGljT0hxWHBZay1tSVh3WGFXLU5RM2ExRmI1VUJCY2NiS05DS2tmNDMyN3BOQU1ReHMwRXM",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2027-01-01 11:21 TST",
+      "published": "2027-01-01 15:39 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (知新聞)"
+        "Google News TW（疫情/群聚） (PChome Online 新聞)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "ccfe674dde17",
+      "id": "f6770a78ceb8",
       "region": "TW",
-      "title": "金縣的麻疹疫情現況如何？與埃里克·週醫生的問答",
-      "summary": "金縣的麻疹疫情現況如何？與埃里克·週醫生的問答 Public Health Insider",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3pxNUI1aGloZEZqSmx3c1E5Z1Jxc3VOUG9aVFJ0UkhGYVRQbG90ckxmNDdRTzExZEZzbmV5Q3hNVGF3VXJsQ0xFemViaTg3M3lYU01YU3BPRjEtX3dZQV92dGxfbEhMTDN1bUNleUQ5ajhKaS15WUFXRGZkcWNWNUtnNDRsWXlDN2RqZVVVZDNZTUQyZ0ZaNWJnMFFnUk9iaVlOT1FTUEhQeXI1Y0Q5X0R0SdIBuAFBVV95cUxPakxZQ0UxWHBSZ19tODlOT0pRMlR6YmRHbGI0OTZfSEx1R3gxMVZFWjlrQ3VOcGpwMkQzNTVQcmhCdFhvZ1hsMkNJM3AxTHhFbjZlQjZlOU54UHNDaWFmOERjQzN0Q2lKLUJJcDJBd2ZXUzdiZjlwWklBMkwtNEFjS2VDT1J6elUxcDQ2NUdHTmg3QVA4Vlo3NGYxVzdIT1FON1FUWno5VHB5dWdjQ1ZmeHNCTlU2R2Jf",
+      "title": "中國2026年電影票房創新低 比疫情前幾乎腰斬",
+      "summary": "中國2026年電影票房創新低 比疫情前幾乎腰斬 新唐人電視台",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMM044dW9fVEh0MkxGR29OdmZIOUprOWtZU1BLVmgzT3N2RkxOVDdtS3VCMDFITDNXdWRGNDJrQVNnbUdjZFc2ZmNDRTZNYjN3RGNFU25BckxDcE80N2t4U9IBZkFVX3lxTE5aOHh2a09aNnBDZlIyTFZONmlYQ01MaGxwOXg2LTJ5MG5JVTQ5VmVOWHFsdng0bDcwaUhNTG5BRDIwSlV4OHZOZENJNUNXREpReXk2YkViclMxUkFpUmlLUGtrN203Zw",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-31 11:14 TST",
+      "published": "2027-01-02 03:10 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (Public Health Insider)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "d9b3faec1432",
-      "region": "TW",
-      "title": "曾神準預言疫情！靈媒再點名「這時間」中國恐對台動手 | 民視新聞網",
-      "summary": "曾神準預言疫情！靈媒再點名「這時間」中國恐對台動手 | 民視新聞網 LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QXzEzSnJMWmJIVjRPcWJieHdKQmgwVnJsTWp6Vk5EdnY4TWpJcjgxVjRKcFVjZVc4MTFmQ2FYUTczTGp4RjZZNmJIWF9nT2cwWWplQUpn",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2027-01-01 11:57 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (LINE TODAY)"
+        "Google News TW（疫情/群聚） (新唐人電視台)"
       ],
       "independent_sources": 1
     },
@@ -377,9 +329,54 @@
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "2026-12-30 16:57 TST",
+      "published": "2026-12-31 04:39 TST",
       "sources": [
         "Google News JP（集団感染/院内感染） (Yahoo!ニュース)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "fccfb87c282f",
+      "region": "JP",
+      "title": "ノロウイルス食中毒 富山市の業者製造の弁当食べた10人に症状（2026年12月29日掲載）｜KNB NEWS NNN",
+      "summary": "ノロウイルス食中毒 富山市の業者製造の弁当食べた10人に症状（2026年12月29日掲載）｜KNB NEWS NNN 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFdPaUt5aFI2VkFEamwtT1o2YjBQd0poZTF1NmhScXdySzhTLUVaTWUzSmFRVFVTcWdBYWY1N2RaaWFIbUtyRWdpTnRHTUFmS2hCT3VocG1oVTZrZ2cxbHlTc2VEaG50cTVjb0YxM3lDY1FIbk1sQ081MVhiMVVrbnZhWkZsQ3M",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "2026-12-30 12:02 TST",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (日テレNEWS NNN)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "4848a2f76389",
+      "region": "JP",
+      "title": "ノロウイルスによる集団食中毒 飲食店で料理を食べた12人に下痢やおう吐、発熱などの症状 山口・美祢",
+      "summary": "ノロウイルスによる集団食中毒 飲食店で料理を食べた12人に下痢やおう吐、発熱などの症状 山口・美祢 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QSjhzY2FoNjh3OW1YamZ3M0YtbllOVWcwWHZsODc2VGRSUWZvVFJ5eUVwTVNnenY5U3IwWE9LUE5ENTRIR0pzYlRfNnRoY0s5aElDX3JxZw",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "2026-12-30 15:37 TST",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (TBS NEWS DIG)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "75e603988738",
+      "region": "JP",
+      "title": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市",
+      "summary": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市 HOME広島ホームテレビ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03OFRhSUlQRThNTGNEQnd5OHRoUVIxQ3FxdmhnTGtpTTRWVHFDN0hoLS10VFdUalB2S0ZXUjNxRVJGbUdfTWJENzI3cG9kWkcwTUJYeU4wMkxRaUt5SUpDSGIzc09MMGNR",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "2026-12-30 15:02 TST",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (HOME広島ホームテレビ)"
       ],
       "independent_sources": 1
     }
