@@ -1,10 +1,28 @@
 {
-  "fetched_at": "2027-01-01 03:43 TST",
-  "errors": [],
-  "official_count": 12,
+  "fetched_at": "2027-01-01 13:44 TST",
+  "errors": [
+    "[官方] KR KDCA 傳染病統計: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4292/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7fa2d66c4d90>, 'Connection to www.kdca.go.kr timed out. (connect timeout=30)'))",
+    "[官方] KR KDCA 流感週報: HTTPSConnectionPool(host='www.kdca.go.kr', port=443): Max retries exceeded with url: /eng/4293/subview.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kdca.go.kr', port=443) at 0x7fa2d66c6750>, 'Connection to www.kdca.go.kr timed out. (connect timeout=30)'))"
+  ],
+  "official_count": 13,
   "news_count": 12,
-  "count": 24,
+  "count": 25,
   "candidates": [
+    {
+      "id": "6ae9d61c8a36",
+      "region": "TW",
+      "title": "2027年1月1日起匿名免費梅毒快篩服務擴大推廣至35歲(含)以下年輕族群",
+      "summary": "疾病管制署(下稱疾管署)今(2027)年1月1日表示，鑑於國內愛滋及梅毒感染者以年輕族群為多，且年輕族群梅毒疫情持續上升，加以梅毒及愛滋感染初期症狀常不明顯，易延誤就醫，為鼓勵年輕族群及早篩檢、及早治療，自2027年1月1日起除原有愛滋匿名篩檢外，更擴大辦理「年輕族群匿名免費梅毒快速篩檢服務」，服務對象由原24歲(含)以下年輕族群或學生，擴大推廣至35歲(含)以下年輕族群或學生；提供服務的醫療院所亦由80家增加至113家，讓民眾方便就近接受愛滋及梅毒篩檢服務！篩檢後30分鐘內即可得知結果，若初步篩檢為陽性，亦補助當次轉介就醫部分負擔及掛號費，協助民眾儘速確診及治療，避免因延誤診治導致嚴重併發症，並降低傳播風險。服務院所名單可至疾管署「性傳染病匿名諮詢與篩檢專區」( https://gov.tw/22y )查詢。疾管署統計，2026年1-11月全國性傳染病疫情顯示，愛滋病毒感染和梅毒通報新增",
+      "url": "https://www.cdc.gov.tw/Bulletin/Detail/M9YlK0mFInqXR3PLsxOxUw",
+      "source_type": "official",
+      "lang": "auto",
+      "cadence": "daily",
+      "published": "2027-01-01 11:00 TST",
+      "sources": [
+        "台灣 CDC 新聞稿 RSS"
+      ],
+      "independent_sources": 1
+    },
     {
       "id": "453207516d52",
       "region": "TW",
@@ -194,7 +212,7 @@
       "source_type": "news",
       "lang": "en",
       "cadence": "daily",
-      "published": "2026-12-31 13:29 TST",
+      "published": "2027-01-01 12:01 TST",
       "sources": [
         "WHO DONs（透過 RSS 備援）"
       ],
@@ -276,6 +294,51 @@
       "independent_sources": 1
     },
     {
+      "id": "9629e04999c9",
+      "region": "TW",
+      "title": "M痘去年增逾5成 Ib型成社區主流",
+      "summary": "M痘去年增逾5成 Ib型成社區主流 自由健康網",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QUVNnbngyaFFjTTFNZi13RjA1LW9KU18tVlB6TlVJQkQ4US1SbjI0SV9uU2NyaFBNUWdTaTFJRTZYcnlfYjZDOENxdHh3SndBSE9wbEdxdHlkV2s",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2027-01-01 05:30 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (自由健康網)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "b51d84d27447",
+      "region": "TW",
+      "title": "這波M痘超可怕！未發病就可傳染 不只床單，人擠人皮膚接觸就危險跨年人擠人小心",
+      "summary": "這波M痘超可怕！未發病就可傳染 不只床單，人擠人皮膚接觸就危險跨年人擠人小心 TVBS 健康2.0",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43UnlLR210bHhCVEdDMTROOGhtYlZGeUp0d0lUZVlrOFJVc056T1FXc0FNU3E1VEhKcWNGdVBCY2hKRXJ4bFFDcTFBQVhSdklDMXRj",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2027-01-01 11:23 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (TVBS 健康2.0)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "c3609de0b5b2",
+      "region": "TW",
+      "title": "年輕族群梅毒疫情上升 匿名免費快篩今起擴大至35歲以下",
+      "summary": "年輕族群梅毒疫情上升 匿名免費快篩今起擴大至35歲以下 知新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TLVlaNXdqOG55S1g3Ym9NS2JPTzJheHpQVlYyZDR1a3pLSEU3dVJSMi12MG5KcDI2UUZsQng0ODVFU3c0dWV4YUsyRmtoTVl6WmFmMUlrbGl4SW5GRFBkcDBPX2V6ZHBmWEpXTFZlYw",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2027-01-01 11:21 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (知新聞)"
+      ],
+      "independent_sources": 1
+    },
+    {
       "id": "ccfe674dde17",
       "region": "TW",
       "title": "金縣的麻疹疫情現況如何？與埃里克·週醫生的問答",
@@ -291,77 +354,32 @@
       "independent_sources": 1
     },
     {
-      "id": "24661ca471b5",
+      "id": "d9b3faec1432",
       "region": "TW",
-      "title": "不只生殖器起疹！變種M痘Ib型「臉部四肢」病灶常誤認毛囊炎",
-      "summary": "不只生殖器起疹！變種M痘Ib型「臉部四肢」病灶常誤認毛囊炎 ETtoday健康雲",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pa3ZoUFMwckZnaUZZWTljaEhJUU5OenJTLVJDaTBmNi15MXZkRk5EU3BkOU82ajV6endHcVdFMXM2dDlhT0o1V0hFdFMwODh00gFPQVVfeXFMT0daXzFLNWVaSEhFWUEwdF9pdlZ5TDRnNVNVWE1FeXFDcEJPMERHYTZmVHdvRmRQMTIyRmN1dE1XU21ZMXhPVzE3WHlpdkNBYw",
+      "title": "曾神準預言疫情！靈媒再點名「這時間」中國恐對台動手 | 民視新聞網",
+      "summary": "曾神準預言疫情！靈媒再點名「這時間」中國恐對台動手 | 民視新聞網 LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QXzEzSnJMWmJIVjRPcWJieHdKQmgwVnJsTWp6Vk5EdnY4TWpJcjgxVjRKcFVjZVc4MTFmQ2FYUTczTGp4RjZZNmJIWF9nT2cwWWplQUpn",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2026-12-31 15:48 TST",
+      "published": "2027-01-01 11:57 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (ETtoday健康雲)"
+        "Google News TW（疫情/群聚） (LINE TODAY)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "43d42d37bae4",
-      "region": "TW",
-      "title": "M痘病例增逾5成 Ib型症狀似毛囊炎須留意",
-      "summary": "M痘病例增逾5成 Ib型症狀似毛囊炎須留意 自由健康網",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xNjNKZ3lkZjBBZG5YUUI1VS1QUUhXX29pMmNuYko1T2x5LWdRZ2ZmdGY5bGl6MkEtMF84SC1ZcW1CSVctQ0JRQUdnXzZCWDlxWGljRkdSNmh4NVVtLVVCR0JLcF8",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-31 14:07 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (自由健康網)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "b8b6f2cb817d",
-      "region": "TW",
-      "title": "這波M痘超可怕！未發病就可傳染不只床單，人擠人皮膚接觸就危險跨年人擠人小心- 營養好食",
-      "summary": "這波M痘超可怕！未發病就可傳染不只床單，人擠人皮膚接觸就危險跨年人擠人小心- 營養好食 TVBS 健康2.0",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Oa25qU2tZX1llbVZvUU0tQTRyNVA1eGg2N3dHYUtDaVVEQnd2alhIVkZ3Yzc4OEdIdDZ4YWN2WTRuVnIzeWZ4dlozdC1SSEs2QlR4MEdn",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-31 16:51 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (TVBS 健康2.0)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "e52aeea98a61",
-      "region": "TW",
-      "title": "M痘病例暴增5成！ 憂跨年狂歡後失控疾管署大動作示警醫界",
-      "summary": "M痘病例暴增5成！ 憂跨年狂歡後失控疾管署大動作示警醫界 匯流新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4c2dqRnFoWW5FY3oxeG42dkZNTEdDUkpzNVktam9qT2g3QTN3b0dCUV9uLTdZZHBPb09QMF9aYUZkRXRQU1pLSFF3",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2026-12-31 12:12 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (匯流新聞網)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "fccfb87c282f",
+      "id": "df1e4a3d12ae",
       "region": "JP",
-      "title": "ノロウイルス食中毒 富山市の業者製造の弁当食べた10人に症状（2026年12月29日掲載）｜KNB NEWS NNN",
-      "summary": "ノロウイルス食中毒 富山市の業者製造の弁当食べた10人に症状（2026年12月29日掲載）｜KNB NEWS NNN 日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFdPaUt5aFI2VkFEamwtT1o2YjBQd0poZTF1NmhScXdySzhTLUVaTWUzSmFRVFVTcWdBYWY1N2RaaWFIbUtyRWdpTnRHTUFmS2hCT3VocG1oVTZrZ2cxbHlTc2VEaG50cTVjb0YxM3lDY1FIbk1sQ081MVhiMVVrbnZhWkZsQ3M",
+      "title": "弁当食べた１０人食中毒 ノロウイルス、富山市の惣菜製造業 ３日間営業停止（北國新聞社）",
+      "summary": "弁当食べた１０人食中毒 ノロウイルス、富山市の惣菜製造業 ３日間営業停止（北國新聞社） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GTjRzUkpiR3dFdm1UX1JIYmYteEU2WDUteVlPS1BlY05TTDFWTmdIbzZmTkNCSEVBbkVYQ0daTEw2Um40dGRTM0YxTlRCdjlsQmprRW5BdG9yenJ1eTVGQ3FlOFgzRGtzQy1XeHJyUFdSZUhjMDVlUW1GQU1NRHM",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
-      "published": "2026-12-30 12:02 TST",
+      "published": "2026-12-30 16:57 TST",
       "sources": [
-        "Google News JP（集団感染/院内感染） (日テレNEWS NNN)"
+        "Google News JP（集団感染/院内感染） (Yahoo!ニュース)"
       ],
       "independent_sources": 1
     }
