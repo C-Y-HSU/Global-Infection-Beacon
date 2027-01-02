@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02 13:08 TST",
+  "fetched_at": "2027-01-03 02:06 TST",
   "errors": [],
   "official_count": 13,
   "news_count": 12,
@@ -216,21 +216,6 @@
       "independent_sources": 1
     },
     {
-      "id": "14ed76fd131b",
-      "region": "GLOBAL",
-      "title": "Nipah virus infection - India - World Health Organization (WHO)",
-      "summary": "Nipah virus infection - India World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaNENlSUhMdGs1MlFRWkx3V29hZllMbk9keEQwTEtwX05MbVpFd1Z1bWhObmNGaHlLLUxJakp2VGNvNUdjZFNfVDBoUkNEanBGVkd3QjJrSEJBZXgwZExjWnZTS2poT3VRUzdxc2QwSnhXSjNveWNLUWxR",
-      "source_type": "news",
-      "lang": "en",
-      "cadence": "daily",
-      "published": "2026-12-19 16:00 TST",
-      "sources": [
-        "WHO DONs（透過 RSS 備援）"
-      ],
-      "independent_sources": 1
-    },
-    {
       "id": "75c05ebb0904",
       "region": "GLOBAL",
       "title": "Item - World Health Organization (WHO)",
@@ -246,77 +231,107 @@
       "independent_sources": 1
     },
     {
+      "id": "6618b8dd5db8",
+      "region": "TW",
+      "title": "新疆MERS確診者家人驗出抗體陽性 疾管署不排除有限度人傳人",
+      "summary": "新疆MERS確診者家人驗出抗體陽性 疾管署不排除有限度人傳人 自由健康網",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lbGVzSTZWUzdhY1kyR0NWeVdrcDJJQzNfQmFJQkFuSXVUMVNqbGgxY0c5UE4zNWI3MFpKb0hsZnZEUGRiaHZtdjFvWl9hOGlQYVlmSlB6M1RWZHJWZ1g4OTVfQm4",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2027-01-02 11:41 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (自由健康網)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "ef4d5c16c1d7",
+      "region": "TW",
+      "title": "登革熱防疫入戶不能有漏洞 陳美雅促衛生局檢視相關作業",
+      "summary": "登革熱防疫入戶不能有漏洞 陳美雅促衛生局檢視相關作業 中華新聞雲／中華日報",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RYzgwWGxZSThrb0E5SjdnYmdnSkJHdnkxNGpPMjNabFJQbXhaZUFFT2lUak55aXBsWVoyOHhVTVRRemNZOTVwUWl6WnlQZ2F6UGc",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2027-01-02 15:40 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (中華新聞雲／中華日報)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "2773ffc5190c",
+      "region": "TW",
+      "title": "新疆MERS疫情拉警報！同住家人抗體陽性 疾管署：不能排除人傳人 | 生活 | CTWANT",
+      "summary": "新疆MERS疫情拉警報！同住家人抗體陽性 疾管署：不能排除人傳人 | 生活 | CTWANT CTWANT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JaUt2WE1wNHBwT3VGVDZqdHk5dk5jV19nWUhhcEZPZ0o5cGpDZ3VKbEw3Vk9kSU5NVFZVLXdoQmxMTGl6MHJuTXAtamVBRTjSAVRBVV95cUxOS2N5NzlXOGZHZklsVDZ4MEtTWDVxSlk2S3VZTkNSandZUDZYWEJYVENvTlFDUmMzeUVYVHh5UXFreFdhNVE3a3g5NEthNGR4MXZPSnc",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2027-01-02 14:13 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (CTWANT)"
+      ],
+      "independent_sources": 1
+    },
+    {
       "id": "b01fe34f063d",
       "region": "TW",
       "title": "諾羅病毒高峰期，歲末佳節該如何預防與應對？",
       "summary": "諾羅病毒高峰期，歲末佳節該如何預防與應對？ 草根影響力新視野",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Fd0tJTXhXNk50djM3RjRpLVlYWXN5V0hxdThsUmJtSnZ3ak9lbW9EdXFFVDlwX3EzRjlBaVNMamZVTnRQMUFzVWlB",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNQnpTdnFlNk9obGZib09uT0xvS1Q3MEZ6SUNpRkswRXN0M2ptajJpLVZNX0Npa2Vfc0ZZLUp6aFNsT1E4RndEdWNZWDhnTm9ibTBWeXRsRGRCVkR1b05mNzBUVkZhOThxeVk5NlFEQks4UWZmcmM1T3hQYkhROXh3cmJWUFhJaEpRX08zZTNEby1qYTRoWFpfQ0FCSWhVaUZTT0RZdk1rMWhqN01mZWVGTGM0SkRMNFZDenJyYUhVTXJHby1WX2VFTzJzNVZmSkdaLUhKcF9DQktoWk1MV0M2MUdsdFZKeVJCczZsR25pM2c1MHBvUlh1eTBMbG9NYWJpUE1ZX2xOTGIxcHM2cHY5ZTUzTWZmY2JZbkxvczc1MVFHSHVZS29LS3NkUkJVenc2YnlmUEdYRjRrLW8",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2027-01-02 10:11 TST",
+      "published": "2027-01-02 10:21 TST",
       "sources": [
         "Google News TW（疫情/群聚） (草根影響力新視野)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "bdd97da35dd6",
+      "id": "ff4fc61ee3d6",
       "region": "TW",
-      "title": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」",
-      "summary": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPeU9aM2tUY25JekdMaERWRjloUURmOE16TFpPSDQzQnFTUXZEUGxSTk1Ibm5oVXA4ek5ORlVmdDR0TW1maUlGU1pMTklpV2c",
+      "title": "-2026年小三通破228萬人次 超越疫情前高峰",
+      "summary": "-2026年小三通破228萬人次 超越疫情前高峰 金門日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fZ25Cb2ZBRk9lY0tBNnhscTZyUEhpbVRtNnhPVUhLSUxLTGRnOXZlME12RjAzRjBuZE9MRmtjc3ZXNktnVkx0NHR3V3lHdkIyWjdvNVFFQkZWQQ",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2027-01-01 19:50 TST",
+      "published": "2027-01-03 00:02 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (鉅亨網)"
+        "Google News TW（疫情/群聚） (金門日報)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "954171f4575e",
-      "region": "TW",
-      "title": "新疆MERS家人驗抗體陽性 疾管署揭風險評估：旅遊警示維持",
-      "summary": "新疆MERS家人驗抗體陽性 疾管署揭風險評估：旅遊警示維持 ETtoday健康雲",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jV3h0eWJ1MnVidlhOSGwwa01WcEJoMm1qZElmMU9vaUdMTVZRT09jSUdTc3YyQnF5QU1wdU82NU96WWEzTHJ4X0ItNGpma3Zx0gFPQVVfeXFMUENkdVlfQ3NzTWJqRlRwZ0hTbllrNG1QZmNtQy15anNWQjlTWkFEMkwzS1RiT3RnX0RIWXdId2xOQmdCUldsZ3BlakpYc3FzMA",
+      "id": "cc7e7f3aa2ee",
+      "region": "JP",
+      "title": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市（テレビ朝日系（ANN））",
+      "summary": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市（テレビ朝日系（ANN）） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VWVpFRWdTeHFXNk42ZE5vOVJKR3BORG9LZGxJTDJlbWJYa24zM202bjFGaE5XTVpqWDVMTHNzTlJicGEtN0RuSHpIeGd6WnFCTUgzVHBiUFZSdVhZWFA4STJieExqZndvb1VyajNnaFkwYUttU3pNUkJaQ0k3NEU",
       "source_type": "news",
-      "lang": "zh-TW",
+      "lang": "ja",
       "cadence": "realtime",
-      "published": "2027-01-02 11:57 TST",
+      "published": "2026-12-31 11:57 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (ETtoday健康雲)"
+        "Google News JP（集団感染/院内感染） (Yahoo!ニュース)"
       ],
       "independent_sources": 1
     },
     {
-      "id": "bd384597406a",
-      "region": "TW",
-      "title": "2026年小三通近230萬人次 超越疫情前高峰 金廈泉交流再創新局",
-      "summary": "2026年小三通近230萬人次 超越疫情前高峰 金廈泉交流再創新局 台灣新聞雲",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySVpOQUI5Q2d2UXJNeDJwdllKbnllUGZjYzZOZVhDMVVtWDFXcXh0SjB0dUYwYm54b3l0NTB5TENwMXJVSnhv",
+      "id": "9c8144304cb8",
+      "region": "JP",
+      "title": "長崎市で２５年ぶりに日本脳炎患者が発生 「蚊」に刺されない対策呼びかけ(1) | 【長崎】21市町いまコレ！",
+      "summary": "長崎市で２５年ぶりに日本脳炎患者が発生 「蚊」に刺されない対策呼びかけ(1) | 【長崎】21市町いまコレ！ NCC長崎文化放送",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkLWdfenBVZFk0NWhmbTFsZEpGYmJNTXlYeXlDMHJUaTM1QVlwWHpEZ083NTR6OERjTGZweVMxU3AwSFV2QnM0U3lVb094VE1JT01JZ0VBT0RBNjdnRXpnU3ktQThCVVlx",
       "source_type": "news",
-      "lang": "zh-TW",
+      "lang": "ja",
       "cadence": "realtime",
-      "published": "2027-01-02 12:50 TST",
+      "published": "2027-01-02 17:47 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (台灣新聞雲)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "ba2b1e111309",
-      "region": "TW",
-      "title": "澳門博彩收入 2026年增幅創疫情後最低",
-      "summary": "澳門博彩收入 2026年增幅創疫情後最低 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qem5KQmxUcHRKV3FuZnF5dlRtY1RqUjk4QlpzWFRTZGxwY0NWSnFCeUs1VDIyZzloY29ja18tT2hkSHk2NWVKb183ZzdfZzBjVU5SYXdjd1ZLQdIBX0FVX3lxTE9QamJjT3VTTXpvUzFNYlB6OUEyNHJHSlhFbXN1YXFWUnJWeXJRbFRrQUdSWkJZb3l4aWcxQXZKTE8xUElTTVYwcWREQW1BSlR5a2dWemZzNUZkRHRBMXY0",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2027-01-01 20:54 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (經濟日報)"
+        "Google News JP（集団感染/院内感染） (NCC長崎文化放送)"
       ],
       "independent_sources": 1
     },
@@ -336,36 +351,6 @@
       "independent_sources": 1
     },
     {
-      "id": "4848a2f76389",
-      "region": "JP",
-      "title": "ノロウイルスによる集団食中毒 飲食店で料理を食べた12人に下痢やおう吐、発熱などの症状 山口・美祢",
-      "summary": "ノロウイルスによる集団食中毒 飲食店で料理を食べた12人に下痢やおう吐、発熱などの症状 山口・美祢 TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QSjhzY2FoNjh3OW1YamZ3M0YtbllOVWcwWHZsODc2VGRSUWZvVFJ5eUVwTVNnenY5U3IwWE9LUE5ENTRIR0pzYlRfNnRoY0s5aElDX3JxZw",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "2026-12-30 15:37 TST",
-      "sources": [
-        "Google News JP（集団感染/院内感染） (TBS NEWS DIG)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "95686eb2d590",
-      "region": "JP",
-      "title": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市 – Quebee キュエビー",
-      "summary": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市 – Quebee キュエビー QAB 琉球朝日放送",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00S3lBcjhuNFF0M0l6MFVHTEt4WVJCenlZWjU5YkhHWDNiUEV2UWxSZ3lXV2xBTk95NzlncFNpVnl4QkZjc29iaS1BYWQ5b2RjM3BOdkNHOU4",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "2026-12-30 15:02 TST",
-      "sources": [
-        "Google News JP（集団感染/院内感染） (QAB 琉球朝日放送)"
-      ],
-      "independent_sources": 1
-    },
-    {
       "id": "761187cbab29",
       "region": "JP",
       "title": "はま寿司、宮崎で発生したノロウイルスによる集団食中毒事故を謝罪 39人に下痢・おう吐などの症状",
@@ -377,6 +362,21 @@
       "published": "2026-12-31 23:39 TST",
       "sources": [
         "Google News JP（集団感染/院内感染） (山陽新聞)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "400ac70f1a16",
+      "region": "JP",
+      "title": "美祢の飲食店で１２人食中毒/ノロウイルス原因",
+      "summary": "美祢の飲食店で１２人食中毒/ノロウイルス原因 山口新聞 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YUU1Hc1hiNXhFZ3djeXNIQUlfQVpnQ0NVb2lZQ2xzUkRKV2RxQ3o0V2FuSF9lTVJoYjlWVjhaaXZ4MWZkOU5qYnpTZVZxRW5Wa1lFSkhCc296YkszREFJd2tzaWp5Q2lndlE",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "2026-12-31 05:00 TST",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (山口新聞 電子版)"
       ],
       "independent_sources": 1
     }
