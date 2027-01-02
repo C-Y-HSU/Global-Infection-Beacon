@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02 03:40 TST",
+  "fetched_at": "2027-01-02 13:08 TST",
   "errors": [],
   "official_count": 13,
   "news_count": 12,
@@ -246,6 +246,21 @@
       "independent_sources": 1
     },
     {
+      "id": "b01fe34f063d",
+      "region": "TW",
+      "title": "諾羅病毒高峰期，歲末佳節該如何預防與應對？",
+      "summary": "諾羅病毒高峰期，歲末佳節該如何預防與應對？ 草根影響力新視野",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Fd0tJTXhXNk50djM3RjRpLVlYWXN5V0hxdThsUmJtSnZ3ak9lbW9EdXFFVDlwX3EzRjlBaVNMamZVTnRQMUFzVWlB",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2027-01-02 10:11 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (草根影響力新視野)"
+      ],
+      "independent_sources": 1
+    },
+    {
       "id": "bdd97da35dd6",
       "region": "TW",
       "title": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」",
@@ -261,17 +276,32 @@
       "independent_sources": 1
     },
     {
-      "id": "db2486e4f829",
+      "id": "954171f4575e",
       "region": "TW",
-      "title": "出現兩例李斯特菌感染後 美FDA調查疫情",
-      "summary": "出現兩例李斯特菌感染後 美FDA調查疫情 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KbHdOZ2Rpb2JoeWxkU3pid2Q0eURlcC12UVFJbzNlMnlYYi1NenhNNEZUZEpYWnktaVdwVEhzMG9idDhjUm5lb0xUOFJ1SzlucDNhckE4VFBmUUhoNGVv0gFkQVVfeXFMUEhnc3I2X09HUVZZYVlxYVJ2RERYbHR1bDhCSmVuRTZMdGk2MHVfeFBQTVAwTGt0NEZyUTlnNXMyaGcxMlk1QVlfb3R1ZVVPYUtESFFzd2NiU21vUVFkV3V0dV9SZQ",
+      "title": "新疆MERS家人驗抗體陽性 疾管署揭風險評估：旅遊警示維持",
+      "summary": "新疆MERS家人驗抗體陽性 疾管署揭風險評估：旅遊警示維持 ETtoday健康雲",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jV3h0eWJ1MnVidlhOSGwwa01WcEJoMm1qZElmMU9vaUdMTVZRT09jSUdTc3YyQnF5QU1wdU82NU96WWEzTHJ4X0ItNGpma3Zx0gFPQVVfeXFMUENkdVlfQ3NzTWJqRlRwZ0hTbllrNG1QZmNtQy15anNWQjlTWkFEMkwzS1RiT3RnX0RIWXdId2xOQmdCUldsZ3BlakpYc3FzMA",
       "source_type": "news",
       "lang": "zh-TW",
       "cadence": "realtime",
-      "published": "2027-01-02 01:23 TST",
+      "published": "2027-01-02 11:57 TST",
       "sources": [
-        "Google News TW（疫情/群聚） (大紀元)"
+        "Google News TW（疫情/群聚） (ETtoday健康雲)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "bd384597406a",
+      "region": "TW",
+      "title": "2026年小三通近230萬人次 超越疫情前高峰 金廈泉交流再創新局",
+      "summary": "2026年小三通近230萬人次 超越疫情前高峰 金廈泉交流再創新局 台灣新聞雲",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySVpOQUI5Q2d2UXJNeDJwdllKbnllUGZjYzZOZVhDMVVtWDFXcXh0SjB0dUYwYm54b3l0NTB5TENwMXJVSnhv",
+      "source_type": "news",
+      "lang": "zh-TW",
+      "cadence": "realtime",
+      "published": "2027-01-02 12:50 TST",
+      "sources": [
+        "Google News TW（疫情/群聚） (台灣新聞雲)"
       ],
       "independent_sources": 1
     },
@@ -291,36 +321,6 @@
       "independent_sources": 1
     },
     {
-      "id": "1187a44e2e0a",
-      "region": "TW",
-      "title": "M痘症狀有哪些？疹子長什麼樣、公費疫苗誰能打一次看",
-      "summary": "M痘症狀有哪些？疹子長什麼樣、公費疫苗誰能打一次看 PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN2YwVFQ0ZUU1b0FFM1pKd0EtN2NrSXBOemVOQVViQU5Bd0hCMGluTERuaTR2amF3Y2lpRFBRXzQ1Qy0xdno1RFJIZDZlbGJ3bHNnQVIza1dBVGFMU09YWGljT0hxWHBZay1tSVh3WGFXLU5RM2ExRmI1VUJCY2NiS05DS2tmNDMyN3BOQU1ReHMwRXM",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2027-01-01 15:39 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (PChome Online 新聞)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "f6770a78ceb8",
-      "region": "TW",
-      "title": "中國2026年電影票房創新低 比疫情前幾乎腰斬",
-      "summary": "中國2026年電影票房創新低 比疫情前幾乎腰斬 新唐人電視台",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMM044dW9fVEh0MkxGR29OdmZIOUprOWtZU1BLVmgzT3N2RkxOVDdtS3VCMDFITDNXdWRGNDJrQVNnbUdjZFc2ZmNDRTZNYjN3RGNFU25BckxDcE80N2t4U9IBZkFVX3lxTE5aOHh2a09aNnBDZlIyTFZONmlYQ01MaGxwOXg2LTJ5MG5JVTQ5VmVOWHFsdng0bDcwaUhNTG5BRDIwSlV4OHZOZENJNUNXREpReXk2YkViclMxUkFpUmlLUGtrN203Zw",
-      "source_type": "news",
-      "lang": "zh-TW",
-      "cadence": "realtime",
-      "published": "2027-01-02 03:10 TST",
-      "sources": [
-        "Google News TW（疫情/群聚） (新唐人電視台)"
-      ],
-      "independent_sources": 1
-    },
-    {
       "id": "df1e4a3d12ae",
       "region": "JP",
       "title": "弁当食べた１０人食中毒 ノロウイルス、富山市の惣菜製造業 ３日間営業停止（北國新聞社）",
@@ -332,21 +332,6 @@
       "published": "2026-12-31 04:39 TST",
       "sources": [
         "Google News JP（集団感染/院内感染） (Yahoo!ニュース)"
-      ],
-      "independent_sources": 1
-    },
-    {
-      "id": "fccfb87c282f",
-      "region": "JP",
-      "title": "ノロウイルス食中毒 富山市の業者製造の弁当食べた10人に症状（2026年12月29日掲載）｜KNB NEWS NNN",
-      "summary": "ノロウイルス食中毒 富山市の業者製造の弁当食べた10人に症状（2026年12月29日掲載）｜KNB NEWS NNN 日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFdPaUt5aFI2VkFEamwtT1o2YjBQd0poZTF1NmhScXdySzhTLUVaTWUzSmFRVFVTcWdBYWY1N2RaaWFIbUtyRWdpTnRHTUFmS2hCT3VocG1oVTZrZ2cxbHlTc2VEaG50cTVjb0YxM3lDY1FIbk1sQ081MVhiMVVrbnZhWkZsQ3M",
-      "source_type": "news",
-      "lang": "ja",
-      "cadence": "realtime",
-      "published": "2026-12-30 12:02 TST",
-      "sources": [
-        "Google News JP（集団感染/院内感染） (日テレNEWS NNN)"
       ],
       "independent_sources": 1
     },
@@ -366,17 +351,32 @@
       "independent_sources": 1
     },
     {
-      "id": "75e603988738",
+      "id": "95686eb2d590",
       "region": "JP",
-      "title": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市",
-      "summary": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市 HOME広島ホームテレビ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03OFRhSUlQRThNTGNEQnd5OHRoUVIxQ3FxdmhnTGtpTTRWVHFDN0hoLS10VFdUalB2S0ZXUjNxRVJGbUdfTWJENzI3cG9kWkcwTUJYeU4wMkxRaUt5SUpDSGIzc09MMGNR",
+      "title": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市 – Quebee キュエビー",
+      "summary": "富山市でノロウイルス食中毒 弁当食べた10人が体調不良 富山市 – Quebee キュエビー QAB 琉球朝日放送",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00S3lBcjhuNFF0M0l6MFVHTEt4WVJCenlZWjU5YkhHWDNiUEV2UWxSZ3lXV2xBTk95NzlncFNpVnl4QkZjc29iaS1BYWQ5b2RjM3BOdkNHOU4",
       "source_type": "news",
       "lang": "ja",
       "cadence": "realtime",
       "published": "2026-12-30 15:02 TST",
       "sources": [
-        "Google News JP（集団感染/院内感染） (HOME広島ホームテレビ)"
+        "Google News JP（集団感染/院内感染） (QAB 琉球朝日放送)"
+      ],
+      "independent_sources": 1
+    },
+    {
+      "id": "761187cbab29",
+      "region": "JP",
+      "title": "はま寿司、宮崎で発生したノロウイルスによる集団食中毒事故を謝罪 39人に下痢・おう吐などの症状",
+      "summary": "はま寿司、宮崎で発生したノロウイルスによる集団食中毒事故を謝罪 39人に下痢・おう吐などの症状 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10YzU3VXhFLTdBUzh4NEhJTUJvUzhaWVYtWUF1QmFLSF9WS1hoZUZDSkROWVB1RHpJRFZMVTlJWlVZTDR0d0RIbjgxMXhiS1VHX0E",
+      "source_type": "news",
+      "lang": "ja",
+      "cadence": "realtime",
+      "published": "2026-12-31 23:39 TST",
+      "sources": [
+        "Google News JP（集団感染/院内感染） (山陽新聞)"
       ],
       "independent_sources": 1
     }
